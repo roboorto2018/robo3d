@@ -9,7 +9,9 @@
 var SITE = {
   name: 'Robo Tools',
   compat: 'SketchUp 2023 – 2027',
-  menu: 'Estensioni › Robo Tool'
+  menu: 'Estensioni › Robo Tool',
+  /* codice GoatCounter (statistiche delle visite, senza cookie): la parte prima di .goatcounter.com; vuoto = nessuna statistica */
+  statsCode: 'robotools'
 };
 
 var CATEGORIES = ['Modellazione', 'Distribuzione', 'Organizzazione', 'Ottimizzazione', 'Produttività', 'Sviluppo'];

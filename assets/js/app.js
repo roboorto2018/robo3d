@@ -20,6 +20,24 @@
     window.location.assign(url.href);
   });
 
+  /* visit statistics (GoatCounter, no cookies): on only when SITE.statsCode holds a valid code (data.js).
+     count.js counts the page views by itself and ignores localhost and local files. */
+  function statsOn() { return /^[a-z0-9-]+$/.test(SITE.statsCode || ''); }
+  if (statsOn()) {
+    var counter = document.createElement('script');
+    counter.async = true;
+    counter.setAttribute('data-goatcounter', 'https://' + SITE.statsCode + '.goatcounter.com/count');
+    counter.src = 'https://gc.zgo.at/count.js';
+    document.head.appendChild(counter);
+    /* every download (plain link or after the donate box) ends in a click on an <a download>: counted as an event per file */
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest ? e.target.closest('a[download]') : null;
+      if (!a || !window.goatcounter || !window.goatcounter.count) { return; }
+      var file = String(a.getAttribute('href')).split('/').pop();
+      window.goatcounter.count({ path: 'download/' + file, title: 'Download ' + file, event: true });
+    }, true);
+  }
+
   /* the programs (PROGRAMS in data.js): stand-alone programs, not plugins; their page is the same as a plugin's */
   function programs() { return typeof PROGRAMS !== 'undefined' ? PROGRAMS : []; }
   /* a plugin or a program by its id: { list, idx } (list: PLUGINS or PROGRAMS), or null */
@@ -354,7 +372,7 @@
       '<p style="margin-top:10px"><a href="contatti.html" style="display:inline;font-weight:600;color:#fff">' + tUI('footer.contact') + '</a></p></div>' +
       '<div><h4>' + tUI('nav.plugin') + '</h4>' + half(links, 0) + '</div>' +
       '<div><h4>&nbsp;</h4>' + half(links, 1) + '</div>' +
-      '<p class="copy">© ' + new Date().getFullYear() + ' Robo Tools. ' + tUI('footer.copy') + '</p></div>';
+      '<p class="copy">© ' + new Date().getFullYear() + ' Robo Tools. ' + tUI('footer.copy') + (statsOn() ? ' ' + esc(tUI('footer.stats')) : '') + '</p></div>';
   }
 
   /* ------------------------------------------------------------------ home */
