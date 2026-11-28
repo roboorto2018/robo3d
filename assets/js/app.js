@@ -20,9 +20,15 @@
     window.location.assign(url.href);
   });
 
-  function byId(id) {
-    for (var i = 0; i < PLUGINS.length; i++) { if (PLUGINS[i].id === id) { return i; } }
-    return -1;
+  /* the programs (PROGRAMS in data.js): stand-alone programs, not plugins; their page is the same as a plugin's */
+  function programs() { return typeof PROGRAMS !== 'undefined' ? PROGRAMS : []; }
+  /* a plugin or a program by its id: { list, idx } (list: PLUGINS or PROGRAMS), or null */
+  function findItem(id) {
+    var lists = [PLUGINS, programs()];
+    for (var l = 0; l < lists.length; l++) {
+      for (var i = 0; i < lists[l].length; i++) { if (lists[l][i].id === id) { return { list: lists[l], idx: i }; } }
+    }
+    return null;
   }
   /* p.video (id YouTube) o p.videos (elenco di id) diventano le prime voci della galleria, come "yt:<id>" */
   function imgs(p) {
@@ -193,10 +199,10 @@
     return box;
   }
 
-  function openDonateModal(url) {
+  function openDonateModal(url, isProgram) {
     var box = donateModalEl();
     box.setAttribute('data-url', url);
-    $('#donate-title').textContent = tUI('donate.title');
+    $('#donate-title').textContent = tUI(isProgram ? 'donate.title.program' : 'donate.title');
     $('#donate-text').textContent = tUI('donate.text');
     $('#donate-free').textContent = tUI('donate.free');
     $('#donate-offer').textContent = tUI('donate.offer');
@@ -333,7 +339,7 @@
     var base = isHome ? '' : 'index.html';
     $('#site-header').innerHTML =
       '<div class="wrap"><a class="brand" href="index.html">' + LOGO + BRAND_WORD + '</a>' +
-      '<nav class="nav"><a class="navlink" data-nav="plugin" href="' + base + '#plugin">' + tUI('nav.plugin') + '</a><a class="navlink" data-nav="install" href="' + base + '#installazione">' + tUI('nav.install') + '</a><a class="navlink" data-nav="contact" href="contatti.html">' + tUI('nav.contact') + '</a>' +
+      '<nav class="nav"><a class="navlink" data-nav="programs" href="' + base + '#programmi">' + tUI('nav.programs') + '</a><a class="navlink" data-nav="plugin" href="' + base + '#plugin">' + tUI('nav.plugin') + '</a><a class="navlink" data-nav="install" href="' + base + '#installazione">' + tUI('nav.install') + '</a><a class="navlink" data-nav="contact" href="contatti.html">' + tUI('nav.contact') + '</a>' +
       '<div class="lang-wrap"><button class="lang-btn" id="langBtn" type="button" title="' + esc(tUI('lang.title')) + '">' + GLOBE + '<span>' + esc(tUI('lang.label')) + '</span></button><ul class="lang-menu" id="langMenu" hidden></ul></div>' +
       '</nav></div>';
     buildLangMenu();
@@ -374,6 +380,12 @@
     var html = '';
     for (var j = 0; j < PLUGINS.length; j++) { html += card(PLUGINS[j]); }
     $('#grid').innerHTML = html;
+    var progGrid = $('#grid-programs');
+    if (progGrid) {
+      var progHtml = '', progs = programs();
+      for (var pg = 0; pg < progs.length; pg++) { progHtml += card(progs[pg]); }
+      progGrid.innerHTML = progHtml;
+    }
 
     $('#chips').addEventListener('click', function (ev) {
       var b = ev.target.closest('.chip');
@@ -389,12 +401,13 @@
 
     /* Scroll-spy: highlights "Plugin" or "Installazione" in the nav as that section scrolls into view. */
     if (window.IntersectionObserver) {
-      var sections = [['plugin', $('#plugin')], ['install', $('#installazione')]].filter(function (pair) { return pair[1]; });
+      var sections = [['programs', $('#programmi')], ['plugin', $('#plugin')], ['install', $('#installazione')]].filter(function (pair) { return pair[1]; });
       var observer = new IntersectionObserver(function (entries) {
         var visible = entries.filter(function (en) { return en.isIntersecting; });
         if (!visible.length) { return; }
         visible.sort(function (a, b) { return b.intersectionRatio - a.intersectionRatio; });
-        var id = visible[0].target.id === 'installazione' ? 'install' : visible[0].target.id;
+        var tid = visible[0].target.id;
+        var id = tid === 'installazione' ? 'install' : (tid === 'programmi' ? 'programs' : tid);
         setActiveNav(id);
       }, { rootMargin: '-45% 0px -45% 0px', threshold: [0, .25, .5, .75, 1] });
       sections.forEach(function (pair) { observer.observe(pair[1]); });
@@ -404,15 +417,18 @@
   /* ---------------------------------------------------------------- plugin */
   function plugin() {
     chrome(false);
-    setActiveNav('plugin');
     var m = /[?&]id=([a-z0-9_]+)/.exec(location.search);
-    var idx = m ? byId(m[1]) : -1;
+    var found = m ? findItem(m[1]) : null;
     var root = $('#plugin-root');
-    if (idx < 0) {
+    if (!found) {
+      setActiveNav('plugin');
       root.innerHTML = '<div class="wrap" style="padding:120px 0"><h1>' + tUI('plugin.notfound.title') + '</h1><p class="muted" style="margin-top:12px"><a href="index.html#plugin" style="color:var(--red)">' + tUI('plugin.notfound.back') + '</a></p></div>';
       return;
     }
-    var p = PLUGINS[idx];
+    var list = found.list, idx = found.idx, p = list[idx];
+    var isProg = !!p.program; // a program (PROGRAMS): its own crumbs, download label and compatibility
+    var listAnchor = isProg ? 'programmi' : 'plugin';
+    setActiveNav(isProg ? 'programs' : 'plugin');
     var im = imgs(p);
     var tagline = pf(p, 'tagline'), simple = pf(p, 'simple'), pSteps = pf(p, 'steps'), pHow = pf(p, 'how'), pPros = pf(p, 'pros'), pSolves = pf(p, 'solves'), pSpecs = pf(p, 'specs');
     document.title = p.name + ' — Robo Tools';
@@ -432,7 +448,7 @@
       solve += '<div class="row"><div class="p"><small>' + tUI('plugin.solve.problem') + '</small>' + esc(pSolves[d].p) + '</div>' +
         '<div class="arrow">' + ARROW + '</div><div class="s"><small>' + tUI('plugin.solve.with') + esc(p.name) + '</small>' + esc(pSolves[d].s) + '</div></div>';
     }
-    var specs = '<tr><th>' + tUI('specs.version') + '</th><td>' + esc(p.version) + '</td></tr><tr><th>' + tUI('specs.compat') + '</th><td>' + esc(SITE.compat) + '</td></tr>';
+    var specs = '<tr><th>' + tUI('specs.version') + '</th><td>' + esc(p.version) + '</td></tr><tr><th>' + tUI('specs.compat') + '</th><td>' + esc(pf(p, 'compat') || SITE.compat) + '</td></tr>';
     specs += '<tr><th>' + tUI('specs.os') + '</th><td>' + osIcons(p) + ' ' + tUI(osMac(p) ? 'os.both' : 'os.win') + '</td></tr>';
     for (var e = 0; e < pSpecs.length; e++) { specs += '<tr><th>' + esc(pSpecs[e][0]) + '</th><td>' + esc(pSpecs[e][1]) + '</td></tr>'; }
 
@@ -497,24 +513,25 @@
         '<h2>' + esc(spot.h2) + '</h2>' + spotP + '</div><div class="spot-grid">' + spotItems + '</div></div></section>';
     }
 
-    var prev = PLUGINS[(idx + PLUGINS.length - 1) % PLUGINS.length];
-    var next = PLUGINS[(idx + 1) % PLUGINS.length];
+    var prev = list[(idx + list.length - 1) % list.length];
+    var next = list[(idx + 1) % list.length];
 
     root.innerHTML =
-      '<div class="wrap crumbs"><a href="index.html">' + tUI('crumb.home') + '</a> / <a href="index.html#plugin">' + tUI('nav.plugin') + '</a> / ' + esc(p.name) + '</div>' +
+      '<div class="wrap crumbs"><a href="index.html">' + tUI('crumb.home') + '</a> / <a href="index.html#' + listAnchor + '">' + tUI(isProg ? 'nav.programs' : 'nav.plugin') + '</a> / ' + esc(p.name) + '</div>' +
       '<div class="p-hero"><div class="wrap"><div>' +
         '<span class="eyebrow">' + esc(catLabel(p.category)) + '</span>' +
         '<div class="p-title">' + icon(p) + '<h1>' + esc(p.name) + '</h1><span class="pill dark">v' + esc(p.version) + '</span>' + osIcons(p) + '</div>' +
         '<p class="tag">' + esc(tagline) + '</p>' +
         '<p class="simple">' + esc(simple) + '</p>' +
         '<div class="actions">' + (function () {
-          var dlLabel = (p.noDownload || p.downloadUrl || p.installer) ? tUI('plugin.download').replace(/\s*\(\.rbz\)/, '') : tUI('plugin.download'); // no file to download or an installer: just "Download", without the file type
+          var dlLabel = isProg ? tUI('program.download') : // a program: "Download (.exe)"
+            (p.noDownload || p.downloadUrl || p.installer) ? tUI('plugin.download').replace(/\s*\(\.rbz\)/, '') : tUI('plugin.download'); // no file to download or an installer: just "Download", without the file type
           var rbzUrl = p.downloadUrl ? esc(p.downloadUrl) : 'https://github.com/roboorto2018/robo3d/releases/download/downloads/' + esc(p.rbzName || ('robo_' + p.id)) + '.rbz'; // downloadUrl: a plugin that is installed with its own installer (.exe)
           if (p.noDownload) { return '<button type="button" class="btn btn-red" id="dl-unavailable">' + dlLabel + '</button>'; }
           if (p.donationPrompt) { return '<button type="button" class="btn btn-red" id="dl-gate" data-url="' + rbzUrl + '">' + dlLabel + '</button>'; }
           return '<a class="btn btn-red" href="' + rbzUrl + '" download>' + dlLabel + '</a>';
         })() +
-          '<a class="btn btn-dark" href="#tecnica">' + tUI('plugin.howbtn') + '</a><a class="btn btn-outline" href="index.html#plugin">' + tUI('plugin.allbtn') + '</a></div>' +
+          '<a class="btn btn-dark" href="#tecnica">' + tUI('plugin.howbtn') + '</a><a class="btn btn-outline" href="index.html#' + listAnchor + '">' + tUI(isProg ? 'program.allbtn' : 'plugin.allbtn') + '</a></div>' +
         (pf(p, 'installNote') ? '<p class="inst-note">' + esc(pf(p, 'installNote')) + '</p>' : '') +
       '</div><div class="shot">' + gallery(im, 0, tUI('gal.imageof').replace('{n}', p.name)) + '</div></div></div>' +
 
@@ -537,14 +554,14 @@
       '<section class="alt"><div class="wrap"><div class="section-head"><span class="eyebrow">' + tUI('plugin.specs.eyebrow') + '</span><h2>' + tUI('plugin.specs.h2') + '</h2></div>' +
         '<table class="specs"><tbody>' + specs + '</tbody></table></div></section>' +
 
-      '<section><div class="wrap"><div class="pn">' +
+      (list.length > 1 ? '<section><div class="wrap"><div class="pn">' +
         '<a href="plugin.html?id=' + prev.id + '"><small>' + tUI('nav.prev') + '</small><b>' + esc(prev.name) + '</b></a>' +
-        '<a class="next" href="plugin.html?id=' + next.id + '"><small>' + tUI('nav.next') + '</small><b>' + esc(next.name) + '</b></a></div></div></section>';
+        '<a class="next" href="plugin.html?id=' + next.id + '"><small>' + tUI('nav.next') + '</small><b>' + esc(next.name) + '</b></a></div></div></section>' : '');
 
     var dlBtn = $('#dl-unavailable');
     if (dlBtn) { dlBtn.addEventListener('click', function () { alert(pf(p, 'unavailableNote') || tUI('plugin.unavailable')); }); }
     var gateBtn = $('#dl-gate');
-    if (gateBtn) { gateBtn.addEventListener('click', function () { openDonateModal(gateBtn.getAttribute('data-url')); }); }
+    if (gateBtn) { gateBtn.addEventListener('click', function () { openDonateModal(gateBtn.getAttribute('data-url'), isProg); }); }
   }
 
   /* ------------------------------------------------------------- contatti */
@@ -561,12 +578,14 @@
     var sel = $('#f-plugin');
     var generalLabel = tUI('form.topic.general');
     var opts = '<option value="' + esc(generalLabel) + '">' + esc(generalLabel) + '</option>';
-    for (var i = 0; i < PLUGINS.length; i++) {
-      opts += '<option value="' + esc(PLUGINS[i].name) + '">' + esc(PLUGINS[i].name) + '</option>';
+    var topics = programs().concat(PLUGINS);
+    for (var i = 0; i < topics.length; i++) {
+      opts += '<option value="' + esc(topics[i].name) + '">' + esc(topics[i].name) + '</option>';
     }
     sel.innerHTML = opts;
     var pre = /[?&]plugin=([a-z0-9_]+)/.exec(location.search);
-    if (pre && byId(pre[1]) >= 0) { sel.value = PLUGINS[byId(pre[1])].name; }
+    var preItem = pre ? findItem(pre[1]) : null;
+    if (preItem) { sel.value = preItem.list[preItem.idx].name; }
 
     var form = $('#contact-form'), status = $('#f-status'), btn = $('#f-send');
     function say(kind, html) {

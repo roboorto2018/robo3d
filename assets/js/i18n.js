@@ -67,6 +67,7 @@ function applyStaticI18n() {
 
 var I18N_UI = {
   it: {
+    'nav.programs': "Programmi", 'programs.eyebrow': "I programmi", 'programs.h2': "Programmi che lavorano accanto a SketchUp", 'programs.lead': "Non sono plugin: sono programmi per Windows che si aprono da soli, senza installazione, e usano lo SketchUp già installato sul computer.", 'program.download': "Scarica (.exe)", 'program.allbtn': "Tutti i programmi", 'cat.Programma': "Programma", 'donate.title.program': "Ti è utile questo programma?",
     'nav.plugin': 'Plugin', 'nav.install': 'Installazione', 'nav.contact': 'Contatti',
     'cat.Modellazione': 'Modellazione', 'cat.Distribuzione': 'Distribuzione', 'cat.Organizzazione': 'Organizzazione', 'cat.Ottimizzazione': 'Ottimizzazione', 'cat.Produttività': 'Produttività', 'cat.Sviluppo': 'Sviluppo',
     'lang.title': 'Cambia lingua', 'lang.label': 'Lingua',
@@ -125,6 +126,7 @@ var I18N_UI = {
     'form.subject.formsubmit': 'Richiesta informazioni dal sito Robo Tools — ', 'form.subject.mailto': 'Richiesta informazioni — '
   },
   en: {
+    'nav.programs': "Programs", 'programs.eyebrow': "The programs", 'programs.h2': "Programs that work next to SketchUp", 'programs.lead': "They are not plugins: they are Windows programs that open on their own, with no installation, and use the SketchUp already installed on the computer.", 'program.download': "Download (.exe)", 'program.allbtn': "All programs", 'cat.Programma': "Program", 'donate.title.program': "Is this program useful to you?",
     'nav.plugin': 'Plugins', 'nav.install': 'Installation', 'nav.contact': 'Contact',
     'cat.Modellazione': 'Modeling', 'cat.Distribuzione': 'Distribution', 'cat.Organizzazione': 'Organization', 'cat.Ottimizzazione': 'Optimization', 'cat.Produttività': 'Productivity', 'cat.Sviluppo': 'Development',
     'lang.title': 'Change language', 'lang.label': 'Language',
@@ -183,6 +185,7 @@ var I18N_UI = {
     'form.subject.formsubmit': 'Information request from the Robo Tools site — ', 'form.subject.mailto': 'Information request — '
   },
   de: {
+    'nav.programs': "Programme", 'programs.eyebrow': "Die Programme", 'programs.h2': "Programme, die neben SketchUp arbeiten", 'programs.lead': "Es sind keine Plugins: Es sind Windows-Programme, die sich ohne Installation selbst öffnen und das bereits auf dem Computer installierte SketchUp verwenden.", 'program.download': "Herunterladen (.exe)", 'program.allbtn': "Alle Programme", 'cat.Programma': "Programm", 'donate.title.program': "Ist Ihnen dieses Programm nützlich?",
     'nav.plugin': 'Plugins', 'nav.install': 'Installation', 'nav.contact': 'Kontakt',
     'cat.Modellazione': 'Modellierung', 'cat.Distribuzione': 'Verteilung', 'cat.Organizzazione': 'Organisation', 'cat.Ottimizzazione': 'Optimierung', 'cat.Produttività': 'Produktivität', 'cat.Sviluppo': 'Entwicklung',
     'lang.title': 'Sprache ändern', 'lang.label': 'Sprache',
@@ -241,6 +244,7 @@ var I18N_UI = {
     'form.subject.formsubmit': 'Informationsanfrage von der Robo-Tools-Website — ', 'form.subject.mailto': 'Informationsanfrage — '
   },
   fr: {
+    'nav.programs': "Programmes", 'programs.eyebrow': "Les programmes", 'programs.h2': "Des programmes qui travaillent à côté de SketchUp", 'programs.lead': "Ce ne sont pas des plugins : ce sont des programmes Windows qui s’ouvrent seuls, sans installation, et utilisent le SketchUp déjà installé sur l’ordinateur.", 'program.download': "Télécharger (.exe)", 'program.allbtn': "Tous les programmes", 'cat.Programma': "Programme", 'donate.title.program': "Ce programme vous est-il utile ?",
     'nav.plugin': 'Plugins', 'nav.install': 'Installation', 'nav.contact': 'Contact',
     'cat.Modellazione': 'Modélisation', 'cat.Distribuzione': 'Distribution', 'cat.Organizzazione': 'Organisation', 'cat.Ottimizzazione': 'Optimisation', 'cat.Produttività': 'Productivité', 'cat.Sviluppo': 'Développement',
     'lang.title': 'Changer de langue', 'lang.label': 'Langue',
@@ -299,6 +303,7 @@ var I18N_UI = {
     'form.subject.formsubmit': 'Demande d\'information depuis le site Robo Tools — ', 'form.subject.mailto': 'Demande d\'information — '
   },
   es: {
+    'nav.programs': "Programas", 'programs.eyebrow': "Los programas", 'programs.h2': "Programas que trabajan junto a SketchUp", 'programs.lead': "No son plugins: son programas para Windows que se abren solos, sin instalación, y usan el SketchUp ya instalado en el ordenador.", 'program.download': "Descargar (.exe)", 'program.allbtn': "Todos los programas", 'cat.Programma': "Programa", 'donate.title.program': "¿Te resulta útil este programa?",
     'nav.plugin': 'Plugins', 'nav.install': 'Instalación', 'nav.contact': 'Contacto',
     'cat.Modellazione': 'Modelado', 'cat.Distribuzione': 'Distribución', 'cat.Organizzazione': 'Organización', 'cat.Ottimizzazione': 'Optimización', 'cat.Produttività': 'Productividad', 'cat.Sviluppo': 'Desarrollo',
     'lang.title': 'Cambiar idioma', 'lang.label': 'Idioma',

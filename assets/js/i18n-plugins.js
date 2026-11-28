@@ -3843,3 +3843,182 @@ I18N_TOOLBARS.en.mold = { 'mold2.png': "robo mold: bend an object onto a surface
 I18N_TOOLBARS.de.mold = { 'mold2.png': "robo mold: ein Objekt auf eine Fläche biegen" };
 I18N_TOOLBARS.fr.mold = { 'mold2.png': "robo mold : plier un objet sur une surface" };
 I18N_TOOLBARS.es.mold = { 'mold2.png': "robo mold: doblar un objeto sobre una superficie" };
+
+/* ================================================================ CONVERSION (programma, vedi PROGRAMS in data.js) */
+/* La finestra di robo_conversion è in italiano e in inglese: in DE/FR/ES i nomi dei pulsanti sono quelli inglesi. */
+I18N_PLUGINS.en.conversion = {
+  compat: "Windows 10 and 11, with SketchUp 2021 – 2027 installed",
+  tagline: "Saves SketchUp files (.skp) in the format of an older version, from SketchUp 2021 down to SketchUp 3: single files, whole folders or automatically.",
+  simple: "Choose the output version, choose a folder or drop the files on the window, and press Convert the folder. The converted copies go to the convertiti_<year> folder; the original files are never touched. It is not a plugin: it is a Windows program that opens on its own and uses the SketchUp already installed on the computer.",
+  installNote: "Windows only (10 and 11): it does not work on macOS. SketchUp 2021 or newer must already be installed: robo_conversion uses the engine (the SketchUp SDK) of the installed SketchUp. Nothing to install: download the .exe file and open it. Windows may warn that the program is not signed: choose “More info” and then “Run anyway”.",
+  spotlight: {
+    badge: 'Before you start', h2: 'Recommendations',
+    text: ["Read them before converting: going to an older version is not a plain copy."],
+    items: [
+      { t: 'Windows only', d: "robo_conversion is a program for Windows 10 and 11: there is no macOS version.", c: '#16171a' },
+      { t: 'SketchUp must be installed', d: "robo_conversion does not contain the SketchUp engine: it uses the one of the SketchUp 2021 – 2027 installed on the computer (the newest, when there are several). Without SketchUp, an alarm message at start says the program cannot be used.", c: '#0064be' },
+      { t: 'The newest version it reads', d: "It is the one of the installed SketchUp: a file saved with a newer SketchUp may not open. Update SketchUp to read newer files.", c: '#1c8a3a' },
+      { t: 'What is lost', d: "What SketchUp added after the chosen version is lost or simplified: for example tag folders (from SketchUp 2021), dashed tag lines (from SketchUp 2019), the photoreal materials and the environments of SketchUp 2025. Geometry, groups, components, plain materials, tags and scenes usually stay.", c: '#e08a00' },
+      { t: 'Keep the originals', d: "Opening the converted file in a new SketchUp does not bring back what was lost. This is why the program never touches the original: keep it and go on working on it.", c: '#e02424' },
+      { t: 'Check before you hand it over', d: "Open the converted file in the SketchUp version it is meant for and check that it is as you need it, above all with very old versions (SketchUp 8 and earlier).", c: '#7a4fc4' }
+    ]
+  },
+  intro: ["robo_conversion converts SketchUp models to the format of an older version, so they open in SketchUp 2017, 2014, 8 or earlier too. It works on single files, on whole folders with their sub-folders, or it watches a folder and converts every new file by itself.", "The conversion is made by Trimble’s SketchUp SDK, the same engine as SketchUp: robo_conversion uses the one of the SketchUp already installed on the computer. This is why it works only when SketchUp 2021 or newer is installed, and the newest version it can read is the one of the installed SketchUp."],
+  main: [
+    { t: 'Output version', d: "From SketchUp 2021 – 2027 (the current format) down to SketchUp 3, chosen from a list." },
+    { t: 'Whole folders', d: "Convert a folder with one click, sub-folders too, which keep their structure inside convertiti_<year>." },
+    { t: 'Drop or browse', d: "Drop .skp files or folders on the window, or choose them with Browse files." },
+    { t: 'Automatically', d: "The chosen folder is watched: every new or changed .skp file is converted as soon as it stops changing." },
+    { t: 'Text after the name', d: "With Add to the name the file becomes model_2017.skp; the text is the year of the version, or the one you write." },
+    { t: 'Warning and end of the conversion', d: "Before a folder is converted, a warning explains what is lost; at the end a beep and the message Conversion finished with done, skipped and errors." }
+  ],
+  steps: ["Check that SketchUp 2021 or newer is installed, download robo_conversion.exe and open it: the line under the title says which SketchUp engine it uses.", "In the light blue box choose the output version, what to do when the converted file is already there and, if you like, a text to add to the name.", "In the light green box choose the folder and press Convert the folder; read the warning and confirm with Convert. Or drop the files in the light orange box.", "Follow the files in the violet list; at the end you hear a beep and Conversion finished appears. Open the folder shows the converted files."],
+  how: [
+    { t: 'The problem it solves', d: "A file saved with a recent SketchUp does not open in an older version: “The file was created in a newer version of SketchUp” appears. Opening and saving many files by hand, one by one, takes time." },
+    { t: 'The engine', d: "robo_conversion loads the SketchUp SDK (SketchUpAPI.dll) of the installed SketchUp, the newest when there are several, or the one put in the sdk folder next to the program. It opens each file and saves it in the chosen version, as SketchUp does." },
+    { t: 'One file at a time, no half files', d: "The files are converted one after the other. Each one is first written under a temporary name and renamed only at the end, so a half-written file never has the final name." },
+    { t: 'Where the files go', d: "To the convertiti_<year> folder inside the chosen folder, or next to each single file. The convertiti_* folders are never converted again. When the file is already there: Skip, Overwrite or Rename (name_1.skp)." },
+    { t: 'The automatic conversion', d: "With Convert automatically the folder is watched: first the files already there are converted, then every new or changed file, when its size has not changed for 2 seconds." },
+    { t: 'Command line', d: "robo_conversion --to 2017 -r --suffix 2017 \"D:\\Projects\" converts without opening the window and prints one line per file." }
+  ],
+  pros: ["From SketchUp 2021 – 2027 down to SketchUp 3", "Whole folders, sub-folders, drop and browse", "Automatic conversion of a folder", "The originals are never touched", "Nothing to install: one .exe file", "Warning about what is lost, beep and Conversion finished", "Help in Italian and English"],
+  solves: [
+    { p: 'A client with an old SketchUp cannot open your files.', s: 'Convert the file to their version in a few seconds.' },
+    { p: 'A library of models to take back to an old version, file by file.', s: 'A whole folder, with its sub-folders, in one click.' },
+    { p: 'New files have to be converted by hand every time.', s: 'The automatic conversion converts them as soon as they reach the folder.' },
+    { p: 'The risk of spoiling the original.', s: 'The converted copies go to a separate folder; the original stays as it is.' }
+  ],
+  specs: [["Type", "Windows program (not a plugin)"], ["Requires", "SketchUp 2021 or newer installed"], ["Output versions", "2021 – 2027, 2020, 2019 … 2013, 8, 7, 6, 5, 4, 3"], ["Installation", "None: one .exe file"], ["Window languages", "Italian and English"], ["Command line", "robo_conversion --to <year> [-r] [--overwrite | --rename] [--suffix <text>]"], ["Trademarks", "SketchUp and Trimble are trademarks of Trimble Inc.; robo_conversion is not made or endorsed by Trimble"]]
+};
+I18N_PLUGINS.de.conversion = {
+  compat: "Windows 10 und 11, mit installiertem SketchUp 2021 – 2027",
+  tagline: "Speichert SketchUp-Dateien (.skp) im Format einer älteren Version, von SketchUp 2021 bis SketchUp 3: einzelne Dateien, ganze Ordner oder automatisch.",
+  simple: "Wählen Sie die Ausgabeversion, wählen Sie einen Ordner oder ziehen Sie die Dateien auf das Fenster, und drücken Sie „Convert the folder“. Die umgewandelten Kopien kommen in den Ordner convertiti_<Jahr>; die Originaldateien werden nie verändert. Es ist kein Plugin: Es ist ein Windows-Programm, das sich selbst öffnet und das bereits auf dem Computer installierte SketchUp verwendet.",
+  installNote: "Nur für Windows (10 und 11): Es funktioniert nicht unter macOS. SketchUp 2021 oder neuer muss bereits installiert sein: robo_conversion verwendet die Engine (das SketchUp SDK) des installierten SketchUp. Keine Installation nötig: Laden Sie die .exe-Datei herunter und öffnen Sie sie. Windows kann warnen, dass das Programm nicht signiert ist: Wählen Sie „Weitere Informationen“ und dann „Trotzdem ausführen“.",
+  spotlight: {
+    badge: 'Bevor Sie beginnen', h2: 'Empfehlungen',
+    text: ["Lesen Sie sie vor dem Umwandeln: Der Wechsel zu einer älteren Version ist keine einfache Kopie."],
+    items: [
+      { t: 'Nur für Windows', d: "robo_conversion ist ein Programm für Windows 10 und 11: Es gibt keine Version für macOS.", c: '#16171a' },
+      { t: 'SketchUp muss installiert sein', d: "robo_conversion enthält die SketchUp-Engine nicht: Es verwendet die des auf dem Computer installierten SketchUp 2021 – 2027 (die neueste, wenn mehrere vorhanden sind). Ohne SketchUp meldet beim Start eine Warnung, dass das Programm nicht verwendet werden kann.", c: '#0064be' },
+      { t: 'Die neueste Version, die es liest', d: "Es ist die des installierten SketchUp: Eine mit einem neueren SketchUp gespeicherte Datei lässt sich eventuell nicht öffnen. Aktualisieren Sie SketchUp, um neuere Dateien zu lesen.", c: '#1c8a3a' },
+      { t: 'Was verloren geht', d: "Was SketchUp nach der gewählten Version hinzugefügt hat, geht verloren oder wird vereinfacht: zum Beispiel Tag-Ordner (ab SketchUp 2021), gestrichelte Tag-Linien (ab SketchUp 2019), die fotorealistischen Materialien und die Umgebungen von SketchUp 2025. Geometrie, Gruppen, Komponenten, einfache Materialien, Tags und Szenen bleiben in der Regel erhalten.", c: '#e08a00' },
+      { t: 'Behalten Sie die Originale', d: "Das Öffnen der umgewandelten Datei in einem neuen SketchUp holt das Verlorene nicht zurück. Deshalb verändert das Programm das Original nie: Bewahren Sie es auf und arbeiten Sie damit weiter.", c: '#e02424' },
+      { t: 'Prüfen Sie vor der Weitergabe', d: "Öffnen Sie die umgewandelte Datei in der SketchUp-Version, für die sie bestimmt ist, und prüfen Sie, ob sie Ihren Anforderungen entspricht, vor allem bei sehr alten Versionen (SketchUp 8 und früher).", c: '#7a4fc4' }
+    ]
+  },
+  intro: ["robo_conversion wandelt SketchUp-Modelle in das Format einer älteren Version um, sodass sie sich auch in SketchUp 2017, 2014, 8 oder früher öffnen lassen. Es arbeitet mit einzelnen Dateien, mit ganzen Ordnern samt Unterordnern, oder es überwacht einen Ordner und wandelt jede neue Datei selbst um.", "Die Umwandlung übernimmt das SketchUp SDK von Trimble, dieselbe Engine wie SketchUp: robo_conversion verwendet die des bereits auf dem Computer installierten SketchUp. Deshalb funktioniert es nur, wenn SketchUp 2021 oder neuer installiert ist, und die neueste lesbare Version ist die des installierten SketchUp."],
+  main: [
+    { t: 'Ausgabeversion', d: "Von SketchUp 2021 – 2027 (dem aktuellen Format) bis SketchUp 3, aus einer Liste gewählt." },
+    { t: 'Ganze Ordner', d: "Wandeln Sie einen Ordner mit einem Klick um, auch mit Unterordnern, die ihre Struktur in convertiti_<Jahr> behalten." },
+    { t: 'Ziehen oder durchsuchen', d: "Ziehen Sie .skp-Dateien oder Ordner auf das Fenster, oder wählen Sie sie mit „Browse files“." },
+    { t: 'Automatisch', d: "Der gewählte Ordner wird überwacht: Jede neue oder geänderte .skp-Datei wird umgewandelt, sobald sie sich nicht mehr ändert." },
+    { t: 'Text nach dem Namen', d: "Mit „Add to the name“ wird die Datei zu modell_2017.skp; der Text ist das Jahr der Version oder der, den Sie schreiben." },
+    { t: 'Warnung und Ende der Umwandlung', d: "Vor der Umwandlung eines Ordners erklärt eine Warnung, was verloren geht; am Ende ein Piepton und die Meldung „Conversion finished“ mit erledigten, übersprungenen und fehlerhaften Dateien." }
+  ],
+  steps: ["Prüfen Sie, dass SketchUp 2021 oder neuer installiert ist, laden Sie robo_conversion.exe herunter und öffnen Sie es: Die Zeile unter dem Titel zeigt, welche SketchUp-Engine verwendet wird.", "Im hellblauen Feld wählen Sie die Ausgabeversion, was geschehen soll, wenn die umgewandelte Datei schon existiert, und auf Wunsch einen Text für den Namen.", "Im hellgrünen Feld wählen Sie den Ordner und drücken „Convert the folder“; lesen Sie die Warnung und bestätigen Sie mit „Convert“. Oder ziehen Sie die Dateien in das hellorange Feld.", "Verfolgen Sie die Dateien in der violetten Liste; am Ende hören Sie einen Piepton und „Conversion finished“ erscheint. „Open the folder“ zeigt die umgewandelten Dateien."],
+  how: [
+    { t: 'Das Problem, das es löst', d: "Eine mit einem aktuellen SketchUp gespeicherte Datei öffnet sich nicht in einer älteren Version: „The file was created in a newer version of SketchUp“ erscheint. Viele Dateien einzeln von Hand zu öffnen und zu speichern kostet Zeit." },
+    { t: 'Die Engine', d: "robo_conversion lädt das SketchUp SDK (SketchUpAPI.dll) des installierten SketchUp, das neueste bei mehreren, oder das im Ordner sdk neben dem Programm. Es öffnet jede Datei und speichert sie in der gewählten Version, wie SketchUp." },
+    { t: 'Eine Datei nach der anderen, keine halben Dateien', d: "Die Dateien werden nacheinander umgewandelt. Jede wird zuerst unter einem temporären Namen geschrieben und erst am Ende umbenannt, sodass eine halb geschriebene Datei nie den endgültigen Namen hat." },
+    { t: 'Wohin die Dateien kommen', d: "In den Ordner convertiti_<Jahr> im gewählten Ordner oder neben jede einzelne Datei. Die Ordner convertiti_* werden nie erneut umgewandelt. Wenn die Datei schon existiert: Skip, Overwrite oder Rename (name_1.skp)." },
+    { t: 'Die automatische Umwandlung', d: "Mit „Convert automatically“ wird der Ordner überwacht: Zuerst werden die vorhandenen Dateien umgewandelt, dann jede neue oder geänderte Datei, wenn sich ihre Größe 2 Sekunden lang nicht ändert." },
+    { t: 'Befehlszeile', d: "robo_conversion --to 2017 -r --suffix 2017 \"D:\\Projekte\" wandelt um, ohne das Fenster zu öffnen, und gibt eine Zeile pro Datei aus." }
+  ],
+  pros: ["Von SketchUp 2021 – 2027 bis SketchUp 3", "Ganze Ordner, Unterordner, Ziehen und Durchsuchen", "Automatische Umwandlung eines Ordners", "Die Originale werden nie verändert", "Keine Installation: eine einzige .exe-Datei", "Warnung, was verloren geht, Piepton und „Conversion finished“", "Hilfe auf Italienisch und Englisch"],
+  solves: [
+    { p: 'Ein Kunde mit einem alten SketchUp kann Ihre Dateien nicht öffnen.', s: 'Wandeln Sie die Datei in wenigen Sekunden in seine Version um.' },
+    { p: 'Eine Modellbibliothek muss Datei für Datei auf eine alte Version gebracht werden.', s: 'Ein ganzer Ordner samt Unterordnern mit einem Klick.' },
+    { p: 'Neue Dateien müssen jedes Mal von Hand umgewandelt werden.', s: 'Die automatische Umwandlung wandelt sie um, sobald sie im Ordner ankommen.' },
+    { p: 'Das Risiko, das Original zu beschädigen.', s: 'Die umgewandelten Kopien kommen in einen eigenen Ordner; das Original bleibt unverändert.' }
+  ],
+  specs: [["Typ", "Windows-Programm (kein Plugin)"], ["Voraussetzung", "Installiertes SketchUp 2021 oder neuer"], ["Ausgabeversionen", "2021 – 2027, 2020, 2019 … 2013, 8, 7, 6, 5, 4, 3"], ["Installation", "Keine: eine einzige .exe-Datei"], ["Sprachen des Fensters", "Italienisch und Englisch"], ["Befehlszeile", "robo_conversion --to <Jahr> [-r] [--overwrite | --rename] [--suffix <Text>]"], ["Marken", "SketchUp und Trimble sind Marken von Trimble Inc.; robo_conversion wird nicht von Trimble hergestellt oder unterstützt"]]
+};
+I18N_PLUGINS.fr.conversion = {
+  compat: "Windows 10 et 11, avec SketchUp 2021 – 2027 installé",
+  tagline: "Enregistre les fichiers SketchUp (.skp) au format d’une version plus ancienne, de SketchUp 2021 jusqu’à SketchUp 3 : fichiers seuls, dossiers entiers ou automatiquement.",
+  simple: "Choisissez la version de sortie, choisissez un dossier ou glissez les fichiers sur la fenêtre, puis appuyez sur « Convert the folder ». Les copies converties vont dans le dossier convertiti_<année> ; les fichiers originaux ne sont jamais modifiés. Ce n’est pas un plugin : c’est un programme Windows qui s’ouvre seul et utilise le SketchUp déjà installé sur l’ordinateur.",
+  installNote: "Uniquement pour Windows (10 et 11) : il ne fonctionne pas sous macOS. SketchUp 2021 ou plus récent doit déjà être installé : robo_conversion utilise le moteur (le SketchUp SDK) du SketchUp installé. Rien à installer : téléchargez le fichier .exe et ouvrez-le. Windows peut avertir que le programme n’est pas signé : choisissez « Informations complémentaires » puis « Exécuter quand même ».",
+  spotlight: {
+    badge: 'Avant de commencer', h2: 'Recommandations',
+    text: ["Lisez-les avant de convertir : passer à une version plus ancienne n’est pas une simple copie."],
+    items: [
+      { t: 'Uniquement pour Windows', d: "robo_conversion est un programme pour Windows 10 et 11 : il n’existe pas de version pour macOS.", c: '#16171a' },
+      { t: 'SketchUp doit être installé', d: "robo_conversion ne contient pas le moteur de SketchUp : il utilise celui du SketchUp 2021 – 2027 installé sur l’ordinateur (le plus récent s’il y en a plusieurs). Sans SketchUp, un message d’alarme au démarrage indique que le programme ne peut pas être utilisé.", c: '#0064be' },
+      { t: 'La version la plus récente qu’il lit', d: "C’est celle du SketchUp installé : un fichier enregistré avec un SketchUp plus récent peut ne pas s’ouvrir. Mettez SketchUp à jour pour lire les fichiers plus récents.", c: '#1c8a3a' },
+      { t: 'Ce qui est perdu', d: "Ce que SketchUp a ajouté après la version choisie est perdu ou simplifié : par exemple les dossiers de balises (depuis SketchUp 2021), les tirets des lignes des balises (depuis SketchUp 2019), les matériaux photoréalistes et les environnements de SketchUp 2025. La géométrie, les groupes, les composants, les matériaux simples, les balises et les scènes restent en général.", c: '#e08a00' },
+      { t: 'Gardez les originaux', d: "Rouvrir le fichier converti dans un SketchUp récent ne récupère pas ce qui a été perdu. C’est pourquoi le programme ne touche jamais l’original : conservez-le et continuez à travailler dessus.", c: '#e02424' },
+      { t: 'Vérifiez avant de livrer', d: "Ouvrez le fichier converti dans la version de SketchUp à laquelle il est destiné et vérifiez qu’il correspond à vos besoins, surtout avec les versions très anciennes (SketchUp 8 et antérieures).", c: '#7a4fc4' }
+    ]
+  },
+  intro: ["robo_conversion convertit les modèles SketchUp au format d’une version plus ancienne, pour qu’ils s’ouvrent aussi dans SketchUp 2017, 2014, 8 ou antérieur. Il travaille sur des fichiers seuls, sur des dossiers entiers avec leurs sous-dossiers, ou il surveille un dossier et convertit tout seul chaque nouveau fichier.", "La conversion est faite par le SketchUp SDK de Trimble, le même moteur que SketchUp : robo_conversion utilise celui du SketchUp déjà installé sur l’ordinateur. C’est pourquoi il ne fonctionne que si SketchUp 2021 ou plus récent est installé, et la version la plus récente qu’il sait lire est celle du SketchUp installé."],
+  main: [
+    { t: 'Version de sortie', d: "De SketchUp 2021 – 2027 (le format actuel) jusqu’à SketchUp 3, choisie dans une liste." },
+    { t: 'Dossiers entiers', d: "Convertissez un dossier en un clic, sous-dossiers compris, qui gardent leur structure dans convertiti_<année>." },
+    { t: 'Glisser ou parcourir', d: "Glissez des fichiers .skp ou des dossiers sur la fenêtre, ou choisissez-les avec « Browse files »." },
+    { t: 'Automatiquement', d: "Le dossier choisi est surveillé : chaque fichier .skp nouveau ou modifié est converti dès qu’il cesse de changer." },
+    { t: 'Texte après le nom', d: "Avec « Add to the name » le fichier devient modele_2017.skp ; le texte est l’année de la version, ou celui que vous écrivez." },
+    { t: 'Avertissement et fin de conversion', d: "Avant de convertir un dossier, un avertissement explique ce qui est perdu ; à la fin un bip et le message « Conversion finished » avec les fichiers faits, ignorés et en erreur." }
+  ],
+  steps: ["Vérifiez que SketchUp 2021 ou plus récent est installé, téléchargez robo_conversion.exe et ouvrez-le : la ligne sous le titre indique quel moteur SketchUp il utilise.", "Dans le cadre bleu clair, choisissez la version de sortie, ce qu’il faut faire si le fichier converti existe déjà et, si vous le souhaitez, un texte à ajouter au nom.", "Dans le cadre vert clair, choisissez le dossier et appuyez sur « Convert the folder » ; lisez l’avertissement et confirmez avec « Convert ». Ou glissez les fichiers dans le cadre orange clair.", "Suivez les fichiers dans la liste violette ; à la fin vous entendez un bip et « Conversion finished » apparaît. « Open the folder » montre les fichiers convertis."],
+  how: [
+    { t: 'Le problème qu’il résout', d: "Un fichier enregistré avec un SketchUp récent ne s’ouvre pas dans une version plus ancienne : « The file was created in a newer version of SketchUp » apparaît. Rouvrir et enregistrer beaucoup de fichiers à la main, un par un, prend du temps." },
+    { t: 'Le moteur', d: "robo_conversion charge le SketchUp SDK (SketchUpAPI.dll) du SketchUp installé, le plus récent s’il y en a plusieurs, ou celui placé dans le dossier sdk à côté du programme. Il ouvre chaque fichier et l’enregistre dans la version choisie, comme le fait SketchUp." },
+    { t: 'Un fichier à la fois, pas de fichier à moitié', d: "Les fichiers sont convertis l’un après l’autre. Chacun est d’abord écrit sous un nom temporaire et renommé seulement à la fin : un fichier à moitié écrit n’a jamais le nom final." },
+    { t: 'Où vont les fichiers', d: "Dans le dossier convertiti_<année> à l’intérieur du dossier choisi, ou à côté de chaque fichier seul. Les dossiers convertiti_* ne sont jamais reconvertis. Si le fichier existe déjà : Skip, Overwrite ou Rename (name_1.skp)." },
+    { t: 'La conversion automatique', d: "Avec « Convert automatically » le dossier est surveillé : d’abord les fichiers déjà présents sont convertis, puis chaque fichier nouveau ou modifié, quand sa taille ne change plus pendant 2 secondes." },
+    { t: 'Ligne de commande', d: "robo_conversion --to 2017 -r --suffix 2017 \"D:\\Projets\" convertit sans ouvrir la fenêtre et écrit une ligne par fichier." }
+  ],
+  pros: ["De SketchUp 2021 – 2027 jusqu’à SketchUp 3", "Dossiers entiers, sous-dossiers, glisser et parcourir", "Conversion automatique d’un dossier", "Les originaux ne sont jamais modifiés", "Rien à installer : un seul fichier .exe", "Avertissement sur ce qui est perdu, bip et « Conversion finished »", "Aide en italien et en anglais"],
+  solves: [
+    { p: 'Un client avec un ancien SketchUp ne peut pas ouvrir vos fichiers.', s: 'Convertissez le fichier dans sa version en quelques secondes.' },
+    { p: 'Une bibliothèque de modèles à ramener à une ancienne version, fichier par fichier.', s: 'Un dossier entier, avec ses sous-dossiers, en un clic.' },
+    { p: 'Les nouveaux fichiers doivent être convertis à la main à chaque fois.', s: 'La conversion automatique les convertit dès qu’ils arrivent dans le dossier.' },
+    { p: 'Le risque d’abîmer l’original.', s: 'Les copies converties vont dans un dossier à part ; l’original reste tel quel.' }
+  ],
+  specs: [["Type", "Programme Windows (pas un plugin)"], ["Nécessite", "SketchUp 2021 ou plus récent installé"], ["Versions de sortie", "2021 – 2027, 2020, 2019 … 2013, 8, 7, 6, 5, 4, 3"], ["Installation", "Aucune : un seul fichier .exe"], ["Langues de la fenêtre", "Italien et anglais"], ["Ligne de commande", "robo_conversion --to <année> [-r] [--overwrite | --rename] [--suffix <texte>]"], ["Marques", "SketchUp et Trimble sont des marques de Trimble Inc. ; robo_conversion n’est ni réalisé ni approuvé par Trimble"]]
+};
+I18N_PLUGINS.es.conversion = {
+  compat: "Windows 10 y 11, con SketchUp 2021 – 2027 instalado",
+  tagline: "Guarda los archivos de SketchUp (.skp) en el formato de una versión más antigua, de SketchUp 2021 hasta SketchUp 3: archivos sueltos, carpetas enteras o en automático.",
+  simple: "Elige la versión de salida, elige una carpeta o arrastra los archivos a la ventana, y pulsa «Convert the folder». Las copias convertidas van a la carpeta convertiti_<año>; los archivos originales nunca se tocan. No es un plugin: es un programa para Windows que se abre solo y usa el SketchUp ya instalado en el ordenador.",
+  installNote: "Solo para Windows (10 y 11): no funciona en macOS. Debe estar instalado SketchUp 2021 o más reciente: robo_conversion usa el motor (el SketchUp SDK) del SketchUp instalado. No se instala: descarga el archivo .exe y ábrelo. Windows puede avisar de que el programa no está firmado: elige «Más información» y luego «Ejecutar de todas formas».",
+  spotlight: {
+    badge: 'Antes de empezar', h2: 'Recomendaciones',
+    text: ["Léelas antes de convertir: pasar a una versión más antigua no es una simple copia."],
+    items: [
+      { t: 'Solo para Windows', d: "robo_conversion es un programa para Windows 10 y 11: no hay versión para macOS.", c: '#16171a' },
+      { t: 'SketchUp debe estar instalado', d: "robo_conversion no contiene el motor de SketchUp: usa el del SketchUp 2021 – 2027 instalado en el ordenador (el más reciente, si hay varios). Sin SketchUp, al arrancar un mensaje de alarma dice que el programa no se puede usar.", c: '#0064be' },
+      { t: 'La versión más reciente que lee', d: "Es la del SketchUp instalado: un archivo guardado con un SketchUp más nuevo puede no abrirse. Para leer archivos más nuevos, actualiza SketchUp.", c: '#1c8a3a' },
+      { t: 'Qué se pierde', d: "Lo que SketchUp añadió después de la versión elegida se pierde o se simplifica: por ejemplo las carpetas de etiquetas (desde SketchUp 2021), los trazos discontinuos de las líneas de las etiquetas (desde SketchUp 2019), los materiales fotorrealistas y los entornos de SketchUp 2025. La geometría, los grupos, los componentes, los materiales sencillos, las etiquetas y las escenas suelen mantenerse.", c: '#e08a00' },
+      { t: 'Conserva los originales', d: "Abrir el archivo convertido en un SketchUp nuevo no recupera lo que se ha perdido. Por eso el programa nunca toca el original: consérvalo y sigue trabajando sobre él.", c: '#e02424' },
+      { t: 'Comprueba antes de entregar', d: "Abre el archivo convertido en la versión de SketchUp a la que va destinado y comprueba que está como lo necesitas, sobre todo con versiones muy antiguas (SketchUp 8 y anteriores).", c: '#7a4fc4' }
+    ]
+  },
+  intro: ["robo_conversion convierte los modelos de SketchUp al formato de una versión más antigua, para que se abran también en SketchUp 2017, 2014, 8 o anteriores. Trabaja con archivos sueltos, con carpetas enteras y sus subcarpetas, o vigila una carpeta y convierte solo cada archivo nuevo.", "La conversión la hace el SketchUp SDK de Trimble, el mismo motor que SketchUp: robo_conversion usa el del SketchUp ya instalado en el ordenador. Por eso solo funciona si está instalado SketchUp 2021 o más reciente, y la versión más reciente que sabe leer es la del SketchUp instalado."],
+  main: [
+    { t: 'Versión de salida', d: "De SketchUp 2021 – 2027 (el formato actual) hasta SketchUp 3, elegida en una lista." },
+    { t: 'Carpetas enteras', d: "Convierte una carpeta con un clic, también con subcarpetas, que mantienen su estructura dentro de convertiti_<año>." },
+    { t: 'Arrastrar o examinar', d: "Arrastra archivos .skp o carpetas a la ventana, o elígelos con «Browse files»." },
+    { t: 'En automático', d: "La carpeta elegida se vigila: cada archivo .skp nuevo o modificado se convierte en cuanto deja de cambiar." },
+    { t: 'Texto después del nombre', d: "Con «Add to the name» el archivo pasa a ser modelo_2017.skp; el texto es el año de la versión, o el que escribas." },
+    { t: 'Aviso y fin de la conversión', d: "Antes de convertir una carpeta, un aviso explica qué se pierde; al final, un pitido y el mensaje «Conversion finished» con los archivos hechos, omitidos y con error." }
+  ],
+  steps: ["Comprueba que SketchUp 2021 o más reciente está instalado, descarga robo_conversion.exe y ábrelo: la línea bajo el título indica qué motor de SketchUp usa.", "En el recuadro azul claro elige la versión de salida, qué hacer si el archivo convertido ya existe y, si quieres, un texto para añadir al nombre.", "En el recuadro verde claro elige la carpeta y pulsa «Convert the folder»; lee el aviso y confirma con «Convert». O arrastra los archivos al recuadro naranja claro.", "Sigue los archivos en la lista violeta; al final oyes un pitido y aparece «Conversion finished». «Open the folder» muestra los archivos convertidos."],
+  how: [
+    { t: 'El problema que resuelve', d: "Un archivo guardado con un SketchUp reciente no se abre en una versión más antigua: aparece «The file was created in a newer version of SketchUp». Abrir y guardar a mano muchos archivos, uno por uno, lleva tiempo." },
+    { t: 'El motor', d: "robo_conversion carga el SketchUp SDK (SketchUpAPI.dll) del SketchUp instalado, el más reciente si hay varios, o el que se pone en la carpeta sdk junto al programa. Abre cada archivo y lo guarda en la versión elegida, como hace SketchUp." },
+    { t: 'Un archivo cada vez, sin archivos a medias', d: "Los archivos se convierten uno tras otro. Cada uno se escribe primero con un nombre temporal y se renombra solo al final, así un archivo a medio escribir nunca tiene el nombre final." },
+    { t: 'Dónde van los archivos', d: "A la carpeta convertiti_<año> dentro de la carpeta elegida, o junto a cada archivo suelto. Las carpetas convertiti_* nunca se vuelven a convertir. Si el archivo ya existe: Skip, Overwrite o Rename (name_1.skp)." },
+    { t: 'La conversión automática', d: "Con «Convert automatically» la carpeta se vigila: primero se convierten los archivos que ya están, luego cada archivo nuevo o modificado, cuando su tamaño no cambia durante 2 segundos." },
+    { t: 'Línea de comandos', d: "robo_conversion --to 2017 -r --suffix 2017 \"D:\\Proyectos\" convierte sin abrir la ventana y escribe una línea por archivo." }
+  ],
+  pros: ["De SketchUp 2021 – 2027 hasta SketchUp 3", "Carpetas enteras, subcarpetas, arrastrar y examinar", "Conversión automática de una carpeta", "Los originales nunca se tocan", "Sin instalación: un solo archivo .exe", "Aviso de lo que se pierde, pitido y «Conversion finished»", "Ayuda en italiano e inglés"],
+  solves: [
+    { p: 'Un cliente con un SketchUp antiguo no puede abrir tus archivos.', s: 'Convierte el archivo a su versión en pocos segundos.' },
+    { p: 'Una biblioteca de modelos que hay que llevar a una versión antigua, archivo por archivo.', s: 'Una carpeta entera, con sus subcarpetas, en un clic.' },
+    { p: 'Los archivos nuevos hay que convertirlos a mano cada vez.', s: 'La conversión automática los convierte en cuanto llegan a la carpeta.' },
+    { p: 'El riesgo de estropear el original.', s: 'Las copias convertidas van a una carpeta aparte; el original queda como está.' }
+  ],
+  specs: [["Tipo", "Programa para Windows (no un plugin)"], ["Requiere", "SketchUp 2021 o más reciente instalado"], ["Versiones de salida", "2021 – 2027, 2020, 2019 … 2013, 8, 7, 6, 5, 4, 3"], ["Instalación", "Ninguna: un solo archivo .exe"], ["Idiomas de la ventana", "Italiano e inglés"], ["Línea de comandos", "robo_conversion --to <año> [-r] [--overwrite | --rename] [--suffix <texto>]"], ["Marcas", "SketchUp y Trimble son marcas de Trimble Inc.; robo_conversion no está hecho ni aprobado por Trimble"]]
+};
