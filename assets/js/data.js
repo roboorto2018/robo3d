@@ -1021,7 +1021,7 @@ var PROGRAMS = [
     program: true,
     donationPrompt: true,
     icon: 'assets/img/icons/conversion.svg',
-    images: ['assets/img/screenshots/conversion-3.png'],
+    images: ['assets/img/screenshots/conversion-4.png'],
     downloadUrl: 'https://github.com/roboorto2018/robo3d/releases/download/downloads/robo_conversion.exe',
     compat: 'Windows 10 e 11, con SketchUp 2021 – 2027 installato',
     tagline: "Salva i file SketchUp (.skp) nel formato di una versione più vecchia, da SketchUp 2027 fino a SketchUp 3: file singoli, cartelle intere o in automatico.",
