@@ -292,7 +292,7 @@
     '<g transform="translate(139 122.5) scale(.45) translate(-139 -122.5)"><polygon points="100,100 177.9,55 177.9,145 100,190" fill="#9a9ca3"/></g></svg>';
 
   /* brand wordmark: "robo" logo image (same height as the nameplate text) + "Tools" */
-  var BRAND_WORD = '<span class="brand-word"><img src="assets/img/logo-robo-word.png" alt="robo"><span>Tools</span></span>';
+  var BRAND_WORD = '<span class="brand-word notranslate" translate="no"><img src="assets/img/logo-robo-word.png" alt="robo"><span>Tools</span></span>';
 
   var CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>';
   var ARROW = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
@@ -649,7 +649,59 @@
     });
   }
 
+  /* Rule for ever (2026-11-30): the names of the plugins, of the programs and "Robo Tools" are always in English, in every
+     language of the site and also when the browser translates the page. Every place that shows one, written now or later, is
+     marked translate="no" (class "notranslate" for Google Translate). */
+  function keepNames() {
+    var names = ['Robo Tools'], list = PLUGINS.concat(typeof PROGRAMS === 'undefined' ? [] : PROGRAMS), i;
+    for (i = 0; i < list.length; i++) { names.push(list[i].name); }
+    names.sort(function (a, b) { return b.length - a.length; }); // "robo fillet 3d" before "robo fillet"
+    var pattern = names.map(function (n) { return n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }).join('|');
+    var find = new RegExp(pattern, 'i'), split = new RegExp('(' + pattern + ')', 'i');
+
+    function keep(el) { el.setAttribute('translate', 'no'); el.classList.add('notranslate'); }
+
+    function protect(root) {
+      var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), found = [], node;
+      while ((node = walker.nextNode())) { if (find.test(node.nodeValue)) { found.push(node); } }
+      found.forEach(function (text) {
+        var parent = text.parentNode;
+        if (!parent || /^(SCRIPT|STYLE|TEXTAREA)$/.test(parent.nodeName) || (parent.closest && parent.closest('[translate="no"]'))) { return; }
+        if (parent.nodeName === 'OPTION') { keep(parent); return; } // an option holds text only
+        var box = document.createDocumentFragment();
+        text.nodeValue.split(split).forEach(function (part, k) {
+          if (!part) { return; }
+          if (k % 2) {
+            var span = document.createElement('span');
+            keep(span);
+            span.textContent = part;
+            box.appendChild(span);
+          } else {
+            box.appendChild(document.createTextNode(part));
+          }
+        });
+        parent.replaceChild(box, text);
+      });
+    }
+
+    Array.prototype.forEach.call(document.querySelectorAll('.brand-word'), keep);
+    protect(document.body);
+    new MutationObserver(function (changes) {
+      changes.forEach(function (c) {
+        Array.prototype.forEach.call(c.addedNodes, function (added) {
+          if (added.nodeType === 1) {
+            Array.prototype.forEach.call(added.querySelectorAll('.brand-word'), keep);
+            protect(added);
+          } else if (added.nodeType === 3 && added.parentNode) {
+            protect(added.parentNode);
+          }
+        });
+      });
+    }).observe(document.body, { childList: true, subtree: true });
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     if ($('#grid')) { home(); } else if ($('#plugin-root')) { plugin(); } else if ($('#contact-form')) { contact(); }
+    keepNames();
   });
 }());

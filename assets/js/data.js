@@ -19,7 +19,7 @@ var CATEGORIES = ['Modellazione', 'Distribuzione', 'Organizzazione', 'Ottimizzaz
 var PLUGINS = [
   /* ------------------------------------------------------------------ BASEFORM */
   {
-    id: 'baseform', name: 'robo baseform', version: '2.4', os: 'both', category: 'Modellazione', hue: 12,
+    id: 'baseform', name: 'robo baseform', version: '2.5', os: 'both', category: 'Modellazione', hue: 12,
     donationPrompt: true,
     video: 'HNateALn77s',
     images: ['assets/img/screenshots/baseform-1.jpg', 'assets/img/screenshots/baseform-2.jpg'],
@@ -36,7 +36,7 @@ var PLUGINS = [
 
   /* --------------------------------------------------------------- BOOLEAN */
   {
-    id: 'boolean', name: 'robo boolean', version: '1.3', os: 'both', category: 'Modellazione', hue: 0,
+    id: 'boolean', name: 'robo boolean', version: '1.4', os: 'both', category: 'Modellazione', hue: 0,
     noDownload: true, installer: true,
     videos: ['x7rvbW2ibpU', 'WlgzGlsY7Fc'],
     images: ['assets/img/screenshots/boolean-1.jpg'],
@@ -77,7 +77,7 @@ var PLUGINS = [
 
   /* --------------------------------------------------------------- EXTRACT */
   {
-    id: 'extract', name: 'robo extract', version: '1.4', os: 'both', category: 'Modellazione', hue: 170,
+    id: 'extract', name: 'robo extract', version: '1.5', os: 'both', category: 'Modellazione', hue: 170,
     donationPrompt: true,
     video: 'i5yUt-ivkFQ',
     images: ['assets/img/screenshots/extract-1.jpg'],
@@ -114,7 +114,7 @@ var PLUGINS = [
 
   /* --------------------------------------------------------------- DEMOLITION */
   {
-    id: 'demolition', name: 'robo demolition', version: '1.4', os: 'both', category: 'Modellazione', hue: 15,
+    id: 'demolition', name: 'robo demolition', version: '1.5', os: 'both', category: 'Modellazione', hue: 15,
     noDownload: true, installer: true,
     video: 'wDJofP1p-6I',
     images: ['assets/img/screenshots/demolition-1.jpg', 'assets/img/screenshots/demolition-2.jpg', 'assets/img/screenshots/demolition-3.jpg', 'assets/img/screenshots/demolition-4.jpg'],
@@ -154,7 +154,7 @@ var PLUGINS = [
 
   /* --------------------------------------------------------------- EXPORTER */
   {
-    id: 'exporter', name: 'robo exporter', version: '0.4', os: 'both', category: 'Produttività', hue: 5,
+    id: 'exporter', name: 'robo exporter', version: '0.5', os: 'both', category: 'Produttività', hue: 5,
     noDownload: true,
     tagline: "Esporta in DWG, DXF, OBJ, GLB, FBX e SKP: archi veri, layer, blocchi e texture al loro posto.",
     simple: "Scegli il formato e premi Esporta. Per AutoCAD gli archi e i cerchi arrivano come archi veri, anche quelli fatti di segmenti, le piante a quota zero, i tag come layer e i componenti come blocchi. Per i programmi 3D le texture non si perdono. E puoi salvare solo gli oggetti selezionati in un nuovo file SketchUp.",
@@ -195,7 +195,7 @@ var PLUGINS = [
 
   /* ---------------------------------------------------------------- FILLET */
   {
-    id: 'fillet', name: 'robo fillet', version: '1.5', os: 'both', category: 'Modellazione', hue: 200,
+    id: 'fillet', name: 'robo fillet', version: '1.6', os: 'both', category: 'Modellazione', hue: 200,
     donationPrompt: true,
     video: 'hObZgrLli3c',
     images: ['assets/img/screenshots/fillet-1.jpg', 'assets/img/screenshots/fillet-2.jpg', 'assets/img/screenshots/fillet-3.jpg'],
@@ -232,7 +232,7 @@ var PLUGINS = [
 
   /* ------------------------------------------------------- GROUP TO COMPONENT */
   {
-    id: 'group_to_component', name: 'robo group to component', version: '1.5', os: 'both', category: 'Organizzazione', hue: 32,
+    id: 'group_to_component', name: 'robo group to component', version: '1.6', os: 'both', category: 'Organizzazione', hue: 32,
     donationPrompt: true,
     video: 'FTb9ajPsA14',
     images: ['assets/img/screenshots/group_to_component-1.jpg', 'assets/img/screenshots/group_to_component-2.jpg', 'assets/img/screenshots/group_to_component-3.jpg'],
@@ -268,7 +268,7 @@ var PLUGINS = [
 
   /* ---------------------------------------------------------------- IMPACT */
   {
-    id: 'impact_object', name: 'robo impact object', version: '1.5', os: 'both', category: 'Ottimizzazione', hue: 348,
+    id: 'impact_object', name: 'robo impact object', version: '1.6', os: 'both', category: 'Ottimizzazione', hue: 348,
     donationPrompt: true,
     videos: ['P3I-Zkb1XOQ', '78LfohfvuCw'],
     images: ['assets/img/screenshots/impact_object-1.jpg'],
@@ -305,7 +305,7 @@ var PLUGINS = [
 
   /* -------------------------------------------------------------- LIBRARY EXPLORER */
   {
-    id: 'library_explorer', name: 'robo library explorer', version: '1.7', os: 'both', category: 'Organizzazione', hue: 190,
+    id: 'library_explorer', name: 'robo library explorer', version: '1.8', os: 'both', category: 'Organizzazione', hue: 190,
     donationPrompt: true,
     videos: ['zV-D6e0V4NQ', 'v_EKDpbxICo'],
     images: ['assets/img/screenshots/library_explorer-1.jpg'],
@@ -348,17 +348,17 @@ var PLUGINS = [
 
   /* ------------------------------------------------------------------ MOLD */
   {
-    id: 'mold', name: 'robo mold', icon: 'assets/img/icons/mold2.png', version: '0.3', os: 'both', category: 'Modellazione', hue: 0,
+    id: 'mold', name: 'robo mold', icon: 'assets/img/icons/mold2.png', version: '0.6', os: 'both', category: 'Modellazione', hue: 0,
     noDownload: true,
     video: '5qOKNxdprD8',
     images: ['assets/img/screenshots/mold-1.jpg', 'assets/img/screenshots/mold-2.jpg', 'assets/img/screenshots/mold-3.jpg'],
     tagline: "Piega un oggetto su una superficie organica: scritte su una cupola, motivi su un vaso, griglie su un terreno.",
     simple: "Disegna l’oggetto piatto, a terra, selezionalo e apri robo mold. Scegli la superficie e muovi il mouse sopra: una versione semplificata dell’oggetto si piega sotto il cursore, dal vivo. Clicca e l’oggetto intero viene piegato sulla forma; Ctrl+Z annulla.",
     intro: ["robo mold appoggia un oggetto su una forma organica e lo piega per seguirla: la sua impronta (X, Y) va sulla superficie e la sua altezza (Z) lungo la normale. Serve per scritte in rilievo su una cupola, un motivo su un vaso, una griglia su un terreno o un rivestimento su una scultura.", "Non c’è nessuna griglia da disegnare: la forma viene misurata da sola dal motore robo, un programma esterno che resta acceso mentre lavori, così l’anteprima segue il mouse senza bloccare SketchUp."],
-    main: [{"t": "Anteprima dal vivo", "d": "Muovendo il mouse sulla forma, l’oggetto si piega sotto il cursore come linee dell’oggetto o come riquadro. Frecce sinistra e destra lo girano, su e giù lo scalano, Tab cambia lato."}, {"t": "Due metodi", "d": "Avvolgi (non stira) stende l’oggetto lungo la superficie senza allungarlo; Proietta dall’alto lo fa cadere in verticale sulla forma."}, {"t": "Superficie con un clic", "d": "Usa la selezione come superficie, oppure clicca la superficie: la faccia sotto il mouse si illumina in arancione, anche dentro gruppi e componenti, e il clic prende quella faccia intera, fino ai suoi spigoli."}, {"t": "Posizione e asse Z", "d": "Rotazione, scala, altezza e distanza dalla superficie, anche dall’altro lato; l’asse Z dell’oggetto si gira su X e su Y a scatti di 90°."}, {"t": "Dettaglio e griglia quad", "d": "Quattro livelli di dettaglio, da Basso a Massimo, per una piega più fine e liscia. Con Griglia quad l’oggetto viene diviso in quadrati e poi piegato, pronto per SubD."}, {"t": "Risultato curato", "d": "Modificabile (riquadro verde tratteggiato: cambi i valori e il risultato si aggiorna), Lascia l’originale al suo posto o nascondilo, Superficie liscia e Mantieni solido: un oggetto solido resta solido, con un calcolo più accurato."}],
+    main: [{"t": "Modificabile in un secondo momento", "d": "L’oggetto posizionato non è definitivo: selezionandolo i suoi valori tornano nella finestra e ogni cambio lo aggiorna. Con Riposiziona lo rimetti in un altro punto della stessa forma, con Ripristina torna l’originale non piegato, con Rendi normale diventa un gruppo comune."}, {"t": "Anteprima dal vivo", "d": "Muovendo il mouse sulla forma, l’oggetto si piega sotto il cursore come linee dell’oggetto o come riquadro. Frecce sinistra e destra lo girano, su e giù lo scalano, Tab cambia lato."}, {"t": "Due metodi", "d": "Avvolgi (non stira) stende l’oggetto lungo la superficie senza allungarlo; Proietta dall’alto lo fa cadere in verticale sulla forma."}, {"t": "Superficie con un clic", "d": "Usa la selezione come superficie, oppure clicca la superficie: la faccia sotto il mouse si illumina in arancione, anche dentro gruppi e componenti, e il clic prende quella faccia intera, fino ai suoi spigoli."}, {"t": "Posizione e asse Z", "d": "Rotazione, scala, altezza e distanza dalla superficie, anche dall’altro lato; l’asse Z dell’oggetto si gira su X e su Y a scatti di 90°."}, {"t": "Dettaglio e griglia quad", "d": "Quattro livelli di dettaglio, da Basso a Massimo, per una piega più fine e liscia. Con Griglia quad l’oggetto viene diviso in quadrati e poi piegato, pronto per SubD."}, {"t": "Risultato curato", "d": "Modificabile (riquadro verde tratteggiato: cambi i valori e il risultato si aggiorna), Lascia l’originale al suo posto o nascondilo, Superficie liscia e Mantieni solido: un oggetto solido resta solido, con un calcolo più accurato."}],
     steps: ["Disegna l’oggetto piatto, a terra, selezionalo e apri robo mold.", "Scegli la superficie: «Usa la selezione come superficie» oppure clicca la faccia nella vista.", "Muovi il mouse sulla forma, regola rotazione, scala e opzioni e clicca (o premi Posiziona): l’oggetto viene piegato. Ctrl+Z annulla."],
     how: [{"t": "Il problema che risolve", "d": "Piegare una scritta o un motivo su una superficie curva in SketchUp vuol dire disegnare griglie, proiettare a mano e ricucire le facce. robo mold lo fa con un clic e mostra il risultato prima di farlo."}, {"t": "Passo 1 · L’oggetto", "d": "Disegna l’oggetto piatto, sul piano a terra: la sua impronta (X, Y) andrà sulla superficie e la sua altezza (Z) lungo la normale. Selezionalo e premi «Usa la selezione come oggetto»."}, {"t": "Passo 2 · La superficie", "d": "Seleziona le facce, i gruppi o i componenti della forma (anche annidati) e premi «Usa la selezione come superficie», oppure premi «Clicca la superficie»: la faccia sotto il mouse si illumina in arancione e il clic prende quella faccia intera, con le facce unite da linee morbide, fino agli spigoli duri."}, {"t": "Passo 3 · Posiziona", "d": "Muovi il mouse sulla forma: l’anteprima segue il cursore. Frecce per girare e scalare, Tab per l’altro lato, poi clic o Posiziona. Dopo l’applicazione la finestra torna pulita per il prossimo oggetto."}, {"t": "Il motore robo", "d": "Il calcolo lo fa un programma esterno (Windows e macOS), collegato a SketchUp in locale: niente va su internet. Superficie liscia arrotonda la forma tra i triangoli, gli spigoli vivi restano vivi."}, {"t": "Risultati modificabili", "d": "Con Modificabile il risultato ha un riquadro verde tratteggiato: selezionandolo i valori tornano nella finestra e ogni cambio lo aggiorna. robo impact object lo riconosce come oggetto speciale."}, {"t": "Un esempio concreto", "d": "Vuoi la scritta «ROBO» in rilievo su una cupola. Scrivi il testo 3D a terra, lo selezioni, apri robo mold e clicchi la cupola. Scegli Avvolgi e dettaglio Alto, giri la scritta con le frecce, clicchi: la scritta segue la cupola, senza stirarsi."}],
-    pros: ["Piega su forme organiche con un clic", "Anteprima dal vivo sotto il mouse", "Superficie anche dentro gruppi", "Griglia quad per SubD", "Risultati modificabili", "Un solo Ctrl+Z"],
+    pros: ["Oggetti modificabili anche dopo, su altre posizioni", "Piega su forme organiche con un clic", "Anteprima dal vivo sotto il mouse", "Superficie anche dentro gruppi", "Griglia quad per SubD", "Risultati modificabili", "Un solo Ctrl+Z"],
     solves: [{"p": "Mettere una scritta o un motivo su una superficie curva richiede griglie e lavoro a mano.", "s": "robo mold piega l’oggetto sulla forma con un clic."}, {"p": "Non si vede il risultato finché non è fatto.", "s": "L’anteprima mostra l’oggetto piegato sotto il mouse, prima del clic."}, {"p": "Un solido piegato si apre e non è più solido.", "s": "Mantieni solido lo chiude con un calcolo più accurato."}],
     specs: [["Menu", "Robo Tool › robo mold (con l’Help)"], ["Barra strumenti", "1 pulsante"], ["Metodi", "Avvolgi (non stira), Proietta dall’alto"], ["Dettaglio", "Basso, Medio, Alto, Massimo"], ["Motore", "Programma esterno robo (Windows e macOS), in locale"], ["Lingue", "Italiano, English, Deutsch, Français, Español"], ["Annullamento", "Un solo Ctrl+Z"]],
     installNote: "robo mold non è ancora disponibile per il download: sarà pubblicato appena pronto.",
@@ -367,7 +367,7 @@ var PLUGINS = [
 
   /* ---------------------------------------------------------- PLACEMENT */  
   {
-    id: 'placement', name: 'robo placement', icon: 'assets/img/icons/placement13.png', version: '1.3', os: 'both', category: 'Distribuzione', hue: 210,
+    id: 'placement', name: 'robo placement', icon: 'assets/img/icons/placement13.png', version: '1.4', os: 'both', category: 'Distribuzione', hue: 210,
     donationPrompt: true,
     video: 'bA2RtTCAZT4',
     images: ['assets/img/screenshots/placement13-1.jpg', 'assets/img/screenshots/placement13-2.jpg', 'assets/img/screenshots/placement13-3.jpg'],
@@ -384,7 +384,7 @@ var PLUGINS = [
 
   /* ----------------------------------------------------------------- PROXY */
   {
-    id: 'proxy_manager', name: 'robo proxy manager', version: '0.9', os: 'both', category: 'Ottimizzazione', hue: 220,
+    id: 'proxy_manager', name: 'robo proxy manager', version: '1.0', os: 'both', category: 'Ottimizzazione', hue: 220,
     donationPrompt: true,
     video: '4bv46cpeGXc',
     images: ['assets/img/screenshots/proxy_manager-1.jpg', 'assets/img/screenshots/proxy_manager-2.jpg', 'assets/img/screenshots/proxy_manager-3.jpg', 'assets/img/screenshots/proxy_manager-4.jpg', 'assets/img/screenshots/proxy_manager-5.jpg', 'assets/img/screenshots/proxy_manager-6.jpg'],
@@ -419,7 +419,7 @@ var PLUGINS = [
 
   /* ----------------------------------------------------------------- SCALE */
   {
-    id: 'scale_definition', name: 'robo scale definition', version: '0.9', os: 'both', category: 'Organizzazione', hue: 24,
+    id: 'scale_definition', name: 'robo scale definition', version: '1.0', os: 'both', category: 'Organizzazione', hue: 24,
     donationPrompt: true,
     video: 'GI1vYGhCF_E',
     images: ['assets/img/screenshots/scale_definition-1.jpg'],
@@ -456,7 +456,7 @@ var PLUGINS = [
 
   /* --------------------------------------------------------------- SECTION */
   {
-    id: 'section', name: 'robo section', version: '1.5', os: 'both', category: 'Organizzazione', hue: 210,
+    id: 'section', name: 'robo section', version: '1.6', os: 'both', category: 'Organizzazione', hue: 210,
     donationPrompt: true,
     videos: ['5YA7NpOPqe8', 'eoL8wJZfsYQ'],
     images: ['assets/img/screenshots/section-1.jpg', 'assets/img/screenshots/section-2.jpg', 'assets/img/screenshots/section-3.jpg'],
@@ -492,7 +492,7 @@ var PLUGINS = [
 
   /* --------------------------------------------------------------- SPACING */
   {
-    id: 'spacing_tool', name: 'robo spacing tool', version: '1.8', os: 'both', category: 'Distribuzione', hue: 268,
+    id: 'spacing_tool', name: 'robo spacing tool', version: '1.9', os: 'both', category: 'Distribuzione', hue: 268,
     donationPrompt: true,
     video: 'Y0qAih-ityg',
     images: ['assets/img/screenshots/spacing_tool-1.jpg', 'assets/img/screenshots/spacing_tool-2.jpg', 'assets/img/screenshots/spacing_tool-3.jpg', 'assets/img/screenshots/spacing_tool-4.jpg', 'assets/img/screenshots/spacing_tool-5.jpg', 'assets/img/screenshots/spacing_tool-6.jpg', 'assets/img/screenshots/spacing_tool-7.jpg', 'assets/img/screenshots/spacing_tool-8.jpg', 'assets/img/screenshots/spacing_tool-9.jpg', 'assets/img/screenshots/spacing_tool-10.jpg', 'assets/img/screenshots/spacing_tool-11.jpg', 'assets/img/screenshots/spacing_tool-12.jpg'],
@@ -533,7 +533,7 @@ var PLUGINS = [
 
   /* ---------------------------------------------------------------- STANDARD */
   {
-    id: 'standard', name: 'robo standard', version: '1.6', os: 'both', category: 'Produttività', hue: 100,
+    id: 'standard', name: 'robo standard', version: '1.7', os: 'both', category: 'Produttività', hue: 100,
     donationPrompt: true,
     tagline: 'I comandi di tutti i giorni in una barra con icone Robo.',
     simple: 'Nuovo, Apri, Salva, Taglia, Copia, Incolla, Annulla… i comandi più usati di SketchUp riuniti in una sola barra, con icone chiare e nello stile Robo.',
@@ -567,7 +567,7 @@ var PLUGINS = [
 
   /* ----------------------------------------------------------------- START */
   {
-    id: 'start', name: 'robo start', version: '1.3', os: 'both', category: 'Produttività', hue: 350,
+    id: 'start', name: 'robo start', version: '1.4', os: 'both', category: 'Produttività', hue: 350,
     donationPrompt: true,
     tagline: 'Oltre 20 comandi rapidi in un\'unica barra.',
     simple: 'Una barra con le operazioni di ogni giorno: crea gruppi e componenti, seleziona, nascondi, cancella guide e quote. Ogni pulsante ha una sua icona e una scorciatoia da tastiera. Dalle Impostazioni puoi anche abilitare o disabilitare i singoli pulsanti che vuoi vedere nella barra.',
@@ -602,7 +602,7 @@ var PLUGINS = [
 
   /* --------------------------------------------------------------- TANGENT */
   {
-    id: 'tangent', name: 'robo tangent', version: '1.5', os: 'both', category: 'Modellazione', hue: 160,
+    id: 'tangent', name: 'robo tangent', version: '1.6', os: 'both', category: 'Modellazione', hue: 160,
     donationPrompt: true,
     video: 'vIQ0NlhJxoo',
     images: ['assets/img/screenshots/tangent-1.jpg', 'assets/img/screenshots/tangent-2.jpg'],
@@ -639,7 +639,7 @@ var PLUGINS = [
 
   /* --------------------------------------------------------------- UPLEVEL */
   {
-    id: 'uplevel', name: 'robo uplevel', version: '1.3', os: 'both', category: 'Produttività', hue: 45,
+    id: 'uplevel', name: 'robo uplevel', version: '1.4', os: 'both', category: 'Produttività', hue: 45,
     donationPrompt: true,
     video: '3Xe_C9m8xnQ',
     tagline: 'Porta gli oggetti fuori dal gruppo, senza spostarli.',
@@ -675,7 +675,7 @@ var PLUGINS = [
 
   /* --------------------------------------------------------------- TOOLBAR */
   {
-    id: 'toolbar', name: 'robo toolbar', version: '1.9', rbzName: '0_robo_toolbar', os: 'both', category: 'Produttività', hue: 270,
+    id: 'toolbar', name: 'robo toolbar', version: '2.0', rbzName: '0_robo_toolbar', os: 'both', category: 'Produttività', hue: 270,
     videos: ['hBBJ5wyCEUQ', 'T_43GUUfdlo'],
     images: ['assets/img/screenshots/toolbar-1.png', 'assets/img/screenshots/toolbar-2.png'],
     tagline: 'Barre degli strumenti tue, con i comandi che usi di più e pulsanti per combinazioni di tasti.',
@@ -735,7 +735,7 @@ var PLUGINS = [
 
   /* ----------------------------------------------------------- QUICK ALIGN */
   {
-    id: 'quick_align', name: 'robo quick align', version: '1.3', os: 'both', category: 'Modellazione', hue: 200,
+    id: 'quick_align', name: 'robo quick align', version: '1.4', os: 'both', category: 'Modellazione', hue: 200,
     donationPrompt: true,
     video: 'jClPYoN8PV8',
     images: ['assets/img/screenshots/quick_align-1.jpg'],
@@ -775,7 +775,7 @@ var PLUGINS = [
 
   /* ------------------------------------------------------------------ SMOOTH */
   {
-    id: 'smooth', name: 'robo smooth', version: '1.2', os: 'both', category: 'Modellazione', hue: 280,
+    id: 'smooth', name: 'robo smooth', version: '1.3', os: 'both', category: 'Modellazione', hue: 280,
     donationPrompt: true,
     images: ['assets/img/screenshots/smooth-1.jpg', 'assets/img/screenshots/smooth-2.jpg', 'assets/img/screenshots/smooth-3.jpg'],
     tagline: 'Ammorbidisci e smussa le linee in un clic: sei comandi, nessun altro plugin.',
@@ -813,7 +813,7 @@ var PLUGINS = [
 
   /* --------------------------------------------------------------- FILLET 3D */
   {
-    id: 'fillet_3d', name: 'robo fillet 3d', version: '1.8', os: 'both', category: 'Modellazione', hue: 175,
+    id: 'fillet_3d', name: 'robo fillet 3d', version: '1.9', os: 'both', category: 'Modellazione', hue: 175,
     video: '5ZWZOCEclp8',
     images: ['assets/img/screenshots/fillet_3d-1.jpg', 'assets/img/screenshots/fillet_3d-2.jpg', 'assets/img/screenshots/fillet_3d-3.jpg'],
     tagline: 'Arrotonda o smussa i bordi di gruppi e componenti, con quadrilateri pronti per la suddivisione.',
@@ -852,7 +852,7 @@ var PLUGINS = [
 
   /* --------------------------------------------------------------- DOCTOR */
   {
-    id: 'doctor', name: 'robo doctor', version: '1.3', os: 'both', category: 'Ottimizzazione', hue: 345,
+    id: 'doctor', name: 'robo doctor', version: '1.4', os: 'both', category: 'Ottimizzazione', hue: 345,
     video: '2VIanc5xfzQ',
     images: ['assets/img/screenshots/doctor-1.jpg', 'assets/img/screenshots/doctor-2.jpg', 'assets/img/screenshots/doctor-3.jpg', 'assets/img/screenshots/doctor-4.jpg'],
 tagline: 'Controlla se i gruppi e i componenti sono solidi, mostra dove sono buchi ed errori e li ripara con quadrilateri.',
@@ -893,7 +893,7 @@ specs: [['Menu', 'Robo Tool › robo doctor'], ['Barra strumenti', '1 pulsante']
   },
   /* ------------------------------------------------------------------- CUT */
   {
-    id: 'cut', name: 'robo cut', version: '0.7', os: 'both', category: 'Modellazione', hue: 200,
+    id: 'cut', name: 'robo cut', version: '0.8', os: 'both', category: 'Modellazione', hue: 200,
     videos: ['Gm2HzMlEOSQ', 'Ald6tD5aS8U'],
     donationPrompt: true,
     images: ['assets/img/screenshots/cut-1.jpg', 'assets/img/screenshots/cut-2.jpg'],
@@ -910,7 +910,7 @@ specs: [['Menu', 'Robo Tool › robo doctor'], ['Barra strumenti', '1 pulsante']
 
   /* ------------------------------------------------------------ EXTRUDEBOT */
   {
-    id: 'extrudebot', name: 'robo extrudeBot', version: '1.6', os: 'both', category: 'Modellazione', hue: 15,
+    id: 'extrudebot', name: 'robo extrudeBot', version: '1.7', os: 'both', category: 'Modellazione', hue: 15,
     donationPrompt: true,
     video: '6NW9VtgF5wQ',
     images: ['assets/img/screenshots/extrudebot-1.jpg', 'assets/img/screenshots/extrudebot-2.jpg', 'assets/img/screenshots/extrudebot-3.jpg', 'assets/img/screenshots/extrudebot-4.jpg', 'assets/img/screenshots/extrudebot-5.jpg', 'assets/img/screenshots/extrudebot-6.jpg', 'assets/img/screenshots/extrudebot-7.jpg', 'assets/img/screenshots/extrudebot-8.jpg', 'assets/img/screenshots/extrudebot-9.jpg'],
@@ -927,7 +927,7 @@ specs: [['Menu', 'Robo Tool › robo doctor'], ['Barra strumenti', '1 pulsante']
 
   /* ---------------------------------------------------------------- REAXIS */
   {
-    id: 'reaxis', name: 'robo reaxis', version: '1.2', os: 'both', category: 'Modellazione', hue: 140,
+    id: 'reaxis', name: 'robo reaxis', version: '1.3', os: 'both', category: 'Modellazione', hue: 140,
     donationPrompt: true,
     video: 'wNZ8SBy-y3E',
     images: ['assets/img/screenshots/reaxis-1.jpg', 'assets/img/screenshots/reaxis-2.jpg', 'assets/img/screenshots/reaxis-3.jpg', 'assets/img/screenshots/reaxis-4.jpg', 'assets/img/screenshots/reaxis-5.jpg', 'assets/img/screenshots/reaxis-6.jpg'],
@@ -942,7 +942,7 @@ specs: [['Menu', 'Robo Tool › robo doctor'], ['Barra strumenti', '1 pulsante']
     specs: [["Menu", "Robo Tool › robo reaxis (con le Impostazioni)"], ["Barra strumenti", "1 pulsante"], ["Annullamento", "Un’operazione: Ctrl+Z"], ["Richiede", "SketchUp 2023 o successivo"], ["Lingue", "Italiano, English, Deutsch, Français, Español"]]
   },
   {
-    id: 'opening', name: 'robo opening', icon: 'assets/img/icons/opening2.png', version: '1.4', os: 'both', category: 'Modellazione', hue: 25,
+    id: 'opening', name: 'robo opening', icon: 'assets/img/icons/opening2.png', version: '1.5', os: 'both', category: 'Modellazione', hue: 25,
     noDownload: true,
     donationPrompt: true,
     videos: ['DGsf7CMlNvg', 'aYO7T7z3pvw'],
@@ -962,7 +962,7 @@ specs: [['Menu', 'Robo Tool › robo doctor'], ['Barra strumenti', '1 pulsante']
 
   /* --------------------------------------------------------------- IMPORTER */
   {
-    id: 'importer', name: 'robo importer', version: '0.16', os: 'both', category: 'Produttività', hue: 205,
+    id: 'importer', name: 'robo importer', version: '0.17', os: 'both', category: 'Produttività', hue: 205,
     videos: ['zgW5UzOjEhM', 'OuHIRptex68'],
     images: ['assets/img/screenshots/importer-1.jpg', 'assets/img/screenshots/importer-2.jpg', 'assets/img/screenshots/importer-3.jpg'],
     noDownload: true, installer: true,
