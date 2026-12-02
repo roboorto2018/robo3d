@@ -775,7 +775,7 @@ var PLUGINS = [
 
   /* ------------------------------------------------------------------ SMOOTH */
   {
-    id: 'smooth', name: 'robo smooth', version: '1.3', os: 'both', category: 'Modellazione', hue: 280,
+    id: 'smooth', name: 'robo smooth', version: '1.4', os: 'both', category: 'Modellazione', hue: 280,
     donationPrompt: true,
     images: ['assets/img/screenshots/smooth-1.jpg', 'assets/img/screenshots/smooth-2.jpg', 'assets/img/screenshots/smooth-3.jpg'],
     tagline: 'Ammorbidisci e smussa le linee in un clic: sei comandi, nessun altro plugin.',
