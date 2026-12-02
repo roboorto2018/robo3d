@@ -567,7 +567,7 @@ var PLUGINS = [
 
   /* ----------------------------------------------------------------- START */
   {
-    id: 'start', name: 'robo start', version: '1.4', os: 'both', category: 'Produttività', hue: 350,
+    id: 'start', name: 'robo start', version: '1.5', os: 'both', category: 'Produttività', hue: 350,
     donationPrompt: true,
     tagline: 'Oltre 20 comandi rapidi in un\'unica barra.',
     simple: 'Una barra con le operazioni di ogni giorno: crea gruppi e componenti, seleziona, nascondi, cancella guide e quote. Ogni pulsante ha una sua icona e una scorciatoia da tastiera. Dalle Impostazioni puoi anche abilitare o disabilitare i singoli pulsanti che vuoi vedere nella barra.',
@@ -853,7 +853,7 @@ var PLUGINS = [
 
   /* --------------------------------------------------------------- DOCTOR */
   {
-    id: 'doctor', name: 'robo doctor', version: '1.4', os: 'both', category: 'Ottimizzazione', hue: 345,
+    id: 'doctor', name: 'robo doctor', version: '1.6', os: 'both', category: 'Ottimizzazione', hue: 345,
     video: '2VIanc5xfzQ',
     images: ['assets/img/screenshots/doctor-1.jpg', 'assets/img/screenshots/doctor-2.jpg', 'assets/img/screenshots/doctor-3.jpg', 'assets/img/screenshots/doctor-4.jpg'],
 tagline: 'Controlla se i gruppi e i componenti sono solidi, mostra dove sono buchi ed errori e li ripara con quadrilateri.',
