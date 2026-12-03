@@ -320,7 +320,9 @@ section { padding: 44px 0; }
 .tech .item h3 { font-size: 1.05rem; margin-bottom: 3px; display: flex; gap: 10px; align-items: baseline; }
 .tech .item h3 i { font-style: normal; color: var(--red); font-size: .9rem; font-weight: 800; }
 .tech .item p { color: var(--ink-soft); font-size: .96rem; }
-.tech .item .item-img { display: block; width: 100%; height: auto; margin-top: 10px; border: 1px solid var(--line); border-radius: var(--radius); }
+.tech .item .item-img { display: block; width: 100%; height: auto; margin-top: auto; border: 1px solid var(--line); border-radius: var(--radius); }
+.tech .item:has(.item-img) { display: flex; flex-direction: column; }
+.tech .item:has(.item-img) p { margin-bottom: 10px; }
 
 .pros { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px 16px; padding: 0; margin: 0; }
 .pros li { list-style: none; display: flex; gap: 12px; align-items: flex-start; padding: 8px 14px; background: #fff; border: 1px solid var(--line); border-radius: 14px; }
