@@ -348,7 +348,7 @@ var PLUGINS = [
 
   /* ------------------------------------------------------------------ MOLD */
   {
-    id: 'mold', name: 'robo mold', icon: 'assets/img/icons/mold2.png', version: '0.6', os: 'both', category: 'Modellazione', hue: 0,
+    id: 'mold', name: 'robo mold', icon: 'assets/img/icons/mold2.png', version: '0.7', os: 'both', category: 'Modellazione', hue: 0,
     noDownload: true,
     video: '5qOKNxdprD8',
     images: ['assets/img/screenshots/mold-1.jpg', 'assets/img/screenshots/mold-2.jpg', 'assets/img/screenshots/mold-3.jpg', 'assets/img/screenshots/mold-4.jpg', 'assets/img/screenshots/mold-5.jpg', 'assets/img/screenshots/mold-6.jpg', 'assets/img/screenshots/mold-7.jpg', 'assets/img/screenshots/mold-8.jpg', 'assets/img/screenshots/mold-9.jpg', 'assets/img/screenshots/mold-10.jpg', 'assets/img/screenshots/mold-11.jpg'],
