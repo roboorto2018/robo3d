@@ -68,7 +68,7 @@ function applyStaticI18n() {
 var I18N_UI = {
   it: {
     'nav.programs': "Programmi", 'programs.eyebrow': "I programmi", 'programs.h2': "Programmi che lavorano accanto a SketchUp", 'programs.lead': "Non sono plugin: sono programmi per Windows che si aprono da soli, senza installazione, e usano lo SketchUp già installato sul computer.", 'program.download': "Scarica (.exe)", 'program.allbtn': "Tutti i programmi", 'cat.Programma': "Programma", 'donate.title.program': "Ti è utile questo programma?",
-    'nav.plugin': 'Plugin', 'nav.install': 'Installazione', 'nav.contact': 'Contatti',
+    'nav.top': 'Torna in cima', 'nav.plugin': 'Plugin', 'nav.install': 'Installazione', 'nav.contact': 'Contatti',
     'cat.Modellazione': 'Modellazione', 'cat.Distribuzione': 'Distribuzione', 'cat.Organizzazione': 'Organizzazione', 'cat.Ottimizzazione': 'Ottimizzazione', 'cat.Produttività': 'Produttività', 'cat.Sviluppo': 'Sviluppo',
     'lang.title': 'Cambia lingua', 'lang.label': 'Lingua',
     'hero.eyebrow': 'Plugin per SketchUp', 'hero.h1': 'Meno clic. ', 'hero.h1em': 'Più design.',
@@ -127,7 +127,7 @@ var I18N_UI = {
   },
   en: {
     'nav.programs': "Programs", 'programs.eyebrow': "The programs", 'programs.h2': "Programs that work next to SketchUp", 'programs.lead': "They are not plugins: they are Windows programs that open on their own, with no installation, and use the SketchUp already installed on the computer.", 'program.download': "Download (.exe)", 'program.allbtn': "All programs", 'cat.Programma': "Program", 'donate.title.program': "Is this program useful to you?",
-    'nav.plugin': 'Plugins', 'nav.install': 'Installation', 'nav.contact': 'Contact',
+    'nav.top': 'Back to top', 'nav.plugin': 'Plugins', 'nav.install': 'Installation', 'nav.contact': 'Contact',
     'cat.Modellazione': 'Modeling', 'cat.Distribuzione': 'Distribution', 'cat.Organizzazione': 'Organization', 'cat.Ottimizzazione': 'Optimization', 'cat.Produttività': 'Productivity', 'cat.Sviluppo': 'Development',
     'lang.title': 'Change language', 'lang.label': 'Language',
     'hero.eyebrow': 'Plugins for SketchUp', 'hero.h1': 'Fewer clicks. ', 'hero.h1em': 'More design.',
@@ -186,7 +186,7 @@ var I18N_UI = {
   },
   de: {
     'nav.programs': "Programme", 'programs.eyebrow': "Die Programme", 'programs.h2': "Programme, die neben SketchUp arbeiten", 'programs.lead': "Es sind keine Plugins: Es sind Windows-Programme, die sich ohne Installation selbst öffnen und das bereits auf dem Computer installierte SketchUp verwenden.", 'program.download': "Herunterladen (.exe)", 'program.allbtn': "Alle Programme", 'cat.Programma': "Programm", 'donate.title.program': "Ist Ihnen dieses Programm nützlich?",
-    'nav.plugin': 'Plugins', 'nav.install': 'Installation', 'nav.contact': 'Kontakt',
+    'nav.top': 'Nach oben', 'nav.plugin': 'Plugins', 'nav.install': 'Installation', 'nav.contact': 'Kontakt',
     'cat.Modellazione': 'Modellierung', 'cat.Distribuzione': 'Verteilung', 'cat.Organizzazione': 'Organisation', 'cat.Ottimizzazione': 'Optimierung', 'cat.Produttività': 'Produktivität', 'cat.Sviluppo': 'Entwicklung',
     'lang.title': 'Sprache ändern', 'lang.label': 'Sprache',
     'hero.eyebrow': 'Plugins für SketchUp', 'hero.h1': 'Weniger Klicks. ', 'hero.h1em': 'Mehr Design.',
@@ -245,7 +245,7 @@ var I18N_UI = {
   },
   fr: {
     'nav.programs': "Programmes", 'programs.eyebrow': "Les programmes", 'programs.h2': "Des programmes qui travaillent à côté de SketchUp", 'programs.lead': "Ce ne sont pas des plugins : ce sont des programmes Windows qui s’ouvrent seuls, sans installation, et utilisent le SketchUp déjà installé sur l’ordinateur.", 'program.download': "Télécharger (.exe)", 'program.allbtn': "Tous les programmes", 'cat.Programma': "Programme", 'donate.title.program': "Ce programme vous est-il utile ?",
-    'nav.plugin': 'Plugins', 'nav.install': 'Installation', 'nav.contact': 'Contact',
+    'nav.top': 'Retour en haut', 'nav.plugin': 'Plugins', 'nav.install': 'Installation', 'nav.contact': 'Contact',
     'cat.Modellazione': 'Modélisation', 'cat.Distribuzione': 'Distribution', 'cat.Organizzazione': 'Organisation', 'cat.Ottimizzazione': 'Optimisation', 'cat.Produttività': 'Productivité', 'cat.Sviluppo': 'Développement',
     'lang.title': 'Changer de langue', 'lang.label': 'Langue',
     'hero.eyebrow': 'Plugins pour SketchUp', 'hero.h1': 'Moins de clics. ', 'hero.h1em': 'Plus de design.',
@@ -304,7 +304,7 @@ var I18N_UI = {
   },
   es: {
     'nav.programs': "Programas", 'programs.eyebrow': "Los programas", 'programs.h2': "Programas que trabajan junto a SketchUp", 'programs.lead': "No son plugins: son programas para Windows que se abren solos, sin instalación, y usan el SketchUp ya instalado en el ordenador.", 'program.download': "Descargar (.exe)", 'program.allbtn': "Todos los programas", 'cat.Programma': "Programa", 'donate.title.program': "¿Te resulta útil este programa?",
-    'nav.plugin': 'Plugins', 'nav.install': 'Instalación', 'nav.contact': 'Contacto',
+    'nav.top': 'Volver arriba', 'nav.plugin': 'Plugins', 'nav.install': 'Instalación', 'nav.contact': 'Contacto',
     'cat.Modellazione': 'Modelado', 'cat.Distribuzione': 'Distribución', 'cat.Organizzazione': 'Organización', 'cat.Ottimizzazione': 'Optimización', 'cat.Produttività': 'Productividad', 'cat.Sviluppo': 'Desarrollo',
     'lang.title': 'Cambiar idioma', 'lang.label': 'Idioma',
     'hero.eyebrow': 'Plugins para SketchUp', 'hero.h1': 'Menos clics. ', 'hero.h1em': 'Más diseño.',

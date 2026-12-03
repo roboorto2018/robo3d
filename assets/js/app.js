@@ -701,7 +701,20 @@
     }).observe(document.body, { childList: true, subtree: true });
   }
 
+  // "back to top": a round button always at the bottom right of every page
+  function addTopButton() {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'to-top';
+    b.title = tUI('nav.top');
+    b.setAttribute('aria-label', tUI('nav.top'));
+    b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6M5.5 12 12 5.5 18.5 12"/></svg>';
+    b.addEventListener('click', function () { window.scrollTo(0, 0); });
+    document.body.appendChild(b);
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
+    addTopButton();
     if ($('#grid')) { home(); } else if ($('#plugin-root')) { plugin(); } else if ($('#contact-form')) { contact(); }
     keepNames();
   });
