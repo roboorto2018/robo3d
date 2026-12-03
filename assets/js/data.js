@@ -36,7 +36,7 @@ var PLUGINS = [
 
   /* --------------------------------------------------------------- BOOLEAN */
   {
-    id: 'boolean', name: 'robo boolean', version: '1.4', os: 'both', category: 'Modellazione', hue: 0,
+    id: 'boolean', name: 'robo boolean', version: '1.4', os: 'both', category: 'Sviluppo', hue: 0,
     noDownload: true, installer: true,
     videos: ['x7rvbW2ibpU', 'WlgzGlsY7Fc'],
     images: ['assets/img/screenshots/boolean-1.jpg'],
@@ -114,7 +114,7 @@ var PLUGINS = [
 
   /* --------------------------------------------------------------- DEMOLITION */
   {
-    id: 'demolition', name: 'robo demolition', version: '1.5', os: 'both', category: 'Modellazione', hue: 15,
+    id: 'demolition', name: 'robo demolition', version: '1.5', os: 'both', category: 'Sviluppo', hue: 15,
     noDownload: true, installer: true,
     video: 'wDJofP1p-6I',
     images: ['assets/img/screenshots/demolition-1.jpg', 'assets/img/screenshots/demolition-2.jpg', 'assets/img/screenshots/demolition-3.jpg', 'assets/img/screenshots/demolition-4.jpg'],
@@ -154,7 +154,7 @@ var PLUGINS = [
 
   /* --------------------------------------------------------------- EXPORTER */
   {
-    id: 'exporter', name: 'robo exporter', version: '0.5', os: 'both', category: 'Produttività', hue: 5,
+    id: 'exporter', name: 'robo exporter', version: '0.5', os: 'both', category: 'Sviluppo', hue: 5,
     noDownload: true,
     tagline: "Esporta in DWG, DXF, OBJ, GLB, FBX e SKP: archi veri, layer, blocchi e texture al loro posto.",
     simple: "Scegli il formato e premi Esporta. Per AutoCAD gli archi e i cerchi arrivano come archi veri, anche quelli fatti di segmenti, le piante a quota zero, i tag come layer e i componenti come blocchi. Per i programmi 3D le texture non si perdono. E puoi salvare solo gli oggetti selezionati in un nuovo file SketchUp.",
@@ -348,7 +348,7 @@ var PLUGINS = [
 
   /* ------------------------------------------------------------------ MOLD */
   {
-    id: 'mold', name: 'robo mold', icon: 'assets/img/icons/mold2.png', version: '0.7', os: 'both', category: 'Modellazione', hue: 0,
+    id: 'mold', name: 'robo mold', icon: 'assets/img/icons/mold2.png', version: '0.7', os: 'both', category: 'Sviluppo', hue: 0,
     noDownload: true,
     video: '5qOKNxdprD8',
     images: ['assets/img/screenshots/mold-1.jpg', 'assets/img/screenshots/mold-2.jpg', 'assets/img/screenshots/mold-3.jpg', 'assets/img/screenshots/mold-4.jpg', 'assets/img/screenshots/mold-5.jpg', 'assets/img/screenshots/mold-6.jpg', 'assets/img/screenshots/mold-7.jpg', 'assets/img/screenshots/mold-8.jpg', 'assets/img/screenshots/mold-9.jpg', 'assets/img/screenshots/mold-10.jpg', 'assets/img/screenshots/mold-11.jpg'],
@@ -943,7 +943,7 @@ specs: [['Menu', 'Robo Tool › robo doctor'], ['Barra strumenti', '1 pulsante']
     specs: [["Menu", "Robo Tool › robo reaxis (con le Impostazioni)"], ["Barra strumenti", "1 pulsante"], ["Annullamento", "Un’operazione: Ctrl+Z"], ["Richiede", "SketchUp 2023 o successivo"], ["Lingue", "Italiano, English, Deutsch, Français, Español"]]
   },
   {
-    id: 'opening', name: 'robo opening', icon: 'assets/img/icons/opening2.png', version: '1.5', os: 'both', category: 'Modellazione', hue: 25,
+    id: 'opening', name: 'robo opening', icon: 'assets/img/icons/opening2.png', version: '1.5', os: 'both', category: 'Sviluppo', hue: 25,
     noDownload: true,
     donationPrompt: true,
     videos: ['DGsf7CMlNvg', 'aYO7T7z3pvw'],
@@ -963,7 +963,7 @@ specs: [['Menu', 'Robo Tool › robo doctor'], ['Barra strumenti', '1 pulsante']
 
   /* --------------------------------------------------------------- IMPORTER */
   {
-    id: 'importer', name: 'robo importer', version: '0.17', os: 'both', category: 'Produttività', hue: 205,
+    id: 'importer', name: 'robo importer', version: '0.17', os: 'both', category: 'Sviluppo', hue: 205,
     videos: ['zgW5UzOjEhM', 'OuHIRptex68'],
     images: ['assets/img/screenshots/importer-1.jpg', 'assets/img/screenshots/importer-2.jpg', 'assets/img/screenshots/importer-3.jpg'],
     noDownload: true, installer: true,
@@ -1027,7 +1027,7 @@ var PROGRAMS = [
     images: ['assets/img/screenshots/conversion-4.png'],
     downloadUrl: 'https://github.com/roboorto2018/robo3d/releases/download/downloads/robo_conversion.exe',
     compat: 'Windows 10 e 11, con SketchUp 2021 – 2027 installato',
-    tagline: "Salva i file SketchUp (.skp) nel formato di una versione più vecchia, da SketchUp 2027 fino a SketchUp 3: file singoli, cartelle intere o in automatico.",
+    tagline: "Salva i file SketchUp (.skp) nel formato di una versione più vecchia, da SketchUp 2027 fino a SketchUp 2017: file singoli, cartelle intere o in automatico.",
     simple: "Scegli la versione di uscita, scegli una cartella oppure trascina i file sulla finestra, e premi Converti la cartella / file. Le copie convertite vanno in una cartella con il nome di quella di origine e la versione (es. Work3D/Work3D_2017); i file originali non vengono mai toccati. Non è un plugin: è un programma per Windows che si apre da solo e usa lo SketchUp già installato sul computer.",
     installNote: "Solo per Windows (10 e 11): non funziona su macOS. Serve SketchUp 2021 o più recente già installato: robo_conversion usa il motore (lo SketchUp SDK) dello SketchUp installato. Non si installa: scarica il file .exe e aprilo. Windows può avvisare che il programma non è firmato: scegli «Ulteriori informazioni» e poi «Esegui comunque».",
     spotlight: {
@@ -1039,12 +1039,12 @@ var PROGRAMS = [
         { t: 'La versione più recente che legge', d: "È quella dello SketchUp installato: un file salvato con una SketchUp più nuova può non aprirsi. Per leggere i file più nuovi aggiorna SketchUp.", c: '#1c8a3a' },
         { t: 'Cosa si perde', d: "Quello che SketchUp ha aggiunto dopo la versione scelta va perso o viene semplificato: per esempio le cartelle dei tag (da SketchUp 2021), i tratteggi delle linee dei tag (da SketchUp 2019), i materiali fotorealistici e gli ambienti di SketchUp 2025. Geometria, gruppi, componenti, materiali semplici, tag e scene di solito restano.", c: '#e08a00' },
         { t: 'Tieni gli originali', d: "Riaprire il file convertito in una SketchUp nuova non recupera quello che si è perso. Per questo il programma non tocca mai l’originale: conservalo e continua a lavorare su quello.", c: '#e02424' },
-        { t: 'Controlla prima di consegnare', d: "Apri il file convertito nella versione di SketchUp a cui è destinato e verifica che sia come ti serve, soprattutto con versioni molto vecchie (SketchUp 8 e precedenti).", c: '#7a4fc4' }
+        { t: 'Controlla prima di consegnare', d: "Apri il file convertito nella versione di SketchUp a cui è destinato e verifica che sia come ti serve, soprattutto con le versioni più vecchie (SketchUp 2017).", c: '#7a4fc4' }
       ]
     },
     intro: ["robo_conversion converte i modelli SketchUp nel formato di una versione più vecchia, così si aprono anche con SketchUp 2017, 2014, 8 o precedenti. Lavora su file singoli, su cartelle intere con le loro sottocartelle, oppure sorveglia una cartella e converte da solo ogni file nuovo.", "La conversione la fa lo SketchUp SDK di Trimble, lo stesso motore di SketchUp: robo_conversion usa quello dello SketchUp già installato sul computer. Per questo funziona solo se SketchUp 2021 o più recente è installato, e la versione più recente che sa leggere è quella dello SketchUp installato."],
     main: [
-      { t: 'Versione di uscita', d: "Da SketchUp 2027 fino a SketchUp 3, scelta da una tendina. Dalla 2027 alla 2021 il file porta la firma interna della versione scelta." },
+      { t: 'Versione di uscita', d: "Da SketchUp 2027 fino a SketchUp 2017, scelta da una tendina. Dalla 2027 alla 2021 il file porta la firma interna della versione scelta." },
       { t: 'Cartelle intere', d: "Converti una cartella con un clic, anche con le sottocartelle, che mantengono la loro struttura dentro <cartella>_<anno>." },
       { t: 'Trascina o sfoglia', d: "Trascina file .skp o cartelle sulla finestra, oppure sceglili con Sfoglia file." },
       { t: 'In automatico', d: "La cartella scelta viene sorvegliata: ogni file .skp nuovo o modificato viene convertito appena smette di cambiare." },
@@ -1061,14 +1061,14 @@ var PROGRAMS = [
       { t: 'La conversione automatica', d: "Con Converti in automatico la cartella viene sorvegliata: prima vengono convertiti i file già presenti, poi ogni file nuovo o modificato, quando la sua dimensione non cambia per 2 secondi." },
       { t: 'Riga di comando', d: "robo_conversion --to 2017 -r --suffix 2017 \"D:\\Progetti\" converte senza aprire la finestra e scrive una riga per ogni file." }
     ],
-    pros: ["Da SketchUp 2027 fino a SketchUp 3", "Cartelle intere, sottocartelle, trascina e sfoglia", "Conversione automatica di una cartella", "Gli originali non vengono mai toccati", "Nessuna installazione: un solo file .exe", "Avviso su cosa si perde, bip e Fine conversione", "Finestra e Aiuto in 5 lingue", "I pulsanti lampeggiano per indicare il passo successivo"],
+    pros: ["Da SketchUp 2027 fino a SketchUp 2017", "Cartelle intere, sottocartelle, trascina e sfoglia", "Conversione automatica di una cartella", "Gli originali non vengono mai toccati", "Nessuna installazione: un solo file .exe", "Avviso su cosa si perde, bip e Fine conversione", "Finestra e Aiuto in 5 lingue", "I pulsanti lampeggiano per indicare il passo successivo"],
     solves: [
       { p: 'Un cliente con una SketchUp vecchia non apre i tuoi file.', s: 'Converti il file nella sua versione in pochi secondi.' },
       { p: 'Una libreria di modelli da riportare a una versione vecchia, file per file.', s: 'Una cartella intera, con le sottocartelle, in un solo clic.' },
       { p: 'I file nuovi vanno convertiti ogni volta a mano.', s: 'La conversione automatica li converte appena arrivano nella cartella.' },
       { p: 'Il rischio di rovinare l’originale.', s: 'Le copie convertite vanno in una cartella a parte; l’originale resta com’è.' }
     ],
-    specs: [["Tipo", "Programma per Windows (non un plugin)"], ["Richiede", "SketchUp 2021 o più recente installato"], ["Versioni di uscita", "2027, 2026, 2025 … 2013, 8, 7, 6, 5, 4, 3"], ["Installazione", "Nessuna: un solo file .exe"], ["Lingue della finestra", "Italiano, inglese, tedesco, francese, spagnolo"], ["Riga di comando", "robo_conversion --to <anno> [-r] [--overwrite | --rename] [--suffix <testo>]"], ["Marchi", "SketchUp e Trimble sono marchi di Trimble Inc.; robo_conversion non è fatto né approvato da Trimble"]]
+    specs: [["Tipo", "Programma per Windows (non un plugin)"], ["Richiede", "SketchUp 2021 o più recente installato"], ["Versioni di uscita", "2027, 2026, 2025 … 2017"], ["Installazione", "Nessuna: un solo file .exe"], ["Lingue della finestra", "Italiano, inglese, tedesco, francese, spagnolo"], ["Riga di comando", "robo_conversion --to <anno> [-r] [--overwrite | --rename] [--suffix <testo>]"], ["Marchi", "SketchUp e Trimble sono marchi di Trimble Inc.; robo_conversion non è fatto né approvato da Trimble"]]
   }
 ];
 
