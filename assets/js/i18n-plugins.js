@@ -145,8 +145,8 @@ I18N_PLUGINS.en.demolition = {
     { p: 'Imported meshes have hundreds of thousands of triangles and slow the model down.', s: 'A copy with the triangle percentage you choose, with nearly the same shape.' }
   ],
   specs: [['Menu', 'Robo Tool › robo demolition (one entry)'], ['Toolbar', '1 button'], ['Requires', 'Nothing to install (engine included)'], ['Languages', 'Italiano, English, Deutsch, Français, Español']],
-installNote: 'robo demolition is not available for download yet: it will be published as soon as it is ready.',
-unavailableNote: 'robo demolition is not available for download yet: it will be published as soon as it is ready.'
+installNote: 'robo demolition is not available for download.',
+unavailableNote: 'robo demolition is not available for download.'
 };
 I18N_PLUGINS.de.demolition = {
   tagline: 'Reduziert die Dreiecke eines schweren Mesh, ohne die Form zu verändern.',
@@ -162,8 +162,8 @@ I18N_PLUGINS.de.demolition = {
     { p: 'Importierte Meshes haben Hunderttausende Dreiecke und verlangsamen das Modell.', s: 'Eine Kopie mit dem gewählten Dreiecksanteil, mit fast identischer Form.' }
   ],
   specs: [['Menü', 'Robo Tool › robo demolition (ein Eintrag)'], ['Symbolleiste', '1 Schaltfläche'], ['Erfordert', 'Keine Installation (Engine enthalten)'], ['Sprachen', 'Italiano, English, Deutsch, Français, Español']],
-installNote: 'robo demolition steht noch nicht zum Download bereit: Es wird veröffentlicht, sobald es fertig ist.',
-unavailableNote: 'robo demolition steht noch nicht zum Download bereit: Es wird veröffentlicht, sobald es fertig ist.'
+installNote: 'robo demolition steht nicht zum Download bereit.',
+unavailableNote: 'robo demolition steht nicht zum Download bereit.'
 };
 I18N_PLUGINS.fr.demolition = {
   tagline: 'Réduit les triangles d\'un maillage lourd, en gardant la forme.',
@@ -179,8 +179,8 @@ I18N_PLUGINS.fr.demolition = {
     { p: 'Les maillages importés ont des centaines de milliers de triangles et ralentissent le modèle.', s: 'Une copie avec le pourcentage de triangles choisi, avec une forme presque identique.' }
   ],
   specs: [['Menu', 'Robo Tool › robo demolition (une seule entrée)'], ['Barre d\'outils', '1 bouton'], ['Nécessite', 'Aucune installation (moteur inclus)'], ['Langues', 'Italiano, English, Deutsch, Français, Español']],
-installNote: 'robo demolition n’est pas encore disponible au téléchargement : il sera publié dès qu’il sera prêt.',
-unavailableNote: 'robo demolition n’est pas encore disponible au téléchargement : il sera publié dès qu’il sera prêt.'
+installNote: 'robo demolition n’est pas disponible au téléchargement.',
+unavailableNote: 'robo demolition n’est pas disponible au téléchargement.'
 };
 I18N_PLUGINS.es.demolition = {
   tagline: 'Reduce los triángulos de una malla pesada, manteniendo la forma.',
@@ -196,8 +196,8 @@ I18N_PLUGINS.es.demolition = {
     { p: 'Las mallas importadas tienen cientos de miles de triángulos y ralentizan el modelo.', s: 'Una copia con el porcentaje de triángulos que elijas, con la forma casi idéntica.' }
   ],
   specs: [['Menú', 'Robo Tool › robo demolition (una sola entrada)'], ['Barra de herramientas', '1 botón'], ['Requiere', 'Ninguna instalación (motor incluido)'], ['Idiomas', 'Italiano, English, Deutsch, Français, Español']],
-installNote: 'robo demolition todavía no está disponible para descargar: se publicará en cuanto esté listo.',
-unavailableNote: 'robo demolition todavía no está disponible para descargar: se publicará en cuanto esté listo.'
+installNote: 'robo demolition no está disponible para descargar.',
+unavailableNote: 'robo demolition no está disponible para descargar.'
 };
 
 /* ============================================================= EXPORTER */
@@ -2497,8 +2497,8 @@ I18N_PLUGINS.en.exporter = {
     { p: "Someone with an older SketchUp cannot open the file.", s: "Choose the save version, from 2021 down to 8." }
   ],
   specs: [["Menu", "Robo Tool › robo exporter"], ["Toolbar", "1 button"], ["Formats", "DWG, DXF, OBJ, GLB, FBX, SKP"], ["DWG", "With ODA File Converter (free, installed apart)"], ["SKP versions", "The current one and older ones, 2021 to 8 (choice from SketchUp 2022)"], ["FBX", "SketchUp Pro’s exporter"], ["Undo", "The model is not changed"]],
-  installNote: "robo exporter is not available for download yet: it will be published as soon as it is ready.",
-  unavailableNote: "robo exporter is not available for download yet: it will be published as soon as it is ready."
+  installNote: "robo exporter is not available for download.",
+  unavailableNote: "robo exporter is not available for download."
 };
 I18N_TOOLBARS.en.exporter = { 'export.png': "Export to DWG, DXF, OBJ, GLB, FBX or SKP" };
 I18N_PLUGINS.de.exporter = {
@@ -2533,8 +2533,8 @@ I18N_PLUGINS.de.exporter = {
     { p: "Wer ein älteres SketchUp hat, kann die Datei nicht öffnen.", s: "Wähle die Speicherversion, von 2021 bis 8." }
   ],
   specs: [["Menü", "Robo Tool › robo exporter"], ["Symbolleiste", "1 Schaltfläche"], ["Formate", "DWG, DXF, OBJ, GLB, FBX, SKP"], ["DWG", "Mit ODA File Converter (kostenlos, separat installiert)"], ["SKP-Versionen", "Die aktuelle und ältere, 2021 bis 8 (Wahl ab SketchUp 2022)"], ["FBX", "Exporter von SketchUp Pro"], ["Rückgängig", "Das Modell wird nicht verändert"]],
-  installNote: "robo exporter steht noch nicht zum Download bereit: Es wird veröffentlicht, sobald es fertig ist.",
-  unavailableNote: "robo exporter steht noch nicht zum Download bereit: Es wird veröffentlicht, sobald es fertig ist."
+  installNote: "robo exporter steht nicht zum Download bereit.",
+  unavailableNote: "robo exporter steht nicht zum Download bereit."
 };
 I18N_TOOLBARS.de.exporter = { 'export.png': "Export nach DWG, DXF, OBJ, GLB, FBX oder SKP" };
 I18N_PLUGINS.fr.exporter = {
@@ -2569,8 +2569,8 @@ I18N_PLUGINS.fr.exporter = {
     { p: "Qui a un SketchUp plus ancien ne peut pas ouvrir le fichier.", s: "Choisissez la version d’enregistrement, de 2021 jusqu’à 8." }
   ],
   specs: [["Menu", "Robo Tool › robo exporter"], ["Barre d’outils", "1 bouton"], ["Formats", "DWG, DXF, OBJ, GLB, FBX, SKP"], ["DWG", "Avec ODA File Converter (gratuit, installé à part)"], ["Versions SKP", "L’actuelle et les précédentes, de 2021 à 8 (choix à partir de SketchUp 2022)"], ["FBX", "Exportateur de SketchUp Pro"], ["Annulation", "Le modèle n’est pas modifié"]],
-  installNote: "robo exporter n’est pas encore disponible au téléchargement : il sera publié dès qu’il sera prêt.",
-  unavailableNote: "robo exporter n’est pas encore disponible au téléchargement : il sera publié dès qu’il sera prêt."
+  installNote: "robo exporter n’est pas disponible au téléchargement.",
+  unavailableNote: "robo exporter n’est pas disponible au téléchargement."
 };
 I18N_TOOLBARS.fr.exporter = { 'export.png': "Exporter en DWG, DXF, OBJ, GLB, FBX ou SKP" };
 I18N_PLUGINS.es.exporter = {
@@ -2605,8 +2605,8 @@ I18N_PLUGINS.es.exporter = {
     { p: "Quien tiene un SketchUp más antiguo no puede abrir el archivo.", s: "Elige la versión de guardado, de 2021 hasta 8." }
   ],
   specs: [["Menú", "Robo Tool › robo exporter"], ["Barra de herramientas", "1 botón"], ["Formatos", "DWG, DXF, OBJ, GLB, FBX, SKP"], ["DWG", "Con ODA File Converter (gratuito, se instala aparte)"], ["Versiones SKP", "La actual y las anteriores, de 2021 a 8 (elección desde SketchUp 2022)"], ["FBX", "Exportador de SketchUp Pro"], ["Deshacer", "El modelo no se modifica"]],
-  installNote: "robo exporter todavía no está disponible para descargar: se publicará en cuanto esté listo.",
-  unavailableNote: "robo exporter todavía no está disponible para descargar: se publicará en cuanto esté listo."
+  installNote: "robo exporter no está disponible para descargar.",
+  unavailableNote: "robo exporter no está disponible para descargar."
 };
 I18N_TOOLBARS.es.exporter = { 'export.png': "Exportar a DWG, DXF, OBJ, GLB, FBX o SKP" };
 I18N_TOOLBARS.en.toolbar = { 'toolbar.png': 'robo toolbar: build your own toolbars' };
@@ -3234,8 +3234,8 @@ solves: [
     { p: 'An imported model always ends up at the origin.', s: 'The model hangs on the cursor and you place it where you want.' }
 ],
 specs: [['Menu', 'Robo Tool › robo importer'], ['Toolbar', '1 button'], ['Requires', 'SketchUp 2023 or later, Windows or macOS'], ['Engine', 'OpenCascade 7.9.3 (LGPL 2.1 with the OCCT exception) and Assimp 6.0.2 (BSD 3-Clause), external program included in the installer'], ['DWG', 'ODA File Converter (free, installed separately)'], ['Undo', 'The build is one operation: Ctrl+Z']],
-installNote: 'robo importer is not available for download yet: it will be published as soon as it is ready.',
-unavailableNote: 'robo importer is not available for download yet: it will be published as soon as it is ready.'
+installNote: 'robo importer is not available for download.',
+unavailableNote: 'robo importer is not available for download.'
 };
 I18N_TOOLBARS.en.importer = { 'importer.png': 'robo importer: import STEP, IGES, 3ds Max, SolidWorks, FBX, glTF, OBJ, 3MF, PLY, DXF and DWG files' };
 
@@ -3275,8 +3275,8 @@ solves: [
     { p: 'Ein importiertes Modell landet immer im Ursprung.', s: 'Das Modell hängt am Cursor und du platzierst es, wo du willst.' }
 ],
 specs: [['Menü', 'Robo Tool › robo importer'], ['Symbolleiste', '1 Schaltfläche'], ['Voraussetzung', 'SketchUp 2023 oder neuer, Windows oder macOS'], ['Programm', 'OpenCascade 7.9.3 (LGPL 2.1 mit OCCT-Ausnahme) und Assimp 6.0.2 (BSD 3-Clause), externes Programm im Installationsprogramm enthalten'], ['DWG', 'ODA File Converter (kostenlos, separat zu installieren)'], ['Rückgängig', 'Der Aufbau ist ein Vorgang: Strg+Z']],
-installNote: 'robo importer steht noch nicht zum Download bereit: Es wird veröffentlicht, sobald es fertig ist.',
-unavailableNote: 'robo importer steht noch nicht zum Download bereit: Es wird veröffentlicht, sobald es fertig ist.'
+installNote: 'robo importer steht nicht zum Download bereit.',
+unavailableNote: 'robo importer steht nicht zum Download bereit.'
 };
 I18N_TOOLBARS.de.importer = { 'importer.png': 'robo importer: STEP-, IGES-, 3ds-Max-, SolidWorks-, FBX-, glTF-, OBJ-, 3MF-, PLY-, DXF- und DWG-Dateien importieren' };
 
@@ -3316,8 +3316,8 @@ solves: [
     { p: 'Un modèle importé finit toujours à l’origine.', s: 'Le modèle se fixe au curseur et vous le placez où vous voulez.' }
 ],
 specs: [['Menu', 'Robo Tool › robo importer'], ['Barre d’outils', '1 bouton'], ['Nécessite', 'SketchUp 2023 ou ultérieur, Windows ou macOS'], ['Moteur', 'OpenCascade 7.9.3 (LGPL 2.1 avec l’exception OCCT) et Assimp 6.0.2 (BSD 3-Clause), programme externe inclus dans l’installateur'], ['DWG', 'ODA File Converter (gratuit, à installer à part)'], ['Annulation', 'La construction est une opération : Ctrl+Z']],
-installNote: 'robo importer n’est pas encore disponible au téléchargement : il sera publié dès qu’il sera prêt.',
-unavailableNote: 'robo importer n’est pas encore disponible au téléchargement : il sera publié dès qu’il sera prêt.'
+installNote: 'robo importer n’est pas disponible au téléchargement.',
+unavailableNote: 'robo importer n’est pas disponible au téléchargement.'
 };
 I18N_TOOLBARS.fr.importer = { 'importer.png': 'robo importer : importer des fichiers STEP, IGES, 3ds Max, SolidWorks, FBX, glTF, OBJ, 3MF, PLY, DXF et DWG' };
 
@@ -3357,8 +3357,8 @@ solves: [
     { p: 'Un modelo importado acaba siempre en el origen.', s: 'El modelo se pega al cursor y lo colocas donde quieras.' }
 ],
 specs: [['Menú', 'Robo Tool › robo importer'], ['Barra de herramientas', '1 botón'], ['Requiere', 'SketchUp 2023 o posterior, Windows o macOS'], ['Motor', 'OpenCascade 7.9.3 (LGPL 2.1 con la excepción OCCT) y Assimp 6.0.2 (BSD 3-Clause), programa externo incluido en el instalador'], ['DWG', 'ODA File Converter (gratuito, se instala aparte)'], ['Deshacer', 'La construcción es una operación: Ctrl+Z']],
-installNote: 'robo importer todavía no está disponible para descargar: se publicará en cuanto esté listo.',
-unavailableNote: 'robo importer todavía no está disponible para descargar: se publicará en cuanto esté listo.'
+installNote: 'robo importer no está disponible para descargar.',
+unavailableNote: 'robo importer no está disponible para descargar.'
 };
 I18N_TOOLBARS.es.importer = { 'importer.png': 'robo importer: importar archivos STEP, IGES, 3ds Max, SolidWorks, FBX, glTF, OBJ, 3MF, PLY, DXF y DWG' };
 
@@ -3395,8 +3395,8 @@ I18N_PLUGINS.en.boolean = {
     { p: 'A downloaded model is made of many overlapping pieces inside a group.', s: 'Single object union merges them into one solid with one click.' }
   ],
   specs: [['Menu', 'Robo Tool › robo boolean'], ['Toolbar', '6 operations and Options'], ['Requires', 'SketchUp 2023 or later, Pro; robo engine for Windows and macOS (optional)'], ['Engine', 'robo_bool_engine (Rust + manifold-rust), included in the installer'], ['Undo', 'A single Ctrl+Z per operation'], ['Languages', 'Italiano, English, Deutsch, Français, Español']],
-  installNote: 'robo boolean is not available for download yet: it will be published as soon as it is ready.',
-  unavailableNote: 'robo boolean is not available for download yet: it will be published as soon as it is ready.'
+  installNote: 'robo boolean is not available for download.',
+  unavailableNote: 'robo boolean is not available for download.'
 };
 I18N_TOOLBARS.en.boolean = { 'union.png': 'Union', 'subtract.png': 'Subtract', 'intersect.png': 'Intersect', 'trim.png': 'Trim', 'split.png': 'Split', 'single.png': 'Single object union', 'options.png': 'Options' };
 
@@ -3432,8 +3432,8 @@ I18N_PLUGINS.de.boolean = {
     { p: 'Ein heruntergeladenes Modell besteht aus vielen überlappenden Teilen in einer Gruppe.', s: 'Die Vereinigung eines Objekts verschmilzt sie mit einem Klick zu einem Volumenkörper.' }
   ],
   specs: [['Menü', 'Robo Tool › robo boolean'], ['Symbolleiste', '6 Operationen und Optionen'], ['Voraussetzung', 'SketchUp 2023 oder neuer, Pro; robo-Engine für Windows und macOS (optional)'], ['Engine', 'robo_bool_engine (Rust + manifold-rust), im Installationsprogramm enthalten'], ['Rückgängig', 'Ein einziges Strg+Z pro Operation'], ['Sprachen', 'Italiano, English, Deutsch, Français, Español']],
-  installNote: 'robo boolean steht noch nicht zum Download bereit: Es wird veröffentlicht, sobald es fertig ist.',
-  unavailableNote: 'robo boolean steht noch nicht zum Download bereit: Es wird veröffentlicht, sobald es fertig ist.'
+  installNote: 'robo boolean steht nicht zum Download bereit.',
+  unavailableNote: 'robo boolean steht nicht zum Download bereit.'
 };
 I18N_TOOLBARS.de.boolean = { 'union.png': 'Vereinigung', 'subtract.png': 'Subtraktion', 'intersect.png': 'Schnittmenge', 'trim.png': 'Abschneiden', 'split.png': 'Teilen', 'single.png': 'Vereinigung eines Objekts', 'options.png': 'Optionen' };
 
@@ -3469,8 +3469,8 @@ I18N_PLUGINS.fr.boolean = {
     { p: 'Un modèle téléchargé est fait de nombreuses pièces superposées dans un groupe.', s: 'L’union d’un objet les fond en un seul solide d’un clic.' }
   ],
   specs: [['Menu', 'Robo Tool › robo boolean'], ['Barre d’outils', '6 opérations et Options'], ['Nécessite', 'SketchUp 2023 ou plus récent, Pro ; moteur robo pour Windows et macOS (facultatif)'], ['Moteur', 'robo_bool_engine (Rust + manifold-rust), inclus dans l’installateur'], ['Annulation', 'Un seul Ctrl+Z par opération'], ['Langues', 'Italiano, English, Deutsch, Français, Español']],
-  installNote: 'robo boolean n’est pas encore disponible au téléchargement : il sera publié dès qu’il sera prêt.',
-  unavailableNote: 'robo boolean n’est pas encore disponible au téléchargement : il sera publié dès qu’il sera prêt.'
+  installNote: 'robo boolean n’est pas disponible au téléchargement.',
+  unavailableNote: 'robo boolean n’est pas disponible au téléchargement.'
 };
 I18N_TOOLBARS.fr.boolean = { 'union.png': 'Union', 'subtract.png': 'Soustraction', 'intersect.png': 'Intersection', 'trim.png': 'Couper', 'split.png': 'Diviser', 'single.png': 'Union d’un objet', 'options.png': 'Options' };
 
@@ -3506,8 +3506,8 @@ I18N_PLUGINS.es.boolean = {
     { p: 'Un modelo descargado está hecho de muchas piezas superpuestas dentro de un grupo.', s: 'La unión de un objeto las funde en un solo sólido con un clic.' }
   ],
   specs: [['Menú', 'Robo Tool › robo boolean'], ['Barra de herramientas', '6 operaciones y Opciones'], ['Requiere', 'SketchUp 2023 o posterior, Pro; motor robo para Windows y macOS (opcional)'], ['Motor', 'robo_bool_engine (Rust + manifold-rust), incluido en el instalador'], ['Deshacer', 'Un solo Ctrl+Z por operación'], ['Idiomas', 'Italiano, English, Deutsch, Français, Español']],
-  installNote: 'robo boolean todavía no está disponible para descargar: se publicará en cuanto esté listo.',
-  unavailableNote: 'robo boolean todavía no está disponible para descargar: se publicará en cuanto esté listo.'
+  installNote: 'robo boolean no está disponible para descargar.',
+  unavailableNote: 'robo boolean no está disponible para descargar.'
 };
 I18N_TOOLBARS.es.boolean = { 'union.png': 'Unión', 'subtract.png': 'Resta', 'intersect.png': 'Intersección', 'trim.png': 'Recortar', 'split.png': 'Dividir', 'single.png': 'Unión de un objeto', 'options.png': 'Opciones' };
 
@@ -3797,8 +3797,8 @@ I18N_PLUGINS.en.mold = {
   pros: ["Objects stay editable, to place them elsewhere", "Bends onto organic shapes with one click", "Bends along lines and curves too", "Live preview under the mouse", "Surface also inside groups", "Quad grid for SubD", "Editable results", "A single Ctrl+Z", "Lock Z axis: lettering always straight", "Materials and textures kept"],
   solves: [{"p": "Putting lettering or a pattern on a curved surface takes grids and work by hand.", "s": "robo mold bends the object onto the shape with one click."}, {"p": "You can't see the result until it is done.", "s": "The preview shows the bent object under the mouse, before the click."}, {"p": "A bent solid opens and is no longer solid.", "s": "Keep it a solid closes it with a more careful computation."}, {"p": "Once placed, the object cannot be moved to another position.", "s": "With Editable the object stays editable: select it and place it again later."}, {"p": "Bending an object along a curve takes another plugin and a reference line to draw.", "s": "robo mold bends it along the clicked line, in the same tool."}, {"p": "On a curved shape lettering tilts and turns at every move.", "s": "Lock Z axis keeps it straight, set by the model’s Z axis."}],
   specs: [["Menu", "Robo Tool › robo mold (with the Help)"], ["Toolbar", "1 button"], ["Methods", "Wrap (no stretching), Project from above"], ["Shapes", "Organic surfaces, lines and curves"], ["Preview", "Wireframe, Box, Realistic"], ["Detail", "Original, Medium, High, Maximum"], ["Engine", "External robo program (Windows and macOS), local"], ["Languages", "Italiano, English, Deutsch, Français, Español"], ["Undo", "A single Ctrl+Z"], ["Editable", "Place again, Update, Restore, Make normal"]],
-  installNote: "robo mold is not available for download yet: it will be published as soon as it is ready.",
-  unavailableNote: "robo mold is not available for download yet: it will be published as soon as it is ready."
+  installNote: "robo mold is not available for download.",
+  unavailableNote: "robo mold is not available for download."
 };
 
 I18N_PLUGINS.de.mold = {
@@ -3811,8 +3811,8 @@ I18N_PLUGINS.de.mold = {
   pros: ["Objekte bleiben bearbeitbar, auch für andere Stellen", "Biegt mit einem Klick auf organische Formen", "Biegt auch entlang von Linien und Kurven", "Live-Vorschau unter der Maus", "Fläche auch in Gruppen", "Quad-Raster für SubD", "Bearbeitbare Ergebnisse", "Ein einziges Strg+Z", "Z-Achse sperren: Schrift immer gerade", "Materialien und Texturen bleiben erhalten"],
   solves: [{"p": "Schrift oder ein Muster auf eine gekrümmte Fläche zu bringen braucht Raster und Handarbeit.", "s": "robo mold biegt das Objekt mit einem Klick auf die Form."}, {"p": "Man sieht das Ergebnis erst, wenn es fertig ist.", "s": "Die Vorschau zeigt das gebogene Objekt unter der Maus, vor dem Klick."}, {"p": "Ein gebogener Volumenkörper öffnet sich und ist keiner mehr.", "s": "Volumenkörper behalten schließt ihn mit einer genaueren Berechnung."}, {"p": "Einmal platziert, lässt sich das Objekt nicht mehr an eine andere Stelle setzen.", "s": "Mit Bearbeitbar bleibt das Objekt änderbar: auswählen und später neu platzieren."}, {"p": "Ein Objekt entlang einer Kurve zu biegen braucht ein weiteres Plugin und eine Referenzlinie.", "s": "robo mold biegt es entlang der angeklickten Linie, im selben Werkzeug."}, {"p": "Auf einer gekrümmten Form kippt und dreht sich Schrift bei jeder Bewegung.", "s": "Z-Achse sperren hält sie gerade, bestimmt von der Z-Achse des Modells."}],
   specs: [["Menü", "Robo Tool › robo mold (mit der Hilfe)"], ["Symbolleiste", "1 Schaltfläche"], ["Methoden", "Umhüllen (ohne Dehnen), Von oben projizieren"], ["Formen", "Organische Flächen, Linien und Kurven"], ["Vorschau", "Drahtmodell, Rahmen, Realistisch"], ["Detail", "Original, Mittel, Hoch, Maximal"], ["Engine", "Externes robo-Programm (Windows und macOS), lokal"], ["Sprachen", "Italiano, English, Deutsch, Français, Español"], ["Rückgängig", "Ein einziges Strg+Z"], ["Bearbeitbar", "Neu platzieren, Aktualisieren, Wiederherstellen, Normal machen"]],
-  installNote: "robo mold steht noch nicht zum Download bereit: Es wird veröffentlicht, sobald es fertig ist.",
-  unavailableNote: "robo mold steht noch nicht zum Download bereit: Es wird veröffentlicht, sobald es fertig ist."
+  installNote: "robo mold steht nicht zum Download bereit.",
+  unavailableNote: "robo mold steht nicht zum Download bereit."
 };
 
 I18N_PLUGINS.fr.mold = {
@@ -3825,8 +3825,8 @@ I18N_PLUGINS.fr.mold = {
   pros: ["Objets modifiables ensuite, pour d’autres positions", "Plie sur des formes organiques en un clic", "Plie aussi le long de lignes et de courbes", "Aperçu en direct sous la souris", "Surface aussi dans les groupes", "Grille quad pour SubD", "Résultats modifiables", "Un seul Ctrl+Z", "Bloquer l’axe Z : un texte toujours droit", "Matériaux et textures conservés"],
   solves: [{"p": "Mettre des lettres ou un motif sur une surface courbe demande des grilles et du travail à la main.", "s": "robo mold plie l’objet sur la forme en un clic."}, {"p": "On ne voit le résultat qu’une fois fait.", "s": "L’aperçu montre l’objet plié sous la souris, avant le clic."}, {"p": "Un solide plié s’ouvre et n’est plus solide.", "s": "Garder un solide le referme avec un calcul plus soigné."}, {"p": "Une fois posé, l’objet ne peut plus être déplacé ailleurs.", "s": "Avec Modifiable l’objet reste modifiable : sélectionnez-le et replacez-le plus tard."}, {"p": "Plier un objet le long d’une courbe demande un autre plugin et une ligne de référence à dessiner.", "s": "robo mold le plie le long de la ligne cliquée, dans le même outil."}, {"p": "Sur une forme courbe, un texte s’incline et tourne à chaque déplacement.", "s": "Bloquer l’axe Z le garde droit, selon l’axe Z du modèle."}],
   specs: [["Menu", "Robo Tool › robo mold (avec l’Aide)"], ["Barre d’outils", "1 bouton"], ["Méthodes", "Envelopper (sans étirer), Projeter du dessus"], ["Formes", "Surfaces organiques, lignes et courbes"], ["Aperçu", "Filaire, Cadre, Réaliste"], ["Détail", "Original, Moyen, Élevé, Maximum"], ["Moteur", "Programme externe robo (Windows et macOS), en local"], ["Langues", "Italiano, English, Deutsch, Français, Español"], ["Annulation", "Un seul Ctrl+Z"], ["Modifiable", "Replacer, Mettre à jour, Restaurer, Rendre normal"]],
-  installNote: "robo mold n’est pas encore disponible au téléchargement : il sera publié dès qu’il sera prêt.",
-  unavailableNote: "robo mold n’est pas encore disponible au téléchargement : il sera publié dès qu’il sera prêt."
+  installNote: "robo mold n’est pas disponible au téléchargement.",
+  unavailableNote: "robo mold n’est pas disponible au téléchargement."
 };
 
 I18N_PLUGINS.es.mold = {
@@ -3839,8 +3839,8 @@ I18N_PLUGINS.es.mold = {
   pros: ["Objetos editables después, para otras posiciones", "Dobla sobre formas orgánicas con un clic", "Dobla también a lo largo de líneas y curvas", "Vista previa en directo bajo el ratón", "Superficie también dentro de grupos", "Cuadrícula quad para SubD", "Resultados editables", "Un solo Ctrl+Z", "Bloquear eje Z: textos siempre rectos", "Materiales y texturas conservados"],
   solves: [{"p": "Poner letras o un motivo sobre una superficie curva requiere cuadrículas y trabajo a mano.", "s": "robo mold dobla el objeto sobre la forma con un clic."}, {"p": "No se ve el resultado hasta que está hecho.", "s": "La vista previa muestra el objeto doblado bajo el ratón, antes del clic."}, {"p": "Un sólido doblado se abre y deja de ser sólido.", "s": "Mantener sólido lo cierra con un cálculo más cuidadoso."}, {"p": "Una vez colocado, el objeto no se puede mover a otra posición.", "s": "Con Editable el objeto sigue siendo editable: selecciónalo y recolócalo más adelante."}, {"p": "Doblar un objeto a lo largo de una curva requiere otro plugin y una línea de referencia que dibujar.", "s": "robo mold lo dobla a lo largo de la línea pulsada, en la misma herramienta."}, {"p": "Sobre una forma curva un texto se inclina y gira a cada movimiento.", "s": "Bloquear eje Z lo mantiene recto, según el eje Z del modelo."}],
   specs: [["Menú", "Robo Tool › robo mold (con la Ayuda)"], ["Barra de herramientas", "1 botón"], ["Métodos", "Envolver (sin estirar), Proyectar desde arriba"], ["Formas", "Superficies orgánicas, líneas y curvas"], ["Vista previa", "Alámbrica, Marco, Realista"], ["Detalle", "Original, Medio, Alto, Máximo"], ["Motor", "Programa externo robo (Windows y macOS), en local"], ["Idiomas", "Italiano, English, Deutsch, Français, Español"], ["Deshacer", "Un solo Ctrl+Z"], ["Editable", "Recolocar, Actualizar, Restaurar, Hacer normal"]],
-  installNote: "robo mold todavía no está disponible para descargar: se publicará en cuanto esté listo.",
-  unavailableNote: "robo mold todavía no está disponible para descargar: se publicará en cuanto esté listo."
+  installNote: "robo mold no está disponible para descargar.",
+  unavailableNote: "robo mold no está disponible para descargar."
 };
 
 I18N_TOOLBARS.en.mold = { 'mold2.png': "robo mold: bend an object onto a surface" };

@@ -71,8 +71,8 @@ var PLUGINS = [
       { p: 'Un modello scaricato è fatto di tanti pezzi sovrapposti dentro un gruppo.', s: 'L’unione di un oggetto li fonde in un solido solo con un clic.' }
     ],
     specs: [['Menu', 'Robo Tool › robo boolean'], ['Barra strumenti', '6 operazioni e Opzioni'], ['Richiede', 'SketchUp 2023 o successivo, Pro; motore robo per Windows e macOS (facoltativo)'], ['Motore', 'robo_bool_engine (Rust + manifold-rust), incluso nell’installatore'], ['Annullamento', 'Un solo Ctrl+Z per operazione'], ['Lingue', 'Italiano, English, Deutsch, Français, Español']],
-    installNote: 'robo boolean non è ancora disponibile per il download: sarà pubblicato appena pronto.',
-    unavailableNote: 'robo boolean non è ancora disponibile per il download: sarà pubblicato appena pronto.'
+    installNote: 'robo boolean non è disponibile per il download.',
+    unavailableNote: 'robo boolean non è disponibile per il download.'
   },
 
   /* --------------------------------------------------------------- EXTRACT */
@@ -148,8 +148,8 @@ var PLUGINS = [
       { p: 'Le mesh importate hanno centinaia di migliaia di triangoli e rallentano il modello.', s: 'Una copia con la percentuale di triangoli che scegli, con la forma quasi identica.' }
     ],
     specs: [['Menu', 'Robo Tool › robo demolition (una sola voce)'], ['Barra strumenti', '1 pulsante'], ['Richiede', 'Nessuna installazione (motore incluso)'], ['Lingue', 'Italiano, English, Deutsch, Français, Español']],
-    installNote: 'robo demolition non è ancora disponibile per il download: sarà pubblicato appena pronto.',
-    unavailableNote: 'robo demolition non è ancora disponibile per il download: sarà pubblicato appena pronto.'
+    installNote: 'robo demolition non è disponibile per il download.',
+    unavailableNote: 'robo demolition non è disponibile per il download.'
   },
 
   /* --------------------------------------------------------------- EXPORTER */
@@ -189,8 +189,8 @@ var PLUGINS = [
     specs: [["Menu", "Robo Tool › robo exporter"], ["Barra strumenti", "1 pulsante"], ["Formati", "DWG, DXF, OBJ, GLB, FBX, SKP"], ["DWG", "Con ODA File Converter (gratuito, da installare a parte)"], ["Versioni SKP", "Quella in uso e le precedenti, da 2021 a 8 (scelta da SketchUp 2022)"], ["FBX", "Esportatore di SketchUp Pro"], ["Annullamento", "Il modello non viene modificato"]],
     video: 'QxArsnZ3wnw',
     images: ['assets/img/screenshots/exporter-1.jpg', 'assets/img/screenshots/exporter-2.jpg', 'assets/img/screenshots/exporter-3.jpg'],
-    installNote: 'robo exporter non è ancora disponibile per il download: sarà pubblicato appena pronto.',
-    unavailableNote: 'robo exporter non è ancora disponibile per il download: sarà pubblicato appena pronto.'
+    installNote: 'robo exporter non è disponibile per il download.',
+    unavailableNote: 'robo exporter non è disponibile per il download.'
   },
 
   /* ---------------------------------------------------------------- FILLET */
@@ -361,8 +361,8 @@ var PLUGINS = [
     pros: ["Oggetti modificabili anche dopo, su altre posizioni", "Piega su forme organiche con un clic", "Piega anche lungo linee e curve", "Anteprima dal vivo sotto il mouse", "Superficie anche dentro gruppi", "Griglia quad per SubD", "Risultati modificabili", "Un solo Ctrl+Z", "Blocca asse Z: scritte sempre dritte", "Materiali e texture mantenuti"],
     solves: [{"p": "Mettere una scritta o un motivo su una superficie curva richiede griglie e lavoro a mano.", "s": "robo mold piega l’oggetto sulla forma con un clic."}, {"p": "Non si vede il risultato finché non è fatto.", "s": "L’anteprima mostra l’oggetto piegato sotto il mouse, prima del clic."}, {"p": "Un solido piegato si apre e non è più solido.", "s": "Mantieni solido lo chiude con un calcolo più accurato."}, {"p": "Una volta posizionato, l’oggetto non si può più spostare su un’altra posizione.", "s": "Con Modificabile l’oggetto resta modificabile: lo selezioni e lo riposizioni in un secondo momento."}, {"p": "Piegare un oggetto lungo una curva richiede un altro plugin e una linea di riferimento da disegnare.", "s": "robo mold lo piega lungo la linea cliccata, nello stesso strumento."}, {"p": "Su una forma curva una scritta si inclina e ruota a ogni spostamento.", "s": "Blocca asse Z la tiene dritta, decisa dall’asse Z del modello."}],
     specs: [["Menu", "Robo Tool › robo mold (con l’Help)"], ["Barra strumenti", "1 pulsante"], ["Metodi", "Avvolgi (non stira), Proietta dall’alto"], ["Forme", "Superfici organiche, linee e curve"], ["Anteprima", "Fil di ferro, Riquadro, Realistica"], ["Dettaglio", "Originale, Medio, Alto, Massimo"], ["Motore", "Programma esterno robo (Windows e macOS), in locale"], ["Lingue", "Italiano, English, Deutsch, Français, Español"], ["Annullamento", "Un solo Ctrl+Z"], ["Modificabile", "Riposiziona, Aggiorna, Ripristina, Rendi normale"]],
-    installNote: "robo mold non è ancora disponibile per il download: sarà pubblicato appena pronto.",
-    unavailableNote: "robo mold non è ancora disponibile per il download: sarà pubblicato appena pronto."
+    installNote: "robo mold non è disponibile per il download.",
+    unavailableNote: "robo mold non è disponibile per il download."
   },
 
   /* ---------------------------------------------------------- PLACEMENT */  
@@ -1001,8 +1001,8 @@ solves: [
     { p: 'Un modello importato finisce sempre all’origine.', s: 'Il modello si attacca al cursore e lo posizioni dove vuoi.' }
 ],
 specs: [['Menu', 'Robo Tool › robo importer'], ['Barra strumenti', '1 pulsante'], ['Richiede', 'SketchUp 2023 o successivo, Windows o macOS'], ['Motore', 'OpenCascade 7.9.3 (LGPL 2.1 con eccezione OCCT) e Assimp 6.0.2 (BSD 3-Clause), programma esterno incluso nell’installatore'], ['DWG', 'ODA File Converter (gratuito, da installare a parte)'], ['Annullamento', 'La costruzione è un’operazione: Ctrl+Z']],
-installNote: 'robo importer non è ancora disponibile per il download: sarà pubblicato appena pronto.',
-unavailableNote: 'robo importer non è ancora disponibile per il download: sarà pubblicato appena pronto.'
+installNote: 'robo importer non è disponibile per il download.',
+unavailableNote: 'robo importer non è disponibile per il download.'
   }
 ];
 
