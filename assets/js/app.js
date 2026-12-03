@@ -508,7 +508,8 @@
       var introP = '', mainItems = '';
       for (var ia = 0; ia < aboutIntro.length; ia++) { introP += '<p>' + esc(aboutIntro[ia]) + '</p>'; }
       for (var ib = 0; ib < aboutMain.length; ib++) {
-        mainItems += '<div class="item"><h3><i>0' + (ib + 1) + '</i>' + esc(aboutMain[ib].t) + '</h3><p>' + esc(aboutMain[ib].d) + '</p></div>';
+        mainItems += '<div class="item"><h3><i>0' + (ib + 1) + '</i>' + esc(aboutMain[ib].t) + '</h3><p>' + esc(aboutMain[ib].d) + '</p>' +
+          (aboutMain[ib].img ? '<img class="item-img" src="' + esc(aboutMain[ib].img) + '" alt="' + esc(aboutMain[ib].t) + '" loading="lazy">' : '') + '</div>';
       }
       aboutHtml = '<section' + (tb ? ' class="alt"' : '') + ' id="cose"><div class="wrap"><div class="section-head"><span class="eyebrow">' + tUI('plugin.about.eyebrow') + '</span>' +
         '<h2>' + tUI('plugin.about.h2') + '</h2>' + introP + '</div>' +
