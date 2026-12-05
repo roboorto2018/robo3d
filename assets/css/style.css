@@ -320,6 +320,9 @@ section { padding: 44px 0; }
 .tech .item h3 { font-size: 1.05rem; margin-bottom: 3px; display: flex; gap: 10px; align-items: baseline; }
 .tech .item h3 i { font-style: normal; color: var(--red); font-size: .9rem; font-weight: 800; }
 .tech .item p { color: var(--ink-soft); font-size: .96rem; }
+.tech .item .item-list { color: var(--ink-soft); font-size: .96rem; padding-left: 18px; margin: 0 0 10px; }
+.tech .item .item-list li { margin-bottom: 5px; }
+.tech .item .item-list b { color: var(--ink); }
 .tech .item .item-img { display: block; width: 100%; height: auto; margin-top: auto; border: 1px solid var(--line); border-radius: var(--radius); }
 .tech .item:has(.item-img) { display: flex; flex-direction: column; }
 .tech .item:has(.item-img) p { margin-bottom: 10px; }
