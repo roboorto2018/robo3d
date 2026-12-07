@@ -19,7 +19,7 @@ var CATEGORIES = ['Modellazione', 'Distribuzione', 'Organizzazione', 'Ottimizzaz
 var PLUGINS = [
   /* ------------------------------------------------------------------ BASEFORM */
   {
-    id: 'baseform', name: 'robo baseform', version: '2.5', os: 'both', category: 'Modellazione', hue: 12,
+    id: 'baseform', name: 'robo baseform', version: '2.6', os: 'both', category: 'Modellazione', hue: 12,
     donationPrompt: true,
     video: 'HNateALn77s',
     images: ['assets/img/screenshots/baseform-1.jpg', 'assets/img/screenshots/baseform-2.jpg'],
@@ -36,7 +36,7 @@ var PLUGINS = [
 
   /* --------------------------------------------------------------- BOOLEAN */
   {
-    id: 'boolean', name: 'robo boolean', version: '1.4', os: 'both', category: 'Sviluppo', hue: 0,
+    id: 'boolean', name: 'robo boolean', version: '1.5', os: 'both', category: 'Sviluppo', hue: 0,
     noDownload: true, installer: true,
     videos: ['x7rvbW2ibpU', 'WlgzGlsY7Fc'],
     images: ['assets/img/screenshots/boolean-1.jpg'],
@@ -78,7 +78,7 @@ var PLUGINS = [
 
   /* --------------------------------------------------------------- EXTRACT */
   {
-    id: 'extract', name: 'robo extract', version: '1.5', os: 'both', category: 'Modellazione', hue: 170,
+    id: 'extract', name: 'robo extract', version: '1.6', os: 'both', category: 'Modellazione', hue: 170,
     donationPrompt: true,
     video: 'i5yUt-ivkFQ',
     images: ['assets/img/screenshots/extract-1.jpg'],
@@ -115,7 +115,7 @@ var PLUGINS = [
 
   /* --------------------------------------------------------------- DEMOLITION */
   {
-    id: 'demolition', name: 'robo demolition', version: '1.5', os: 'both', category: 'Sviluppo', hue: 15,
+    id: 'demolition', name: 'robo demolition', version: '1.6', os: 'both', category: 'Sviluppo', hue: 15,
     noDownload: true, installer: true,
     video: 'wDJofP1p-6I',
     images: ['assets/img/screenshots/demolition-1.jpg', 'assets/img/screenshots/demolition-2.jpg', 'assets/img/screenshots/demolition-3.jpg', 'assets/img/screenshots/demolition-4.jpg'],
@@ -155,7 +155,7 @@ var PLUGINS = [
 
   /* --------------------------------------------------------------- EXPORTER */
   {
-    id: 'exporter', name: 'robo exporter', version: '0.5', os: 'both', category: 'Sviluppo', hue: 5,
+    id: 'exporter', name: 'robo exporter', version: '0.6', os: 'both', category: 'Sviluppo', hue: 5,
     noDownload: true,
     tagline: "Esporta in DWG, DXF, OBJ, GLB, FBX e SKP: archi veri, layer, blocchi e texture al loro posto.",
     simple: "Scegli il formato e premi Esporta. Per AutoCAD gli archi e i cerchi arrivano come archi veri, anche quelli fatti di segmenti, le piante a quota zero, i tag come layer e i componenti come blocchi. Per i programmi 3D le texture non si perdono. E puoi salvare solo gli oggetti selezionati in un nuovo file SketchUp.",
@@ -196,7 +196,7 @@ var PLUGINS = [
 
   /* ---------------------------------------------------------------- FILLET */
   {
-    id: 'fillet', name: 'robo fillet', version: '1.6', os: 'both', category: 'Modellazione', hue: 200,
+    id: 'fillet', name: 'robo fillet', version: '1.7', os: 'both', category: 'Modellazione', hue: 200,
     donationPrompt: true,
     video: 'hObZgrLli3c',
     images: ['assets/img/screenshots/fillet-1.jpg', 'assets/img/screenshots/fillet-2.jpg', 'assets/img/screenshots/fillet-3.jpg'],
@@ -233,7 +233,7 @@ var PLUGINS = [
 
   /* ------------------------------------------------------- GROUP TO COMPONENT */
   {
-    id: 'group_to_component', name: 'robo group to component', version: '1.6', os: 'both', category: 'Organizzazione', hue: 32,
+    id: 'group_to_component', name: 'robo group to component', version: '1.7', os: 'both', category: 'Organizzazione', hue: 32,
     donationPrompt: true,
     video: 'FTb9ajPsA14',
     images: ['assets/img/screenshots/group_to_component-1.jpg', 'assets/img/screenshots/group_to_component-2.jpg', 'assets/img/screenshots/group_to_component-3.jpg'],
@@ -269,7 +269,7 @@ var PLUGINS = [
 
   /* ---------------------------------------------------------------- IMPACT */
   {
-    id: 'impact_object', name: 'robo impact object', version: '1.6', os: 'both', category: 'Ottimizzazione', hue: 348,
+    id: 'impact_object', name: 'robo impact object', version: '1.7', os: 'both', category: 'Ottimizzazione', hue: 348,
     donationPrompt: true,
     videos: ['P3I-Zkb1XOQ', '78LfohfvuCw'],
     images: ['assets/img/screenshots/impact_object-1.jpg'],
@@ -306,7 +306,7 @@ var PLUGINS = [
 
   /* -------------------------------------------------------------- LIBRARY EXPLORER */
   {
-    id: 'library_explorer', name: 'robo library explorer', version: '1.8', os: 'both', category: 'Organizzazione', hue: 190,
+    id: 'library_explorer', name: 'robo library explorer', version: '1.9', os: 'both', category: 'Organizzazione', hue: 190,
     donationPrompt: true,
     videos: ['zV-D6e0V4NQ', 'v_EKDpbxICo'],
     images: ['assets/img/screenshots/library_explorer-1.jpg'],
@@ -349,7 +349,7 @@ var PLUGINS = [
 
   /* ------------------------------------------------------------------ MOLD */
   {
-    id: 'mold', name: 'robo mold', icon: 'assets/img/icons/mold2.png', version: '0.9.1', os: 'both', category: 'Sviluppo', hue: 0,
+    id: 'mold', name: 'robo mold', icon: 'assets/img/icons/mold2.png', version: '0.9.2', os: 'both', category: 'Sviluppo', hue: 0,
     noDownload: true,
     video: '5qOKNxdprD8',
     images: ['assets/img/screenshots/mold-1.jpg', 'assets/img/screenshots/mold-2.jpg', 'assets/img/screenshots/mold-3.jpg', 'assets/img/screenshots/mold-4.jpg', 'assets/img/screenshots/mold-5.jpg', 'assets/img/screenshots/mold-6.jpg', 'assets/img/screenshots/mold-7.jpg', 'assets/img/screenshots/mold-8.jpg', 'assets/img/screenshots/mold-9.jpg', 'assets/img/screenshots/mold-10.jpg', 'assets/img/screenshots/mold-11.jpg'],
@@ -368,7 +368,7 @@ var PLUGINS = [
 
   /* ---------------------------------------------------------- PLACEMENT */  
   {
-    id: 'placement', name: 'robo placement', icon: 'assets/img/icons/placement13.png', version: '1.4', os: 'both', category: 'Distribuzione', hue: 210,
+    id: 'placement', name: 'robo placement', icon: 'assets/img/icons/placement13.png', version: '1.5', os: 'both', category: 'Distribuzione', hue: 210,
     donationPrompt: true,
     video: 'bA2RtTCAZT4',
     images: ['assets/img/screenshots/placement13-1.jpg', 'assets/img/screenshots/placement13-2.jpg', 'assets/img/screenshots/placement13-3.jpg'],
@@ -385,7 +385,7 @@ var PLUGINS = [
 
   /* ----------------------------------------------------------------- PROXY */
   {
-    id: 'proxy_manager', name: 'robo proxy manager', version: '1.0', os: 'both', category: 'Ottimizzazione', hue: 220,
+    id: 'proxy_manager', name: 'robo proxy manager', version: '1.1', os: 'both', category: 'Ottimizzazione', hue: 220,
     donationPrompt: true,
     video: '4bv46cpeGXc',
     images: ['assets/img/screenshots/proxy_manager-1.jpg', 'assets/img/screenshots/proxy_manager-2.jpg', 'assets/img/screenshots/proxy_manager-3.jpg', 'assets/img/screenshots/proxy_manager-4.jpg', 'assets/img/screenshots/proxy_manager-5.jpg', 'assets/img/screenshots/proxy_manager-6.jpg'],
@@ -420,7 +420,7 @@ var PLUGINS = [
 
   /* ----------------------------------------------------------------- SCALE */
   {
-    id: 'scale_definition', name: 'robo scale definition', version: '1.0', os: 'both', category: 'Organizzazione', hue: 24,
+    id: 'scale_definition', name: 'robo scale definition', version: '1.1', os: 'both', category: 'Organizzazione', hue: 24,
     donationPrompt: true,
     video: 'GI1vYGhCF_E',
     images: ['assets/img/screenshots/scale_definition-1.jpg'],
@@ -457,7 +457,7 @@ var PLUGINS = [
 
   /* --------------------------------------------------------------- SECTION */
   {
-    id: 'section', name: 'robo section', version: '1.6', os: 'both', category: 'Organizzazione', hue: 210,
+    id: 'section', name: 'robo section', version: '1.7', os: 'both', category: 'Organizzazione', hue: 210,
     donationPrompt: true,
     videos: ['5YA7NpOPqe8', 'eoL8wJZfsYQ'],
     images: ['assets/img/screenshots/section-1.jpg', 'assets/img/screenshots/section-2.jpg', 'assets/img/screenshots/section-3.jpg'],
@@ -493,7 +493,7 @@ var PLUGINS = [
 
   /* --------------------------------------------------------------- SPACING */
   {
-    id: 'spacing_tool', name: 'robo spacing tool', version: '1.9', os: 'both', category: 'Distribuzione', hue: 268,
+    id: 'spacing_tool', name: 'robo spacing tool', version: '2.0', os: 'both', category: 'Distribuzione', hue: 268,
     donationPrompt: true,
     video: 'Y0qAih-ityg',
     images: ['assets/img/screenshots/spacing_tool-1.jpg', 'assets/img/screenshots/spacing_tool-2.jpg', 'assets/img/screenshots/spacing_tool-3.jpg', 'assets/img/screenshots/spacing_tool-4.jpg', 'assets/img/screenshots/spacing_tool-5.jpg', 'assets/img/screenshots/spacing_tool-6.jpg', 'assets/img/screenshots/spacing_tool-7.jpg', 'assets/img/screenshots/spacing_tool-8.jpg', 'assets/img/screenshots/spacing_tool-9.jpg', 'assets/img/screenshots/spacing_tool-10.jpg', 'assets/img/screenshots/spacing_tool-11.jpg', 'assets/img/screenshots/spacing_tool-12.jpg'],
@@ -534,7 +534,7 @@ var PLUGINS = [
 
   /* ---------------------------------------------------------------- STANDARD */
   {
-    id: 'standard', name: 'robo standard', version: '1.7', os: 'both', category: 'Produttività', hue: 100,
+    id: 'standard', name: 'robo standard', version: '1.8', os: 'both', category: 'Produttività', hue: 100,
     donationPrompt: true,
     tagline: 'I comandi di tutti i giorni in una barra con icone Robo.',
     simple: 'Nuovo, Apri, Salva, Taglia, Copia, Incolla, Annulla… i comandi più usati di SketchUp riuniti in una sola barra, con icone chiare e nello stile Robo.',
@@ -568,7 +568,7 @@ var PLUGINS = [
 
   /* ----------------------------------------------------------------- START */
   {
-    id: 'start', name: 'robo start', version: '1.5', os: 'both', category: 'Produttività', hue: 350,
+    id: 'start', name: 'robo start', version: '1.6', os: 'both', category: 'Produttività', hue: 350,
     donationPrompt: true,
     tagline: 'Oltre 20 comandi rapidi in un\'unica barra.',
     simple: 'Una barra con le operazioni di ogni giorno: crea gruppi e componenti, seleziona, nascondi, cancella guide e quote. Ogni pulsante ha una sua icona e una scorciatoia da tastiera. Dalle Impostazioni puoi anche abilitare o disabilitare i singoli pulsanti che vuoi vedere nella barra.',
@@ -603,7 +603,7 @@ var PLUGINS = [
 
   /* --------------------------------------------------------------- TANGENT */
   {
-    id: 'tangent', name: 'robo tangent', version: '1.6', os: 'both', category: 'Modellazione', hue: 160,
+    id: 'tangent', name: 'robo tangent', version: '1.7', os: 'both', category: 'Modellazione', hue: 160,
     donationPrompt: true,
     video: 'vIQ0NlhJxoo',
     images: ['assets/img/screenshots/tangent-1.jpg', 'assets/img/screenshots/tangent-2.jpg'],
@@ -640,7 +640,7 @@ var PLUGINS = [
 
   /* --------------------------------------------------------------- UPLEVEL */
   {
-    id: 'uplevel', name: 'robo uplevel', version: '1.4', os: 'both', category: 'Produttività', hue: 45,
+    id: 'uplevel', name: 'robo uplevel', version: '1.5', os: 'both', category: 'Produttività', hue: 45,
     donationPrompt: true,
     video: '3Xe_C9m8xnQ',
     tagline: 'Porta gli oggetti fuori dal gruppo, senza spostarli.',
@@ -676,7 +676,7 @@ var PLUGINS = [
 
   /* --------------------------------------------------------------- TOOLBAR */
   {
-    id: 'toolbar', name: 'robo toolbar', version: '2.0', rbzName: '0_robo_toolbar', os: 'both', category: 'Produttività', hue: 270,
+    id: 'toolbar', name: 'robo toolbar', version: '2.1', rbzName: '0_robo_toolbar', os: 'both', category: 'Produttività', hue: 270,
     videos: ['hBBJ5wyCEUQ', 'T_43GUUfdlo'],
     images: ['assets/img/screenshots/toolbar-1.png', 'assets/img/screenshots/toolbar-2.png'],
     tagline: 'Barre degli strumenti tue, con i comandi che usi di più e pulsanti per combinazioni di tasti.',
@@ -736,7 +736,7 @@ var PLUGINS = [
 
   /* ----------------------------------------------------------- QUICK ALIGN */
   {
-    id: 'quick_align', name: 'robo quick align', version: '1.4', os: 'both', category: 'Modellazione', hue: 200,
+    id: 'quick_align', name: 'robo quick align', version: '1.5', os: 'both', category: 'Modellazione', hue: 200,
     donationPrompt: true,
     video: 'jClPYoN8PV8',
     images: ['assets/img/screenshots/quick_align-1.jpg'],
@@ -776,7 +776,7 @@ var PLUGINS = [
 
   /* ------------------------------------------------------------------ SMOOTH */
   {
-    id: 'smooth', name: 'robo smooth', version: '1.4', os: 'both', category: 'Modellazione', hue: 280,
+    id: 'smooth', name: 'robo smooth', version: '1.5', os: 'both', category: 'Modellazione', hue: 280,
     donationPrompt: true,
     images: ['assets/img/screenshots/smooth-1.jpg', 'assets/img/screenshots/smooth-2.jpg', 'assets/img/screenshots/smooth-3.jpg'],
     tagline: 'Ammorbidisci e smussa le linee in un clic: sei comandi, nessun altro plugin.',
@@ -814,7 +814,7 @@ var PLUGINS = [
 
   /* --------------------------------------------------------------- FILLET 3D */
   {
-    id: 'fillet_3d', name: 'robo fillet 3d', version: '1.9', os: 'both', category: 'Modellazione', hue: 175,
+    id: 'fillet_3d', name: 'robo fillet 3d', version: '2.0', os: 'both', category: 'Modellazione', hue: 175,
     video: '5ZWZOCEclp8',
     images: ['assets/img/screenshots/fillet_3d-1.jpg', 'assets/img/screenshots/fillet_3d-2.jpg', 'assets/img/screenshots/fillet_3d-3.jpg'],
     tagline: 'Arrotonda o smussa i bordi di gruppi e componenti, con quadrilateri pronti per la suddivisione.',
@@ -854,7 +854,7 @@ var PLUGINS = [
 
   /* --------------------------------------------------------------- DOCTOR */
   {
-    id: 'doctor', name: 'robo doctor', version: '1.6', os: 'both', category: 'Ottimizzazione', hue: 345,
+    id: 'doctor', name: 'robo doctor', version: '1.7', os: 'both', category: 'Ottimizzazione', hue: 345,
     video: '2VIanc5xfzQ',
     images: ['assets/img/screenshots/doctor-1.jpg', 'assets/img/screenshots/doctor-2.jpg', 'assets/img/screenshots/doctor-3.jpg', 'assets/img/screenshots/doctor-4.jpg'],
 tagline: 'Controlla se i gruppi e i componenti sono solidi, mostra dove sono buchi ed errori e li ripara con quadrilateri.',
@@ -895,7 +895,7 @@ specs: [['Menu', 'Robo Tool › robo doctor'], ['Barra strumenti', '1 pulsante']
   },
   /* ------------------------------------------------------------------- CUT */
   {
-    id: 'cut', name: 'robo cut', version: '0.8', os: 'both', category: 'Modellazione', hue: 200,
+    id: 'cut', name: 'robo cut', version: '1.0', os: 'both', category: 'Modellazione', hue: 200,
     videos: ['Gm2HzMlEOSQ', 'Ald6tD5aS8U'],
     donationPrompt: true,
     images: ['assets/img/screenshots/cut-1.jpg', 'assets/img/screenshots/cut-2.jpg'],
@@ -912,7 +912,7 @@ specs: [['Menu', 'Robo Tool › robo doctor'], ['Barra strumenti', '1 pulsante']
 
   /* ------------------------------------------------------------ EXTRUDEBOT */
   {
-    id: 'extrudebot', name: 'robo extrudeBot', version: '1.7', os: 'both', category: 'Modellazione', hue: 15,
+    id: 'extrudebot', name: 'robo extrudeBot', version: '1.8', os: 'both', category: 'Modellazione', hue: 15,
     donationPrompt: true,
     video: '6NW9VtgF5wQ',
     images: ['assets/img/screenshots/extrudebot-1.jpg', 'assets/img/screenshots/extrudebot-2.jpg', 'assets/img/screenshots/extrudebot-3.jpg', 'assets/img/screenshots/extrudebot-4.jpg', 'assets/img/screenshots/extrudebot-5.jpg', 'assets/img/screenshots/extrudebot-6.jpg', 'assets/img/screenshots/extrudebot-7.jpg', 'assets/img/screenshots/extrudebot-8.jpg', 'assets/img/screenshots/extrudebot-9.jpg'],
@@ -929,7 +929,7 @@ specs: [['Menu', 'Robo Tool › robo doctor'], ['Barra strumenti', '1 pulsante']
 
   /* ---------------------------------------------------------------- REAXIS */
   {
-    id: 'reaxis', name: 'robo reaxis', version: '1.3', os: 'both', category: 'Modellazione', hue: 140,
+    id: 'reaxis', name: 'robo reaxis', version: '1.4', os: 'both', category: 'Modellazione', hue: 140,
     donationPrompt: true,
     video: 'wNZ8SBy-y3E',
     images: ['assets/img/screenshots/reaxis-1.jpg', 'assets/img/screenshots/reaxis-2.jpg', 'assets/img/screenshots/reaxis-3.jpg', 'assets/img/screenshots/reaxis-4.jpg', 'assets/img/screenshots/reaxis-5.jpg', 'assets/img/screenshots/reaxis-6.jpg'],
@@ -944,7 +944,7 @@ specs: [['Menu', 'Robo Tool › robo doctor'], ['Barra strumenti', '1 pulsante']
     specs: [["Menu", "Robo Tool › robo reaxis (con le Impostazioni)"], ["Barra strumenti", "1 pulsante"], ["Annullamento", "Un’operazione: Ctrl+Z"], ["Richiede", "SketchUp 2023 o successivo"], ["Lingue", "Italiano, English, Deutsch, Français, Español"]]
   },
   {
-    id: 'opening', name: 'robo opening', icon: 'assets/img/icons/opening2.png', version: '1.5', os: 'both', category: 'Sviluppo', hue: 25,
+    id: 'opening', name: 'robo opening', icon: 'assets/img/icons/opening2.png', version: '1.6', os: 'both', category: 'Sviluppo', hue: 25,
     noDownload: true,
     donationPrompt: true,
     videos: ['DGsf7CMlNvg', 'aYO7T7z3pvw'],
@@ -964,7 +964,7 @@ specs: [['Menu', 'Robo Tool › robo doctor'], ['Barra strumenti', '1 pulsante']
 
   /* --------------------------------------------------------------- IMPORTER */
   {
-    id: 'importer', name: 'robo importer', version: '0.17', os: 'both', category: 'Sviluppo', hue: 205,
+    id: 'importer', name: 'robo importer', version: '0.18', os: 'both', category: 'Sviluppo', hue: 205,
     videos: ['zgW5UzOjEhM', 'OuHIRptex68'],
     images: ['assets/img/screenshots/importer-1.jpg', 'assets/img/screenshots/importer-2.jpg', 'assets/img/screenshots/importer-3.jpg'],
     noDownload: true, installer: true,
