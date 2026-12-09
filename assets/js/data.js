@@ -233,7 +233,7 @@ var PLUGINS = [
 
   /* ------------------------------------------------------- GROUP TO COMPONENT */
   {
-    id: 'group_to_component', name: 'robo group to component', version: '1.7', os: 'both', category: 'Organizzazione', hue: 32,
+    id: 'group_to_component', name: 'robo group to component', version: '1.8', os: 'both', category: 'Organizzazione', hue: 32,
     donationPrompt: true,
     video: 'FTb9ajPsA14',
     images: ['assets/img/screenshots/group_to_component-1.jpg', 'assets/img/screenshots/group_to_component-2.jpg', 'assets/img/screenshots/group_to_component-3.jpg'],
@@ -603,7 +603,7 @@ var PLUGINS = [
 
   /* --------------------------------------------------------------- TANGENT */
   {
-    id: 'tangent', name: 'robo tangent', version: '1.7', os: 'both', category: 'Modellazione', hue: 160,
+    id: 'tangent', name: 'robo tangent', version: '1.8', os: 'both', category: 'Modellazione', hue: 160,
     donationPrompt: true,
     video: 'vIQ0NlhJxoo',
     images: ['assets/img/screenshots/tangent-1.jpg', 'assets/img/screenshots/tangent-2.jpg'],
@@ -736,7 +736,7 @@ var PLUGINS = [
 
   /* ----------------------------------------------------------- QUICK ALIGN */
   {
-    id: 'quick_align', name: 'robo quick align', version: '1.5', os: 'both', category: 'Modellazione', hue: 200,
+    id: 'quick_align', name: 'robo quick align', version: '1.6', os: 'both', category: 'Modellazione', hue: 200,
     donationPrompt: true,
     video: 'jClPYoN8PV8',
     images: ['assets/img/screenshots/quick_align-1.jpg'],
