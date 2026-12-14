@@ -912,7 +912,7 @@ specs: [['Menu', 'Robo Tool › robo doctor'], ['Barra strumenti', '1 pulsante']
 
   /* ------------------------------------------------------------ EXTRUDEBOT */
   {
-    id: 'extrudebot', name: 'robo extrudeBot', version: '1.8', os: 'both', category: 'Modellazione', hue: 15,
+    id: 'extrudebot', name: 'robo extrudeBot', version: '1.9', os: 'both', category: 'Modellazione', hue: 15,
     donationPrompt: true,
     video: '6NW9VtgF5wQ',
     images: ['assets/img/screenshots/extrudebot-1.jpg', 'assets/img/screenshots/extrudebot-2.jpg', 'assets/img/screenshots/extrudebot-3.jpg', 'assets/img/screenshots/extrudebot-4.jpg', 'assets/img/screenshots/extrudebot-5.jpg', 'assets/img/screenshots/extrudebot-6.jpg', 'assets/img/screenshots/extrudebot-7.jpg', 'assets/img/screenshots/extrudebot-8.jpg', 'assets/img/screenshots/extrudebot-9.jpg'],
@@ -964,7 +964,7 @@ specs: [['Menu', 'Robo Tool › robo doctor'], ['Barra strumenti', '1 pulsante']
 
   /* --------------------------------------------------------------- IMPORTER */
   {
-    id: 'importer', name: 'robo importer', version: '0.18', os: 'both', category: 'Sviluppo', hue: 205,
+    id: 'importer', name: 'robo importer', version: '0.19', os: 'both', category: 'Sviluppo', hue: 205,
     videos: ['zgW5UzOjEhM', 'OuHIRptex68'],
     images: ['assets/img/screenshots/importer-1.jpg', 'assets/img/screenshots/importer-2.jpg', 'assets/img/screenshots/importer-3.jpg'],
     noDownload: true, installer: true,
