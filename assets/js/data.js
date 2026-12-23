@@ -300,7 +300,7 @@ var PLUGINS = [
 
   /* -------------------------------------------------------------- LIBRARY EXPLORER */
   {
-    id: 'library_explorer', name: 'robo library explorer', version: '2.4', os: 'both', category: 'Organizzazione', hue: 190,
+    id: 'library_explorer', name: 'robo library explorer', version: '2.5', os: 'both', category: 'Organizzazione', hue: 190,
     donationPrompt: true,
     videos: ['zV-D6e0V4NQ', 'v_EKDpbxICo'],
     images: ['assets/img/screenshots/library_explorer-1.jpg'],
@@ -317,6 +317,7 @@ var PLUGINS = [
       { t: 'Una voce per cartella', d: 'Ogni cartella aggiunta diventa un elenco con le sue sottocartelle. I file sul disco non vengono toccati.' },
       { t: 'Viste a scelta', d: 'Passi da elenco con dettagli a icone piccole, medie o grandi, secondo come preferisci lavorare.' },
       { t: 'Strumenti intelligenti', d: 'Vedi cosa della libreria c’è nel modello, trovi i file duplicati anche con nomi diversi e i file da controllare (pesanti, con molte facce).' },
+      { t: 'Oggetti nel progetto', d: 'Un elenco a sinistra, dopo i preferiti, con gli oggetti della libreria presenti nel progetto aperto: un clic e li vedi tutti a destra.' },
       { t: 'Misure e oggetti simili', d: 'Il plugin legge misure e facce di ogni file: filtri per larghezza, profondità e altezza e trovi gli oggetti simili.' },
       { t: 'Più schede insieme, tag colorati', d: 'Ctrl o Maiusc + clic per dare tag e preferiti a molti file insieme; tag colorati e tag suggeriti dal nome e dai materiali.' },
       { t: 'Posa su facce, anteprima 3D, squadra', d: 'Alt + clic posa l’oggetto su facce e linee; anteprima 3D girevole; cartella di squadra con tag e preferiti condivisi.' }

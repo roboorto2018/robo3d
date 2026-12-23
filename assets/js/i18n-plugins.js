@@ -1463,6 +1463,7 @@ I18N_PLUGINS.en.library_explorer.main = [
   { t: 'One list per folder', d: 'Each folder you add becomes a list with its subfolders. The files on disk are not touched.' },
   { t: 'Views of your choice', d: 'Switch from a detailed list to small, medium or large icons, depending on how you like to work.' },
   { t: 'Smart tools', d: 'See which library items are in the model, find duplicate files even under other names and the files to check (heavy, many faces).' },
+  { t: 'Objects in the project', d: 'A list on the left, after the favorites, with the library objects that are in the open project: one click and you see them all on the right.' },
   { t: 'Measures and similar objects', d: 'The plugin reads the measures and faces of every file: filter by width, depth and height and find similar objects.' },
   { t: 'Many cards at once, coloured tags', d: 'Ctrl or Shift + click to give tags and favorites to many files at once; coloured tags and tags suggested from the name and materials.' },
   { t: 'Place on faces, 3D preview, team', d: 'Alt + click places the object on faces and lines; rotating 3D preview; team folder with shared tags and favorites.' }
@@ -1480,6 +1481,7 @@ I18N_PLUGINS.de.library_explorer.main = [
   { t: 'Eine Liste je Ordner', d: 'Jeder hinzugefügte Ordner wird zu einer Liste mit seinen Unterordnern. Die Dateien auf der Festplatte werden nicht angetastet.' },
   { t: 'Ansichten nach Wahl', d: 'Wechseln Sie von der Detailliste zu kleinen, mittleren oder großen Symbolen, je nachdem, wie Sie gern arbeiten.' },
   { t: 'Clevere Werkzeuge', d: 'Sieh, welche Elemente der Bibliothek im Modell sind, finde doppelte Dateien auch unter anderem Namen und zu prüfende Dateien (schwer, viele Flächen).' },
+  { t: 'Objekte im Projekt', d: 'Eine Liste links, nach den Favoriten, mit den Bibliotheksobjekten im geöffneten Projekt: ein Klick und du siehst sie alle rechts.' },
   { t: 'Maße und ähnliche Objekte', d: 'Das Plugin liest Maße und Flächen jeder Datei: filtere nach Breite, Tiefe und Höhe und finde ähnliche Objekte.' },
   { t: 'Viele Karten auf einmal, farbige Tags', d: 'Strg oder Umschalt + Klick, um vielen Dateien gleichzeitig Tags und Favoriten zu geben; farbige Tags und Vorschläge aus Name und Materialien.' },
   { t: 'Auf Flächen setzen, 3D-Vorschau, Team', d: 'Alt + Klick setzt das Objekt auf Flächen und Linien; drehbare 3D-Vorschau; Teamordner mit geteilten Tags und Favoriten.' }
@@ -1497,6 +1499,7 @@ I18N_PLUGINS.fr.library_explorer.main = [
   { t: 'Une liste par dossier', d: 'Chaque dossier ajouté devient une liste avec ses sous-dossiers. Les fichiers sur le disque ne sont pas touchés.' },
   { t: 'Vues au choix', d: 'Passez de la liste détaillée aux petites, moyennes ou grandes icônes, selon votre façon de travailler.' },
   { t: 'Outils intelligents', d: 'Voyez quels éléments de la bibliothèque sont dans le modèle, trouvez les doublons même sous d’autres noms et les fichiers à vérifier (lourds, beaucoup de faces).' },
+  { t: 'Objets dans le projet', d: 'Une liste à gauche, après les favoris, avec les objets de la bibliothèque présents dans le projet ouvert : un clic et vous les voyez tous à droite.' },
   { t: 'Mesures et objets semblables', d: 'Le plugin lit les mesures et les faces de chaque fichier : filtrez par largeur, profondeur et hauteur et trouvez les objets semblables.' },
   { t: 'Plusieurs fiches à la fois, tags colorés', d: 'Ctrl ou Maj + clic pour donner tags et favoris à beaucoup de fichiers à la fois ; tags colorés et tags suggérés par le nom et les matériaux.' },
   { t: 'Pose sur les faces, aperçu 3D, équipe', d: 'Alt + clic pose l’objet sur les faces et les lignes ; aperçu 3D orientable ; dossier d’équipe avec tags et favoris partagés.' }
@@ -1514,6 +1517,7 @@ I18N_PLUGINS.es.library_explorer.main = [
   { t: 'Una lista por carpeta', d: 'Cada carpeta añadida se convierte en una lista con sus subcarpetas. Los archivos del disco no se tocan.' },
   { t: 'Vistas a elegir', d: 'Pasa de la lista con detalles a iconos pequeños, medianos o grandes, según cómo prefieras trabajar.' },
   { t: 'Herramientas inteligentes', d: 'Ves qué elementos de la biblioteca están en el modelo, encuentras archivos duplicados aunque tengan otro nombre y los archivos que revisar (pesados, muchas caras).' },
+  { t: 'Objetos en el proyecto', d: 'Una lista a la izquierda, después de los favoritos, con los objetos de la biblioteca que están en el proyecto abierto: un clic y los ves todos a la derecha.' },
   { t: 'Medidas y objetos parecidos', d: 'El plugin lee las medidas y caras de cada archivo: filtras por ancho, profundidad y alto y encuentras objetos parecidos.' },
   { t: 'Varias fichas a la vez, etiquetas de color', d: 'Ctrl o Mayús + clic para dar etiquetas y favoritos a muchos archivos a la vez; etiquetas de color y sugeridas por el nombre y los materiales.' },
   { t: 'Colocar en caras, vista 3D, equipo', d: 'Alt + clic coloca el objeto en caras y líneas; vista previa 3D giratoria; carpeta de equipo con etiquetas y favoritos compartidos.' }
