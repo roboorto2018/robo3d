@@ -917,7 +917,6 @@ specs: [['Menu', 'Robo Tool › robo doctor'], ['Barra strumenti', '1 pulsante']
   },
   {
     id: 'opening', name: 'robo opening', icon: 'assets/img/icons/opening2.png', version: '1.6', os: 'both', category: 'Sviluppo', hue: 25,
-    noDownload: true,
     donationPrompt: true,
     videos: ['DGsf7CMlNvg', 'aYO7T7z3pvw'],
     images: ['assets/img/screenshots/opening14-1.jpg', 'assets/img/screenshots/opening14-2.jpg', 'assets/img/screenshots/opening14-3.jpg', 'assets/img/screenshots/opening14-4.jpg', 'assets/img/screenshots/opening14-5.jpg'],
@@ -929,9 +928,7 @@ specs: [['Menu', 'Robo Tool › robo doctor'], ['Barra strumenti', '1 pulsante']
     how: [{"t":"La copia nascosta del muro","d":"Il muro tiene dentro una copia nascosta di com’era prima del buco: serve per rifarlo quando l’oggetto si sposta o cambiano i margini."},{"t":"Da sapere","d":"Il muro deve essere un gruppo o un componente nello stesso contesto dell’oggetto; i muri bloccati vengono saltati."},{"t": "Muri modificati a mano", "d": "Se cambi il muro a mano, il muro così com’è diventa la nuova base dei suoi buchi: un buco collegato continua a seguire il suo oggetto, e un buco chiuso a mano resta chiuso. Ogni livello di un muro dentro un gruppo (il muro, i telai, i gruppi interni) tiene la sua copia nascosta, così porte, telai e muri interni restano gli stessi oggetti e restano collegati."}],
     pros: ["Buco e spallette in un clic","Il buco segue l’oggetto","Porta dritta sul muro con un clic","Windows e macOS"],
     solves: [{"p":"Bucare a mano il muro per ogni porta e finestra richiede tempo, e il buco non segue l’oggetto.","s":"robo opening fa il buco con la forma dell’oggetto e lo rifà quando lo sposti."},{"p":"Mettere una porta dritta nel muro richiede di ruotarla e allinearla.","s":"Con Posiziona oggetto e asse Auto la porta entra dritta con un clic, a terra e alla distanza scritta."}],
-    specs: [["Menu","Robo Tool › robo opening (con le Impostazioni)"],["Barra strumenti","2 pulsanti"],["Annullamento","Un’operazione: Ctrl+Z"],["Richiede","SketchUp 2023 o successivo"],["Lingue","Italiano, English, Deutsch, Français, Español"]],
-    installNote: 'robo opening non è disponibile per il download dal sito.',
-    unavailableNote: 'robo opening non è disponibile per il download dal sito.'
+    specs: [["Menu","Robo Tool › robo opening (con le Impostazioni)"],["Barra strumenti","2 pulsanti"],["Annullamento","Un’operazione: Ctrl+Z"],["Richiede","SketchUp 2023 o successivo"],["Lingue","Italiano, English, Deutsch, Français, Español"]]
   },
 
   /* --------------------------------------------------------------- IMPORTER */
