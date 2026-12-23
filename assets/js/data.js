@@ -78,7 +78,7 @@ var PLUGINS = [
 
   /* --------------------------------------------------------------- EXTRACT */
   {
-    id: 'extract', name: 'robo extract', version: '1.6', os: 'both', category: 'Modellazione', hue: 170,
+    id: 'extract', name: 'robo extract', version: '1.7', os: 'both', category: 'Modellazione', hue: 170,
     donationPrompt: true,
     video: 'i5yUt-ivkFQ',
     images: ['assets/img/screenshots/extract-1.jpg'],
@@ -472,7 +472,7 @@ var PLUGINS = [
 
   /* --------------------------------------------------------------- SPACING */
   {
-    id: 'spacing_tool', name: 'robo spacing tool', version: '2.1', os: 'both', category: 'Distribuzione', hue: 268,
+    id: 'spacing_tool', name: 'robo spacing tool', version: '2.2', os: 'both', category: 'Distribuzione', hue: 268,
     donationPrompt: true,
     video: 'Y0qAih-ityg',
     images: ['assets/img/screenshots/spacing_tool-1.jpg', 'assets/img/screenshots/spacing_tool-2.jpg', 'assets/img/screenshots/spacing_tool-3.jpg', 'assets/img/screenshots/spacing_tool-4.jpg', 'assets/img/screenshots/spacing_tool-5.jpg', 'assets/img/screenshots/spacing_tool-6.jpg', 'assets/img/screenshots/spacing_tool-7.jpg', 'assets/img/screenshots/spacing_tool-8.jpg', 'assets/img/screenshots/spacing_tool-9.jpg', 'assets/img/screenshots/spacing_tool-10.jpg', 'assets/img/screenshots/spacing_tool-11.jpg', 'assets/img/screenshots/spacing_tool-12.jpg'],
