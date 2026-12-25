@@ -735,6 +735,20 @@ var PLUGINS = [
     specs: [['Menu', 'Robo Tool › robo quick align'], ['Barra strumenti', '11 pulsanti: 9 allineamenti in 3 gruppi (rosso, blu, verde), Distribuzione automatica, Assi'], ['Assi di riferimento', 'Del modello oppure del gruppo o componente aperto'], ['Annullamento', 'Un solo Ctrl+Z'], ['Lingue', 'Italiano, English, Deutsch, Français, Español']]
   },
 
+  /* ------------------------------------------------------------------ SCENE2IMG */
+  {
+    id: 'scene2img', name: 'robo scene2img', icon: 'assets/img/icons/scene2img.png', version: '1.0', os: 'both', category: 'Produttività', hue: 350,
+    images: ['assets/img/screenshots/scene2img-1.jpg', 'assets/img/screenshots/scene2img-2.jpg', 'assets/img/screenshots/scene2img-3.jpg', 'assets/img/screenshots/scene2img-4.jpg'],
+    tagline: "Salva come immagini tutte le scene che scegli, in vari formati, con un solo clic.",
+    simple: "Apri robo scene2img, spunta le scene che ti servono, scegli formato e dimensioni e premi Esporta: ottieni un’immagine per ogni scena in una cartella, senza mostrarle e salvarle una per una.",
+    intro: ["robo scene2img pubblica in un colpo solo le immagini di tutte le scene che selezioni: PNG o JPG, dall’HD al 4K, con le proporzioni che preferisci.", "Il modello non viene modificato: le scene sono mostrate una dopo l’altra, senza l’animazione di passaggio, e alla fine tornano la scena o la vista di prima."],
+    steps: ["Apri robo scene2img dal menu o dalla barra: la finestra elenca le scene del modello, già tutte spuntate.", "Togli le scene che non ti servono, scegli formato, risoluzione e cartella di destinazione.", "Premi Esporta: ogni scena diventa un’immagine nella cartella scelta."],
+    how: [{"t": "Il problema che risolve", "d": "Per avere le immagini di molte scene in SketchUp bisogna mostrarle e salvarle una per una, con le stesse impostazioni ogni volta. robo scene2img lo fa per tutte le scene scelte, in una volta."}, {"t": "Le scene", "d": "Una casella per ogni scena, nell’ordine del modello. Tutte e Nessuna le spuntano o le tolgono tutte; Reset rilegge le scene e le spunta di nuovo tutte."}, {"t": "Formato", "d": "PNG per immagini nitide, JPG per file più leggeri. Con il JPG si regola la qualità da 10 a 100% (predefinita 80%): al 100% non c’è compressione."}, {"t": "Risoluzione e proporzioni", "d": "HD, Full HD, 2K, 4K, tutta la vista visibile oppure misure libere da 100 a 8000 pixel. Le proporzioni sono 16:9, 4:3, 3:2, 1:1 o come lo schermo; larghezza e altezza sono legate: cambi una e l’altra la segue."}, {"t": "Bordi e sfondo", "d": "L’anti-aliasing rende i bordi più morbidi, ma è un po’ più lento. Con il PNG puoi avere lo sfondo trasparente: dove non c’è nulla (cielo, sfondo) l’immagine è trasparente."}, {"t": "Nomi dei file e cartella", "d": "I file si chiamano nome del modello, trattino basso e nome della scena (se il nome esiste già viene aggiunto (2)). Nel campo suffisso scrivi un testo che viene aggiunto dopo. La cartella si sceglie con la finestra di SketchUp."}, {"t": "Senza toccare il modello", "d": "Le scene vengono mostrate una dopo l’altra senza l’animazione di passaggio e, finita l’esportazione, tornano la scena o la vista che c’erano. Un messaggio lampeggiante dice quando è finito."}],
+    pros: ["Tutte le scene in un solo clic", "PNG o JPG, dall’HD al 4K e oltre", "Sfondo trasparente e qualità JPG regolabile", "Il modello resta com’era", "Windows e macOS"],
+    solves: [{"p": "Salvare l’immagine di ogni scena a mano richiede molto tempo.", "s": "Spunti le scene e premi Esporta: le immagini sono pronte in una cartella."}, {"p": "Le impostazioni vanno ripetute per ogni immagine.", "s": "Formato, misure e qualità valgono per tutte le scene scelte."}, {"p": "Mostrare le scene cambia la vista del modello.", "s": "Alla fine tornano la scena o la vista di prima."}],
+    specs: [["Menu", "Robo Tool › robo scene2img (con l’Help)"], ["Barra strumenti", "1 pulsante"], ["Formati", "PNG, JPG"], ["Dimensioni", "Da 100 a 8000 pixel"], ["Richiede", "SketchUp 2023 o successivo"], ["Lingue", "Italiano, English, Deutsch, Français, Español"]]
+  },
+
   /* ------------------------------------------------------------------ SMOOTH */
   {
     id: 'smooth', name: 'robo smooth', version: '1.5', os: 'both', category: 'Modellazione', hue: 280,
@@ -1088,6 +1102,7 @@ var TOOLBARS = {
     [{ i: 'z_min.png', l: 'Allinea in basso (asse blu Z)' }, { i: 'z_center.png', l: 'Allinea al centro (asse blu Z)' }, { i: 'z_max.png', l: 'Allinea in alto (asse blu Z)' }],
     [{ i: 'y_min.png', l: 'Allinea davanti (asse verde Y)' }, { i: 'y_center.png', l: 'Allinea al centro (asse verde Y)' }, { i: 'y_max.png', l: 'Allinea dietro (asse verde Y)' }],
     [{ i: 'dist_auto.png', l: 'Distribuzione automatica a ogni allineamento' }, { i: 'axes.png', l: 'Assi assoluti del modello (spento: assi del gruppo aperto)' }]] },
+  scene2img: { name: 'robo scene2img', groups: [[{ i: 'scene2img.png', l: "robo scene2img: esporta le scene come immagini" }]] },
   smooth: { name: 'robo smooth', groups: [
     [{ i: 'dialog.png', l: 'Ammorbidisci… (finestra con angolo e opzioni)' }, { i: 'run.png', l: 'Ammorbidisci subito (impostazioni dell’ultima volta)' }],
     [{ i: 'lite.png', l: 'Ammorbidisci leggero (sotto i 25°)' }, { i: 'hard.png', l: 'Ammorbidisci tutto' }, { i: 'show.png', l: 'Mostra tutte le linee' }],
