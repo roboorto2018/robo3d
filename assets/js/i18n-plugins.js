@@ -145,8 +145,6 @@ I18N_PLUGINS.en.demolition = {
     { p: 'Imported meshes have hundreds of thousands of triangles and slow the model down.', s: 'A copy with the triangle percentage you choose, with nearly the same shape.' }
   ],
   specs: [['Menu', 'Robo Tool › robo demolition (one entry)'], ['Toolbar', '1 button'], ['Requires', 'Nothing to install (engine included)'], ['Languages', 'Italiano, English, Deutsch, Français, Español']],
-installNote: 'robo demolition is not available for download.',
-unavailableNote: 'robo demolition is not available for download.'
 };
 I18N_PLUGINS.de.demolition = {
   tagline: 'Reduziert die Dreiecke eines schweren Mesh, ohne die Form zu verändern.',
@@ -162,8 +160,6 @@ I18N_PLUGINS.de.demolition = {
     { p: 'Importierte Meshes haben Hunderttausende Dreiecke und verlangsamen das Modell.', s: 'Eine Kopie mit dem gewählten Dreiecksanteil, mit fast identischer Form.' }
   ],
   specs: [['Menü', 'Robo Tool › robo demolition (ein Eintrag)'], ['Symbolleiste', '1 Schaltfläche'], ['Erfordert', 'Keine Installation (Engine enthalten)'], ['Sprachen', 'Italiano, English, Deutsch, Français, Español']],
-installNote: 'robo demolition steht nicht zum Download bereit.',
-unavailableNote: 'robo demolition steht nicht zum Download bereit.'
 };
 I18N_PLUGINS.fr.demolition = {
   tagline: 'Réduit les triangles d\'un maillage lourd, en gardant la forme.',
@@ -179,8 +175,6 @@ I18N_PLUGINS.fr.demolition = {
     { p: 'Les maillages importés ont des centaines de milliers de triangles et ralentissent le modèle.', s: 'Une copie avec le pourcentage de triangles choisi, avec une forme presque identique.' }
   ],
   specs: [['Menu', 'Robo Tool › robo demolition (une seule entrée)'], ['Barre d\'outils', '1 bouton'], ['Nécessite', 'Aucune installation (moteur inclus)'], ['Langues', 'Italiano, English, Deutsch, Français, Español']],
-installNote: 'robo demolition n’est pas disponible au téléchargement.',
-unavailableNote: 'robo demolition n’est pas disponible au téléchargement.'
 };
 I18N_PLUGINS.es.demolition = {
   tagline: 'Reduce los triángulos de una malla pesada, manteniendo la forma.',
@@ -196,8 +190,6 @@ I18N_PLUGINS.es.demolition = {
     { p: 'Las mallas importadas tienen cientos de miles de triángulos y ralentizan el modelo.', s: 'Una copia con el porcentaje de triángulos que elijas, con la forma casi idéntica.' }
   ],
   specs: [['Menú', 'Robo Tool › robo demolition (una sola entrada)'], ['Barra de herramientas', '1 botón'], ['Requiere', 'Ninguna instalación (motor incluido)'], ['Idiomas', 'Italiano, English, Deutsch, Français, Español']],
-installNote: 'robo demolition no está disponible para descargar.',
-unavailableNote: 'robo demolition no está disponible para descargar.'
 };
 
 /* ============================================================= EXPORTER */
@@ -2385,8 +2377,6 @@ I18N_PLUGINS.en.exporter = {
     { p: "Someone with an older SketchUp cannot open the file.", s: "Choose the save version, from 2021 down to 8." }
   ],
   specs: [["Menu", "Robo Tool › robo exporter"], ["Toolbar", "1 button"], ["Formats", "DWG, DXF, OBJ, GLB, FBX, SKP"], ["DWG", "With ODA File Converter (free, installed apart)"], ["SKP versions", "The current one and older ones, 2021 to 8 (choice from SketchUp 2022)"], ["FBX", "SketchUp Pro’s exporter"], ["Undo", "The model is not changed"]],
-  installNote: "robo exporter is not available for download.",
-  unavailableNote: "robo exporter is not available for download."
 };
 I18N_TOOLBARS.en.exporter = { 'export.png': "Export to DWG, DXF, OBJ, GLB, FBX or SKP" };
 I18N_PLUGINS.de.exporter = {
@@ -2421,8 +2411,6 @@ I18N_PLUGINS.de.exporter = {
     { p: "Wer ein älteres SketchUp hat, kann die Datei nicht öffnen.", s: "Wähle die Speicherversion, von 2021 bis 8." }
   ],
   specs: [["Menü", "Robo Tool › robo exporter"], ["Symbolleiste", "1 Schaltfläche"], ["Formate", "DWG, DXF, OBJ, GLB, FBX, SKP"], ["DWG", "Mit ODA File Converter (kostenlos, separat installiert)"], ["SKP-Versionen", "Die aktuelle und ältere, 2021 bis 8 (Wahl ab SketchUp 2022)"], ["FBX", "Exporter von SketchUp Pro"], ["Rückgängig", "Das Modell wird nicht verändert"]],
-  installNote: "robo exporter steht nicht zum Download bereit.",
-  unavailableNote: "robo exporter steht nicht zum Download bereit."
 };
 I18N_TOOLBARS.de.exporter = { 'export.png': "Export nach DWG, DXF, OBJ, GLB, FBX oder SKP" };
 I18N_PLUGINS.fr.exporter = {
@@ -2457,8 +2445,6 @@ I18N_PLUGINS.fr.exporter = {
     { p: "Qui a un SketchUp plus ancien ne peut pas ouvrir le fichier.", s: "Choisissez la version d’enregistrement, de 2021 jusqu’à 8." }
   ],
   specs: [["Menu", "Robo Tool › robo exporter"], ["Barre d’outils", "1 bouton"], ["Formats", "DWG, DXF, OBJ, GLB, FBX, SKP"], ["DWG", "Avec ODA File Converter (gratuit, installé à part)"], ["Versions SKP", "L’actuelle et les précédentes, de 2021 à 8 (choix à partir de SketchUp 2022)"], ["FBX", "Exportateur de SketchUp Pro"], ["Annulation", "Le modèle n’est pas modifié"]],
-  installNote: "robo exporter n’est pas disponible au téléchargement.",
-  unavailableNote: "robo exporter n’est pas disponible au téléchargement."
 };
 I18N_TOOLBARS.fr.exporter = { 'export.png': "Exporter en DWG, DXF, OBJ, GLB, FBX ou SKP" };
 I18N_PLUGINS.es.exporter = {
@@ -2493,8 +2479,6 @@ I18N_PLUGINS.es.exporter = {
     { p: "Quien tiene un SketchUp más antiguo no puede abrir el archivo.", s: "Elige la versión de guardado, de 2021 hasta 8." }
   ],
   specs: [["Menú", "Robo Tool › robo exporter"], ["Barra de herramientas", "1 botón"], ["Formatos", "DWG, DXF, OBJ, GLB, FBX, SKP"], ["DWG", "Con ODA File Converter (gratuito, se instala aparte)"], ["Versiones SKP", "La actual y las anteriores, de 2021 a 8 (elección desde SketchUp 2022)"], ["FBX", "Exportador de SketchUp Pro"], ["Deshacer", "El modelo no se modifica"]],
-  installNote: "robo exporter no está disponible para descargar.",
-  unavailableNote: "robo exporter no está disponible para descargar."
 };
 I18N_TOOLBARS.es.exporter = { 'export.png': "Exportar a DWG, DXF, OBJ, GLB, FBX o SKP" };
 I18N_TOOLBARS.en.toolbar = { 'toolbar.png': 'robo toolbar: build your own toolbars' };
@@ -3109,7 +3093,7 @@ main: [
 ],
 steps: ['Open robo importer from the Robo Tool menu or the toolbar.', 'Press the folder in the bar and choose the file: press the eye to see the preview in a window. Adjust detail, orientation and options.', 'Press the arrow pointing down (Import) and click in the drawing where you want to place the model.'],
 how: [
-    { t: 'Before you start', d: 'The plugin needs the external engine (robo_stp_engine, with OpenCascade): it does not work without it. The installer copies it together with the plugin.' },
+    { t: 'Before you start', d: 'The plugin needs the external engine (robo_stp_engine, with OpenCascade): it does not work without it. It is included in the plugin: nothing else to install.' },
     { t: 'Step 1 · Choose the file', d: 'Press the folder symbol (or the box with the name) and choose a .stp, .step, .igs, .iges, .max, .sldprt, .fbx, .gltf, .glb, .obj, .3mf, .ply, .dxf, .dwg or .svg file. The options of that format appear in the bar (unit, axes, components). The original is not touched.' },
     { t: 'Step 2 · Choose the resolution', d: 'Press Res.: Draft is the fastest, High has more triangles and smoother curves, or move the slider or type the value. Expected faces, lines, memory and time change at once, before importing. If you change file the window closes.' },
     { t: 'Units of DXF and DWG', d: 'The drawing arrives in the unit written in the file (if missing, SketchUp\'s). You can change it among the units of SketchUp\'s system, metric or imperial, and the drawing is really rescaled. STEP files already have their own unit.' },
@@ -3122,9 +3106,7 @@ solves: [
     { p: 'The files of CAD programs do not open directly in SketchUp.', s: 'The plugin reads them with OpenCascade and brings them into the model as a component.' },
     { p: 'An imported model always ends up at the origin.', s: 'The model hangs on the cursor and you place it where you want.' }
 ],
-specs: [['Menu', 'Robo Tool › robo importer'], ['Toolbar', '1 button'], ['Requires', 'SketchUp 2023 or later, Windows or macOS'], ['Engine', 'OpenCascade 7.9.3 (LGPL 2.1 with the OCCT exception) and Assimp 6.0.2 (BSD 3-Clause), external program included in the installer'], ['DWG', 'ODA File Converter (free, installed separately)'], ['Undo', 'The build is one operation: Ctrl+Z']],
-installNote: 'robo importer is not available for download.',
-unavailableNote: 'robo importer is not available for download.'
+specs: [['Menu', 'Robo Tool › robo importer'], ['Toolbar', '1 button'], ['Requires', 'SketchUp 2023 or later, Windows or macOS'], ['Engine', 'OpenCascade 7.9.3 (LGPL 2.1 with the OCCT exception) and Assimp 6.0.2 (BSD 3-Clause), external program included in the plugin'], ['DWG', 'ODA File Converter (free, installed separately)'], ['Undo', 'The build is one operation: Ctrl+Z']],
 };
 I18N_TOOLBARS.en.importer = { 'importer.png': 'robo importer: import STEP, IGES, 3ds Max, SolidWorks, FBX, glTF, OBJ, 3MF, PLY, DXF, DWG and SVG files' };
 
@@ -3151,7 +3133,7 @@ main: [
 ],
 steps: ['Öffne robo importer im Menü Robo Tool oder in der Symbolleiste.', 'Drücke den Ordner in der Leiste und wähle die Datei: drücke das Auge, um die Vorschau in einem Fenster zu sehen. Stelle Detail, Ausrichtung und Optionen ein.', 'Drücke den Pfeil nach unten (Importieren) und klicke in die Zeichnung, wohin du das Modell setzen willst.'],
 how: [
-    { t: 'Bevor du anfängst', d: 'Das Plugin braucht die externe Engine (robo_stp_engine, mit OpenCascade): Ohne sie funktioniert es nicht. Das Installationsprogramm kopiert sie zusammen mit dem Plugin.' },
+    { t: 'Bevor du anfängst', d: 'Das Plugin braucht die externe Engine (robo_stp_engine, mit OpenCascade): Ohne sie funktioniert es nicht. Sie ist im Plugin enthalten: nichts weiter zu installieren.' },
     { t: 'Schritt 1 · Datei wählen', d: 'Drücke das Ordnersymbol (oder das Feld mit dem Namen) und wähle eine Datei .stp, .step, .igs, .iges, .max, .sldprt, .fbx, .gltf, .glb, .obj, .3mf, .ply, .dxf, .dwg oder .svg. In der Leiste erscheinen die Optionen dieses Formats (Einheit, Achsen, Komponenten). Das Original bleibt unberührt.' },
     { t: 'Schritt 2 · Auflösung wählen', d: 'Drücke Aufl.: Entwurf ist am schnellsten, Hoch hat mehr Dreiecke und glattere Kurven, oder verschiebe den Regler bzw. schreibe den Wert. Erwartete Flächen, Linien, Speicher und Zeit ändern sich sofort, vor dem Import. Wechselst du die Datei, schließt sich das Fenster.' },
     { t: 'Einheiten von DXF und DWG', d: 'Die Zeichnung kommt in der Einheit, die in der Datei steht (fehlt sie, in der von SketchUp). Du kannst sie innerhalb der Einheiten des SketchUp-Systems ändern, metrisch oder imperial, und die Zeichnung wird wirklich skaliert. STEP-Dateien haben schon ihre eigene Einheit.' },
@@ -3164,9 +3146,7 @@ solves: [
     { p: 'Dateien von CAD-Programmen lassen sich nicht direkt in SketchUp öffnen.', s: 'Das Plugin liest sie mit OpenCascade und bringt sie als Komponente ins Modell.' },
     { p: 'Ein importiertes Modell landet immer im Ursprung.', s: 'Das Modell hängt am Cursor und du platzierst es, wo du willst.' }
 ],
-specs: [['Menü', 'Robo Tool › robo importer'], ['Symbolleiste', '1 Schaltfläche'], ['Voraussetzung', 'SketchUp 2023 oder neuer, Windows oder macOS'], ['Programm', 'OpenCascade 7.9.3 (LGPL 2.1 mit OCCT-Ausnahme) und Assimp 6.0.2 (BSD 3-Clause), externes Programm im Installationsprogramm enthalten'], ['DWG', 'ODA File Converter (kostenlos, separat zu installieren)'], ['Rückgängig', 'Der Aufbau ist ein Vorgang: Strg+Z']],
-installNote: 'robo importer steht nicht zum Download bereit.',
-unavailableNote: 'robo importer steht nicht zum Download bereit.'
+specs: [['Menü', 'Robo Tool › robo importer'], ['Symbolleiste', '1 Schaltfläche'], ['Voraussetzung', 'SketchUp 2023 oder neuer, Windows oder macOS'], ['Programm', 'OpenCascade 7.9.3 (LGPL 2.1 mit OCCT-Ausnahme) und Assimp 6.0.2 (BSD 3-Clause), externes Programm im Plugin enthalten'], ['DWG', 'ODA File Converter (kostenlos, separat zu installieren)'], ['Rückgängig', 'Der Aufbau ist ein Vorgang: Strg+Z']],
 };
 I18N_TOOLBARS.de.importer = { 'importer.png': 'robo importer: STEP-, IGES-, 3ds-Max-, SolidWorks-, FBX-, glTF-, OBJ-, 3MF-, PLY-, DXF-, DWG- und SVG-Dateien importieren' };
 
@@ -3193,7 +3173,7 @@ main: [
 ],
 steps: ['Ouvrez robo importer depuis le menu Robo Tool ou la barre d’outils.', 'Appuyez sur le dossier dans la barre et choisissez le fichier : appuyez sur l’œil pour voir l’aperçu dans une fenêtre. Réglez détail, orientation et options.', 'Appuyez sur la flèche vers le bas (Importer) puis cliquez dans le dessin à l’endroit où placer le modèle.'],
 how: [
-    { t: 'Avant de commencer', d: 'Le plugin a besoin du moteur externe (robo_stp_engine, avec OpenCascade) : sans lui, il ne fonctionne pas. Le programme d’installation le copie avec le plugin.' },
+    { t: 'Avant de commencer', d: 'Le plugin a besoin du moteur externe (robo_stp_engine, avec OpenCascade) : sans lui, il ne fonctionne pas. Il est inclus dans le plugin : rien d’autre à installer.' },
     { t: 'Étape 1 · Choisir le fichier', d: 'Appuyez sur le symbole du dossier (ou la case avec le nom) et choisissez un fichier .stp, .step, .igs, .iges, .max, .sldprt, .fbx, .gltf, .glb, .obj, .3mf, .ply, .dxf, .dwg ou .svg. Les options de ce format apparaissent dans la barre (unité, axes, composants). L’original n’est pas touché.' },
     { t: 'Étape 2 · Choisir la résolution', d: 'Appuyez sur Résol. : Brouillon est la plus rapide, Haute a plus de triangles et des courbes plus lisses, ou déplacez la barre ou écrivez la valeur. Faces, lignes, mémoire et temps prévus changent aussitôt, avant l’importation. Si vous changez de fichier la fenêtre se ferme.' },
     { t: 'Unités des DXF et DWG', d: 'Le dessin arrive dans l’unité écrite dans le fichier (si elle manque, celle de SketchUp). Vous pouvez la changer parmi les unités du système de SketchUp, métrique ou impérial, et le dessin est vraiment remis à l’échelle. Les fichiers STEP ont déjà leur unité.' },
@@ -3206,9 +3186,7 @@ solves: [
     { p: 'Les fichiers des logiciels de CAO ne s’ouvrent pas directement dans SketchUp.', s: 'Le plugin les lit avec OpenCascade et les amène dans le modèle comme composant.' },
     { p: 'Un modèle importé finit toujours à l’origine.', s: 'Le modèle se fixe au curseur et vous le placez où vous voulez.' }
 ],
-specs: [['Menu', 'Robo Tool › robo importer'], ['Barre d’outils', '1 bouton'], ['Nécessite', 'SketchUp 2023 ou ultérieur, Windows ou macOS'], ['Moteur', 'OpenCascade 7.9.3 (LGPL 2.1 avec l’exception OCCT) et Assimp 6.0.2 (BSD 3-Clause), programme externe inclus dans l’installateur'], ['DWG', 'ODA File Converter (gratuit, à installer à part)'], ['Annulation', 'La construction est une opération : Ctrl+Z']],
-installNote: 'robo importer n’est pas disponible au téléchargement.',
-unavailableNote: 'robo importer n’est pas disponible au téléchargement.'
+specs: [['Menu', 'Robo Tool › robo importer'], ['Barre d’outils', '1 bouton'], ['Nécessite', 'SketchUp 2023 ou ultérieur, Windows ou macOS'], ['Moteur', 'OpenCascade 7.9.3 (LGPL 2.1 avec l’exception OCCT) et Assimp 6.0.2 (BSD 3-Clause), programme externe inclus dans le plugin'], ['DWG', 'ODA File Converter (gratuit, à installer à part)'], ['Annulation', 'La construction est une opération : Ctrl+Z']],
 };
 I18N_TOOLBARS.fr.importer = { 'importer.png': 'robo importer : importer des fichiers STEP, IGES, 3ds Max, SolidWorks, FBX, glTF, OBJ, 3MF, PLY, DXF, DWG et SVG' };
 
@@ -3235,7 +3213,7 @@ main: [
 ],
 steps: ['Abre robo importer desde el menú Robo Tool o la barra de herramientas.', 'Pulsa la carpeta en la barra y elige el archivo: pulsa el ojo para ver la vista previa en una ventana. Ajusta detalle, orientación y opciones.', 'Pulsa la flecha hacia abajo (Importar) y haz clic en el dibujo donde quieras colocar el modelo.'],
 how: [
-    { t: 'Antes de empezar', d: 'El plugin necesita el motor externo (robo_stp_engine, con OpenCascade): sin él no funciona. El instalador lo copia junto con el plugin.' },
+    { t: 'Antes de empezar', d: 'El plugin necesita el motor externo (robo_stp_engine, con OpenCascade): sin él no funciona. Va incluido en el plugin: no hay que instalar nada más.' },
     { t: 'Paso 1 · Elige el archivo', d: 'Pulsa el símbolo de la carpeta (o la casilla con el nombre) y elige un archivo .stp, .step, .igs, .iges, .max, .sldprt, .fbx, .gltf, .glb, .obj, .3mf, .ply, .dxf, .dwg o .svg. En la barra aparecen las opciones de ese formato (unidad, ejes, componentes). El original no se toca.' },
     { t: 'Paso 2 · Elige la resolución', d: 'Pulsa Resol.: Borrador es la más rápida, Alta tiene más triángulos y curvas más suaves, o mueve la barra o escribe el valor. Caras, líneas, memoria y tiempo previstos cambian enseguida, antes de importar. Si cambias de archivo la ventana se cierra.' },
     { t: 'Unidades de DXF y DWG', d: 'El dibujo llega en la unidad escrita en el archivo (si falta, la de SketchUp). Puedes cambiarla entre las unidades del sistema de SketchUp, métrico o imperial, y el dibujo se reescala de verdad. Los archivos STEP ya tienen su unidad.' },
@@ -3248,16 +3226,14 @@ solves: [
     { p: 'Los archivos de los programas CAD no se abren directamente en SketchUp.', s: 'El plugin los lee con OpenCascade y los lleva al modelo como componente.' },
     { p: 'Un modelo importado acaba siempre en el origen.', s: 'El modelo se pega al cursor y lo colocas donde quieras.' }
 ],
-specs: [['Menú', 'Robo Tool › robo importer'], ['Barra de herramientas', '1 botón'], ['Requiere', 'SketchUp 2023 o posterior, Windows o macOS'], ['Motor', 'OpenCascade 7.9.3 (LGPL 2.1 con la excepción OCCT) y Assimp 6.0.2 (BSD 3-Clause), programa externo incluido en el instalador'], ['DWG', 'ODA File Converter (gratuito, se instala aparte)'], ['Deshacer', 'La construcción es una operación: Ctrl+Z']],
-installNote: 'robo importer no está disponible para descargar.',
-unavailableNote: 'robo importer no está disponible para descargar.'
+specs: [['Menú', 'Robo Tool › robo importer'], ['Barra de herramientas', '1 botón'], ['Requiere', 'SketchUp 2023 o posterior, Windows o macOS'], ['Motor', 'OpenCascade 7.9.3 (LGPL 2.1 con la excepción OCCT) y Assimp 6.0.2 (BSD 3-Clause), programa externo incluido en el plugin'], ['DWG', 'ODA File Converter (gratuito, se instala aparte)'], ['Deshacer', 'La construcción es una operación: Ctrl+Z']],
 };
 I18N_TOOLBARS.es.importer = { 'importer.png': 'robo importer: importar archivos STEP, IGES, 3ds Max, SolidWorks, FBX, glTF, OBJ, 3MF, PLY, DXF, DWG y SVG' };
 
 /* =================================================================== BOOLEAN */
 I18N_PLUGINS.en.boolean = {
   tagline: 'Union, subtract, intersect, trim, split: boolean operations in two clicks, even on objects that are not solids.',
-  simple: 'Press an operation in the toolbar, click the first object (green box) and then the second (orange box): the operation starts at once. With the robo engine installed the computation happens outside SketchUp, fast and with no risk of crashes; a single Ctrl+Z undoes everything.',
+  simple: 'Press an operation in the toolbar, click the first object (green box) and then the second (orange box): the operation starts at once. With the robo engine the computation happens outside SketchUp, fast and with no risk of crashes; a single Ctrl+Z undoes everything.',
   intro: [
     'robo boolean joins, subtracts, intersects, trims and splits groups and components, like the Solid Tools of SketchUp. On top of that there is single object union: a group that holds several overlapping solids becomes one solid.',
     'Its strength: it works on non-solid elements too. Holes, extra faces, open surfaces, groups inside groups: the operation is done anyway, where SketchUp’s Solid Tools refuse. You decide whether the result must be closed into a solid or the openings must stay as they are.'
@@ -3266,7 +3242,7 @@ I18N_PLUGINS.en.boolean = {
     { t: 'Six operations in one toolbar', d: 'Union, subtract, intersect, trim (the cutting objects stay, like a mould), split (all the possible pieces) and single object union. The last icon on the right opens the options.' },
     { t: 'Two clicks, no questions', d: 'The object under the mouse already shows its box: green for the first, orange for the second. Over each box a pill with the number and the role: 1 Recipient, 2 Acts on 1. At the second click the operation starts, with no Enter and no window.' },
     { t: 'Open surfaces cut by SketchUp', d: 'Inside a group, the parts that are not a closed volume (loose surfaces, faces with open edges) do not go to the engine, which would need a solid: SketchUp cuts them with its own intersection and keeps only what stays outside. No lost faces, no invented closures.' },
-    { t: 'robo engine, outside SketchUp', d: 'With the robo engine installed (a separate program, written in Rust) the computation runs in a separate process: SketchUp stays free and, if the computation fails, the model does not change. Without the engine SketchUp’s solid engine does the work, with safeguards on heavy objects.' },
+    { t: 'robo engine, outside SketchUp', d: 'With the robo engine (a separate program, written in Rust) the computation runs in a separate process: SketchUp stays free and, if the computation fails, the model does not change. Without the engine SketchUp’s solid engine does the work, with safeguards on heavy objects.' },
     { t: 'Objects that are not solids too', d: 'Holes, edges with more than two faces, groups inside groups: the operation is done anyway. With “Close into a solid” off the openings of the objects stay open; on, the plugin tries in every way to close the result.' },
     { t: 'Materials and textures in place', d: 'The colour given to a whole group goes onto its faces, textures stay where they were and faces on the same plane become one face again.' },
     { t: 'Options and Help in five languages', d: 'Before and after the operation, originals to keep or hide, result as a component, softened edges. Every option has its explanation when you hover over it.' }
@@ -3278,7 +3254,7 @@ I18N_PLUGINS.en.boolean = {
     { t: 'Choosing the objects', d: 'When you press the operation the selection is cleared: the objects are always chosen with the mouse. The one under the cursor already shows the box it will get, green for the first and orange for the second, with a pill: “1 Recipient” (the result takes its name, tag and material) and “2 Acts on 1”. The SketchUp status bar says which object to enter. Esc closes the tool.' },
     { t: 'Close into a solid', d: 'Off, the plugin does only the boolean operation: the holes the objects had stay open in the result too. On, it tries in every way to close: first the open objects, then the result, filling every hole with faces turned like those next to it.' },
     { t: 'The other options', d: 'Before the operation: heal solids by removing loose edges, propagate materials, optimize small models, robust mode that tries again at a bigger scale. After: merge faces on the same plane, soften edges, result as a component. Originals: keep the main object or those that join and cut, and hide them. Every change holds at once; Cancel puts the options back as they were.' },
-    { t: 'The robo engine', d: 'It is a separate program, installed by the installer outside the plugin folders. It receives the triangles of the objects, computes with manifold-rust and gives back the result, which SketchUp rebuilds with the faces, materials and textures of the originals. Two spheres of 32,000 triangles are joined in about a tenth of a second.' },
+    { t: 'The robo engine', d: 'It is a separate program, included in the plugin (bin folder). It receives the triangles of the objects, computes with manifold-rust and gives back the result, which SketchUp rebuilds with the faces, materials and textures of the originals. Two spheres of 32,000 triangles are joined in about a tenth of a second.' },
     { t: 'A concrete example', d: 'You have a wooden block with a hole underneath and want to carve a cylinder into it. Press Subtract, click the block and then the cylinder: in a tenth of a second the cylinder becomes a hollow, with the wood grain in place. With “Close into a solid” off the hole underneath stays open; on, it is closed and the block becomes a solid.' }
   ],
   pros: ['Works on non-solid elements too: the strength', 'Six boolean operations in one toolbar', 'Open surfaces cut precisely, no lost faces', 'Computation outside SketchUp, no risk of crashes', 'Materials and textures kept', 'A single Ctrl+Z per operation', 'Help and options in five languages'],
@@ -3287,15 +3263,13 @@ I18N_PLUGINS.en.boolean = {
     { p: 'On complex models a boolean operation can close SketchUp.', s: 'With the robo engine the computation runs in a separate process: if it fails, the model does not change.' },
     { p: 'A downloaded model is made of many overlapping pieces inside a group.', s: 'Single object union merges them into one solid with one click.' }
   ],
-  specs: [['Menu', 'Robo Tool › robo boolean'], ['Toolbar', '6 operations and Options'], ['Requires', 'SketchUp 2023 or later, Pro; robo engine for Windows and macOS (optional)'], ['Engine', 'robo_bool_engine (Rust + manifold-rust), included in the installer'], ['Undo', 'A single Ctrl+Z per operation'], ['Languages', 'Italiano, English, Deutsch, Français, Español']],
-  installNote: 'robo boolean is not available for download.',
-  unavailableNote: 'robo boolean is not available for download.'
+  specs: [['Menu', 'Robo Tool › robo boolean'], ['Toolbar', '6 operations and Options'], ['Requires', 'SketchUp 2023 or later, Pro; robo engine for Windows and macOS (included in the plugin)'], ['Engine', 'robo_bool_engine (Rust + manifold-rust), included in the plugin'], ['Undo', 'A single Ctrl+Z per operation'], ['Languages', 'Italiano, English, Deutsch, Français, Español']],
 };
 I18N_TOOLBARS.en.boolean = { 'union.png': 'Union', 'subtract.png': 'Subtract', 'intersect.png': 'Intersect', 'trim.png': 'Trim', 'split.png': 'Split', 'single.png': 'Single object union', 'options.png': 'Options' };
 
 I18N_PLUGINS.de.boolean = {
   tagline: 'Vereinigung, Subtraktion, Schnittmenge, Abschneiden, Teilen: boolesche Operationen mit zwei Klicks, auch bei Objekten, die keine Volumenkörper sind.',
-  simple: 'Drücke eine Operation in der Symbolleiste, klicke das erste Objekt (grüner Rahmen) und dann das zweite (oranger Rahmen): Die Operation startet sofort. Mit installierter robo-Engine läuft die Berechnung außerhalb von SketchUp, schnell und ohne Absturzgefahr; ein einziges Strg+Z macht alles rückgängig.',
+  simple: 'Drücke eine Operation in der Symbolleiste, klicke das erste Objekt (grüner Rahmen) und dann das zweite (oranger Rahmen): Die Operation startet sofort. Mit der robo-Engine läuft die Berechnung außerhalb von SketchUp, schnell und ohne Absturzgefahr; ein einziges Strg+Z macht alles rückgängig.',
   intro: [
     'robo boolean vereinigt, subtrahiert, schneidet, schneidet ab und teilt Gruppen und Komponenten, wie die Volumenkörper-Werkzeuge von SketchUp. Dazu kommt die Vereinigung eines Objekts: Eine Gruppe mit mehreren überlappenden Volumenkörpern wird ein einziger Volumenkörper.',
     'Seine Stärke: Es funktioniert auch bei nicht massiven Elementen. Löcher, überzählige Flächen, offene Flächen, Gruppen in Gruppen: Die Operation wird trotzdem ausgeführt, wo die Volumenkörper-Werkzeuge von SketchUp ablehnen. Du entscheidest, ob das Ergebnis zu einem Volumenkörper geschlossen wird oder die Öffnungen bleiben, wie sie sind.'
@@ -3304,7 +3278,7 @@ I18N_PLUGINS.de.boolean = {
     { t: 'Sechs Operationen in einer Leiste', d: 'Vereinigung, Subtraktion, Schnittmenge, Abschneiden (die schneidenden Objekte bleiben, wie eine Form), Teilen (alle möglichen Teile) und Vereinigung eines Objekts. Das letzte Symbol rechts öffnet die Optionen.' },
     { t: 'Zwei Klicks, keine Fragen', d: 'Das Objekt unter der Maus zeigt schon seinen Rahmen: grün für das erste, orange für das zweite. Über jedem Rahmen eine Pille mit Nummer und Rolle: 1 Zielobjekt, 2 Wirkt auf 1. Beim zweiten Klick startet die Operation, ohne Eingabetaste und ohne Fenster.' },
     { t: 'Offene Flächen von SketchUp geschnitten', d: 'In einer Gruppe gehen die Teile, die kein geschlossenes Volumen sind (lose Flächen, Flächen mit offenen Kanten), nicht an die Engine, die einen Volumenkörper bräuchte: SketchUp schneidet sie mit seiner eigenen Verschneidung und behält nur, was außen bleibt. Keine verlorenen Flächen, keine erfundenen Abschlüsse.' },
-    { t: 'robo-Engine, außerhalb von SketchUp', d: 'Mit installierter robo-Engine (ein eigenes, in Rust geschriebenes Programm) läuft die Berechnung in einem separaten Prozess: SketchUp bleibt frei, und wenn die Berechnung scheitert, ändert sich das Modell nicht. Ohne Engine arbeitet die Volumenkörper-Engine von SketchUp, mit Schutz bei schweren Objekten.' },
+    { t: 'robo-Engine, außerhalb von SketchUp', d: 'Mit der robo-Engine (ein eigenes, in Rust geschriebenes Programm) läuft die Berechnung in einem separaten Prozess: SketchUp bleibt frei, und wenn die Berechnung scheitert, ändert sich das Modell nicht. Ohne Engine arbeitet die Volumenkörper-Engine von SketchUp, mit Schutz bei schweren Objekten.' },
     { t: 'Auch Objekte, die keine Volumenkörper sind', d: 'Löcher, Kanten mit mehr als zwei Flächen, Gruppen in Gruppen: Die Operation wird trotzdem ausgeführt. Mit ausgeschaltetem „Zum Volumenkörper schließen“ bleiben die Öffnungen der Objekte offen; eingeschaltet versucht das Plugin auf jede Weise, das Ergebnis zu schließen.' },
     { t: 'Materialien und Texturen an ihrem Platz', d: 'Die Farbe einer ganzen Gruppe geht auf ihre Flächen über, Texturen bleiben, wo sie waren, und Flächen in einer Ebene werden wieder eine Fläche.' },
     { t: 'Optionen und Hilfe in fünf Sprachen', d: 'Vor und nach der Operation, Originale behalten oder ausblenden, Ergebnis als Komponente, abgemilderte Kanten. Jede Option hat ihre Erklärung, wenn du mit der Maus darüberfährst.' }
@@ -3316,7 +3290,7 @@ I18N_PLUGINS.de.boolean = {
     { t: 'Die Objekte wählen', d: 'Wenn du die Operation drückst, wird die Auswahl geleert: Die Objekte werden immer mit der Maus gewählt. Das Objekt unter dem Cursor zeigt schon den Rahmen, den es bekommt, grün für das erste und orange für das zweite, mit einer Pille: „1 Zielobjekt“ (das Ergebnis übernimmt seinen Namen, Tag und sein Material) und „2 Wirkt auf 1“. Die SketchUp-Statusleiste sagt, welches Objekt anzugeben ist. Esc schließt das Werkzeug.' },
     { t: 'Zum Volumenkörper schließen', d: 'Ausgeschaltet führt das Plugin nur die boolesche Operation aus: Die Löcher der Objekte bleiben auch im Ergebnis offen. Eingeschaltet versucht es auf jede Weise zu schließen: erst die offenen Objekte, dann das Ergebnis, wobei jedes Loch mit Flächen gefüllt wird, die wie die benachbarten ausgerichtet sind.' },
     { t: 'Die anderen Optionen', d: 'Vor der Operation: Volumenkörper reparieren durch Entfernen loser Kanten, Materialien übertragen, kleine Modelle optimieren, robuster Modus, der es in größerem Maßstab noch einmal versucht. Danach: Flächen in einer Ebene zusammenfügen, Kanten abmildern, Ergebnis als Komponente. Originale: das Hauptobjekt oder die vereinigenden und schneidenden Objekte behalten und ausblenden. Jede Änderung gilt sofort; Abbrechen stellt die Optionen wieder her.' },
-    { t: 'Die robo-Engine', d: 'Ein eigenes Programm, vom Installationsprogramm außerhalb der Plugin-Ordner installiert. Es erhält die Dreiecke der Objekte, rechnet mit manifold-rust und gibt das Ergebnis zurück, das SketchUp mit den Flächen, Materialien und Texturen der Originale wieder aufbaut. Zwei Kugeln mit je 32.000 Dreiecken werden in etwa einer Zehntelsekunde vereinigt.' },
+    { t: 'Die robo-Engine', d: 'Ein eigenes Programm, im Plugin enthalten (Ordner bin). Es erhält die Dreiecke der Objekte, rechnet mit manifold-rust und gibt das Ergebnis zurück, das SketchUp mit den Flächen, Materialien und Texturen der Originale wieder aufbaut. Zwei Kugeln mit je 32.000 Dreiecken werden in etwa einer Zehntelsekunde vereinigt.' },
     { t: 'Ein konkretes Beispiel', d: 'Du hast einen Holzblock mit einem Loch an der Unterseite und willst einen Zylinder hineinfräsen. Drücke Subtraktion, klicke den Block und dann den Zylinder: In einer Zehntelsekunde wird der Zylinder zu einer Vertiefung, mit der Holzmaserung an ihrem Platz. Mit ausgeschaltetem „Zum Volumenkörper schließen“ bleibt das Loch unten offen; eingeschaltet wird es geschlossen und der Block wird ein Volumenkörper.' }
   ],
   pros: ['Funktioniert auch bei nicht massiven Elementen: die Stärke', 'Sechs boolesche Operationen in einer Leiste', 'Offene Flächen präzise geschnitten, ohne verlorene Flächen', 'Berechnung außerhalb von SketchUp, ohne Absturzgefahr', 'Materialien und Texturen bleiben erhalten', 'Ein einziges Strg+Z pro Operation', 'Hilfe und Optionen in fünf Sprachen'],
@@ -3325,15 +3299,13 @@ I18N_PLUGINS.de.boolean = {
     { p: 'Bei komplexen Modellen kann eine boolesche Operation SketchUp schließen.', s: 'Mit der robo-Engine läuft die Berechnung in einem separaten Prozess: Scheitert sie, ändert sich das Modell nicht.' },
     { p: 'Ein heruntergeladenes Modell besteht aus vielen überlappenden Teilen in einer Gruppe.', s: 'Die Vereinigung eines Objekts verschmilzt sie mit einem Klick zu einem Volumenkörper.' }
   ],
-  specs: [['Menü', 'Robo Tool › robo boolean'], ['Symbolleiste', '6 Operationen und Optionen'], ['Voraussetzung', 'SketchUp 2023 oder neuer, Pro; robo-Engine für Windows und macOS (optional)'], ['Engine', 'robo_bool_engine (Rust + manifold-rust), im Installationsprogramm enthalten'], ['Rückgängig', 'Ein einziges Strg+Z pro Operation'], ['Sprachen', 'Italiano, English, Deutsch, Français, Español']],
-  installNote: 'robo boolean steht nicht zum Download bereit.',
-  unavailableNote: 'robo boolean steht nicht zum Download bereit.'
+  specs: [['Menü', 'Robo Tool › robo boolean'], ['Symbolleiste', '6 Operationen und Optionen'], ['Voraussetzung', 'SketchUp 2023 oder neuer, Pro; robo-Engine für Windows und macOS (im Plugin enthalten)'], ['Engine', 'robo_bool_engine (Rust + manifold-rust), im Plugin enthalten'], ['Rückgängig', 'Ein einziges Strg+Z pro Operation'], ['Sprachen', 'Italiano, English, Deutsch, Français, Español']],
 };
 I18N_TOOLBARS.de.boolean = { 'union.png': 'Vereinigung', 'subtract.png': 'Subtraktion', 'intersect.png': 'Schnittmenge', 'trim.png': 'Abschneiden', 'split.png': 'Teilen', 'single.png': 'Vereinigung eines Objekts', 'options.png': 'Optionen' };
 
 I18N_PLUGINS.fr.boolean = {
   tagline: 'Union, soustraction, intersection, couper, diviser : des opérations booléennes en deux clics, même sur des objets qui ne sont pas des solides.',
-  simple: 'Appuyez sur une opération dans la barre, cliquez le premier objet (cadre vert) puis le second (cadre orange) : l’opération démarre tout de suite. Avec le moteur robo installé, le calcul se fait hors de SketchUp, rapide et sans risque de plantage ; un seul Ctrl+Z annule tout.',
+  simple: 'Appuyez sur une opération dans la barre, cliquez le premier objet (cadre vert) puis le second (cadre orange) : l’opération démarre tout de suite. Avec le moteur robo, le calcul se fait hors de SketchUp, rapide et sans risque de plantage ; un seul Ctrl+Z annule tout.',
   intro: [
     'robo boolean unit, soustrait, intersecte, coupe et divise groupes et composants, comme les outils Solides de SketchUp. En plus, il y a l’union d’un objet : un groupe qui contient plusieurs solides superposés devient un seul solide.',
     'Sa force : il fonctionne aussi sur des éléments non solides. Trous, faces en trop, surfaces ouvertes, groupes dans des groupes : l’opération se fait quand même, là où les outils Solides de SketchUp refusent. Vous décidez si le résultat doit être fermé en solide ou si les ouvertures doivent rester telles quelles.'
@@ -3342,7 +3314,7 @@ I18N_PLUGINS.fr.boolean = {
     { t: 'Six opérations dans une barre', d: 'Union, soustraction, intersection, couper (les objets qui coupent restent, comme un moule), diviser (toutes les pièces possibles) et union d’un objet. La dernière icône à droite ouvre les options.' },
     { t: 'Deux clics, aucune question', d: 'L’objet sous la souris montre déjà son cadre : vert pour le premier, orange pour le second. Sur chaque cadre, une pastille avec le numéro et le rôle : 1 Destinataire, 2 Agit sur 1. Au deuxième clic l’opération démarre, sans Entrée et sans fenêtre.' },
     { t: 'Surfaces ouvertes coupées par SketchUp', d: 'Dans un groupe, les parties qui ne sont pas un volume fermé (surfaces libres, faces aux arêtes ouvertes) ne vont pas au moteur, qui aurait besoin d’un solide : SketchUp les coupe avec sa propre intersection et ne garde que ce qui reste dehors. Aucune face perdue, aucune fermeture inventée.' },
-    { t: 'Moteur robo, hors de SketchUp', d: 'Avec le moteur robo installé (un programme à part, écrit en Rust), le calcul tourne dans un processus séparé : SketchUp reste libre et, si le calcul échoue, le modèle ne change pas. Sans le moteur, c’est le moteur des solides de SketchUp qui travaille, avec des protections sur les objets lourds.' },
+    { t: 'Moteur robo, hors de SketchUp', d: 'Avec le moteur robo (un programme à part, écrit en Rust), le calcul tourne dans un processus séparé : SketchUp reste libre et, si le calcul échoue, le modèle ne change pas. Sans le moteur, c’est le moteur des solides de SketchUp qui travaille, avec des protections sur les objets lourds.' },
     { t: 'Aussi sur des objets non solides', d: 'Trous, arêtes avec plus de deux faces, groupes dans des groupes : l’opération se fait quand même. Avec « Fermer en solide » désactivé, les ouvertures des objets restent ouvertes ; activé, le plugin essaie par tous les moyens de fermer le résultat.' },
     { t: 'Matériaux et textures à leur place', d: 'La couleur donnée à tout un groupe passe sur ses faces, les textures restent où elles étaient et les faces dans le même plan redeviennent une seule face.' },
     { t: 'Options et Aide en cinq langues', d: 'Avant et après l’opération, originaux à garder ou à cacher, résultat en composant, arêtes adoucies. Chaque option a son explication au survol de la souris.' }
@@ -3354,7 +3326,7 @@ I18N_PLUGINS.fr.boolean = {
     { t: 'Choisir les objets', d: 'Quand vous appuyez sur l’opération, la sélection est vidée : les objets se choisissent toujours à la souris. Celui sous le curseur montre déjà le cadre qu’il aura, vert pour le premier et orange pour le second, avec une pastille : « 1 Destinataire » (le résultat prend son nom, son tag et sa matière) et « 2 Agit sur 1 ». La barre de SketchUp dit quel objet indiquer. Échap ferme l’outil.' },
     { t: 'Fermer en solide', d: 'Désactivé, le plugin fait seulement l’opération booléenne : les trous des objets restent ouverts dans le résultat aussi. Activé, il essaie par tous les moyens de fermer : d’abord les objets ouverts, puis le résultat, en remplissant chaque trou de faces tournées comme leurs voisines.' },
     { t: 'Les autres options', d: 'Avant l’opération : réparer les solides en supprimant les arêtes isolées, propager les matériaux, optimiser les petits modèles, mode robuste qui réessaie à plus grande échelle. Après : réunir les faces dans le même plan, adoucir les arêtes, résultat en composant. Originaux : garder l’objet principal ou ceux qui unissent et coupent, et les cacher. Chaque modification vaut tout de suite ; Annuler remet les options comme avant.' },
-    { t: 'Le moteur robo', d: 'C’est un programme à part, installé par l’installateur hors des dossiers des plugins. Il reçoit les triangles des objets, calcule avec manifold-rust et rend le résultat, que SketchUp reconstruit avec les faces, les matériaux et les textures des originaux. Deux sphères de 32 000 triangles s’unissent en un dixième de seconde environ.' },
+    { t: 'Le moteur robo', d: 'C’est un programme à part, inclus dans le plugin (dossier bin). Il reçoit les triangles des objets, calcule avec manifold-rust et rend le résultat, que SketchUp reconstruit avec les faces, les matériaux et les textures des originaux. Deux sphères de 32 000 triangles s’unissent en un dixième de seconde environ.' },
     { t: 'Un exemple concret', d: 'Vous avez un bloc de bois avec un trou dessous et vous voulez y creuser un cylindre. Appuyez sur Soustraction, cliquez le bloc puis le cylindre : en un dixième de seconde le cylindre devient un creux, avec le veinage du bois à sa place. Avec « Fermer en solide » désactivé le trou du dessous reste ouvert ; activé, il est fermé et le bloc devient un solide.' }
   ],
   pros: ['Fonctionne aussi sur des éléments non solides : la force', 'Six opérations booléennes dans une barre', 'Surfaces ouvertes coupées avec précision, sans faces perdues', 'Calcul hors de SketchUp, sans risque de plantage', 'Matériaux et textures conservés', 'Un seul Ctrl+Z par opération', 'Aide et options en cinq langues'],
@@ -3363,15 +3335,13 @@ I18N_PLUGINS.fr.boolean = {
     { p: 'Sur des modèles complexes, une opération booléenne peut fermer SketchUp.', s: 'Avec le moteur robo, le calcul tourne dans un processus séparé : s’il échoue, le modèle ne change pas.' },
     { p: 'Un modèle téléchargé est fait de nombreuses pièces superposées dans un groupe.', s: 'L’union d’un objet les fond en un seul solide d’un clic.' }
   ],
-  specs: [['Menu', 'Robo Tool › robo boolean'], ['Barre d’outils', '6 opérations et Options'], ['Nécessite', 'SketchUp 2023 ou plus récent, Pro ; moteur robo pour Windows et macOS (facultatif)'], ['Moteur', 'robo_bool_engine (Rust + manifold-rust), inclus dans l’installateur'], ['Annulation', 'Un seul Ctrl+Z par opération'], ['Langues', 'Italiano, English, Deutsch, Français, Español']],
-  installNote: 'robo boolean n’est pas disponible au téléchargement.',
-  unavailableNote: 'robo boolean n’est pas disponible au téléchargement.'
+  specs: [['Menu', 'Robo Tool › robo boolean'], ['Barre d’outils', '6 opérations et Options'], ['Nécessite', 'SketchUp 2023 ou plus récent, Pro ; moteur robo pour Windows et macOS (inclus dans le plugin)'], ['Moteur', 'robo_bool_engine (Rust + manifold-rust), inclus dans le plugin'], ['Annulation', 'Un seul Ctrl+Z par opération'], ['Langues', 'Italiano, English, Deutsch, Français, Español']],
 };
 I18N_TOOLBARS.fr.boolean = { 'union.png': 'Union', 'subtract.png': 'Soustraction', 'intersect.png': 'Intersection', 'trim.png': 'Couper', 'split.png': 'Diviser', 'single.png': 'Union d’un objet', 'options.png': 'Options' };
 
 I18N_PLUGINS.es.boolean = {
   tagline: 'Unión, resta, intersección, recortar, dividir: operaciones booleanas en dos clics, incluso en objetos que no son sólidos.',
-  simple: 'Pulsa una operación en la barra, haz clic en el primer objeto (recuadro verde) y luego en el segundo (recuadro naranja): la operación empieza enseguida. Con el motor robo instalado el cálculo se hace fuera de SketchUp, rápido y sin riesgo de cierres; un solo Ctrl+Z lo deshace todo.',
+  simple: 'Pulsa una operación en la barra, haz clic en el primer objeto (recuadro verde) y luego en el segundo (recuadro naranja): la operación empieza enseguida. Con el motor robo el cálculo se hace fuera de SketchUp, rápido y sin riesgo de cierres; un solo Ctrl+Z lo deshace todo.',
   intro: [
     'robo boolean une, resta, interseca, recorta y divide grupos y componentes, como las herramientas Sólidos de SketchUp. Además está la unión de un objeto: un grupo que contiene varios sólidos superpuestos se convierte en un solo sólido.',
     'Su punto fuerte: funciona también en elementos no sólidos. Agujeros, caras de más, superficies abiertas, grupos dentro de grupos: la operación se hace igualmente, donde las herramientas Sólidos de SketchUp se niegan. Tú decides si el resultado debe cerrarse en sólido o si las aberturas deben quedar como están.'
@@ -3380,7 +3350,7 @@ I18N_PLUGINS.es.boolean = {
     { t: 'Seis operaciones en una barra', d: 'Unión, resta, intersección, recortar (los objetos que cortan se quedan, como un molde), dividir (todas las piezas posibles) y unión de un objeto. El último icono a la derecha abre las opciones.' },
     { t: 'Dos clics, ninguna pregunta', d: 'El objeto bajo el ratón ya muestra su recuadro: verde para el primero, naranja para el segundo. Sobre cada recuadro una píldora con el número y el papel: 1 Destinatario, 2 Actúa sobre 1. Al segundo clic empieza la operación, sin Intro y sin ventanas.' },
     { t: 'Superficies abiertas cortadas por SketchUp', d: 'Dentro de un grupo, las partes que no son un volumen cerrado (superficies sueltas, caras con aristas abiertas) no van al motor, que necesitaría un sólido: SketchUp las corta con su propia intersección y conserva solo lo que queda fuera. Ninguna cara perdida, ningún cierre inventado.' },
-    { t: 'Motor robo, fuera de SketchUp', d: 'Con el motor robo instalado (un programa aparte, escrito en Rust) el cálculo se hace en un proceso separado: SketchUp queda libre y, si el cálculo falla, el modelo no cambia. Sin el motor trabaja el motor de sólidos de SketchUp, con protecciones en los objetos pesados.' },
+    { t: 'Motor robo, fuera de SketchUp', d: 'Con el motor robo (un programa aparte, escrito en Rust) el cálculo se hace en un proceso separado: SketchUp queda libre y, si el cálculo falla, el modelo no cambia. Sin el motor trabaja el motor de sólidos de SketchUp, con protecciones en los objetos pesados.' },
     { t: 'También en objetos que no son sólidos', d: 'Agujeros, aristas con más de dos caras, grupos dentro de grupos: la operación se hace igualmente. Con «Cerrar en sólido» desactivado las aberturas de los objetos quedan abiertas; activado, el plugin intenta de todas las formas cerrar el resultado.' },
     { t: 'Materiales y texturas en su sitio', d: 'El color dado a un grupo entero pasa a sus caras, las texturas se quedan donde estaban y las caras en el mismo plano vuelven a ser una sola.' },
     { t: 'Opciones y Ayuda en cinco idiomas', d: 'Antes y después de la operación, originales que mantener u ocultar, resultado como componente, aristas suavizadas. Cada opción tiene su explicación al pasar el ratón.' }
@@ -3392,7 +3362,7 @@ I18N_PLUGINS.es.boolean = {
     { t: 'Elegir los objetos', d: 'Al pulsar la operación la selección se vacía: los objetos se eligen siempre con el ratón. El que está bajo el cursor ya muestra el recuadro que tendrá, verde para el primero y naranja para el segundo, con una píldora: «1 Destinatario» (el resultado toma su nombre, etiqueta y material) y «2 Actúa sobre 1». La barra de SketchUp dice qué objeto indicar. Esc cierra la herramienta.' },
     { t: 'Cerrar en sólido', d: 'Desactivado, el plugin hace solo la operación booleana: los agujeros que tenían los objetos quedan abiertos también en el resultado. Activado, intenta de todas las formas cerrar: primero los objetos abiertos, luego el resultado, rellenando cada agujero con caras giradas como las vecinas.' },
     { t: 'Las demás opciones', d: 'Antes de la operación: reparar los sólidos quitando las aristas sueltas, propagar los materiales, optimizar los modelos pequeños, modo robusto que vuelve a intentarlo a mayor escala. Después: unir las caras en el mismo plano, suavizar las aristas, resultado como componente. Originales: mantener el objeto principal o los que unen y cortan, y ocultarlos. Cada cambio vale al momento; Cancelar deja las opciones como estaban.' },
-    { t: 'El motor robo', d: 'Es un programa aparte, instalado por el instalador fuera de las carpetas de los plugins. Recibe los triángulos de los objetos, calcula con manifold-rust y devuelve el resultado, que SketchUp reconstruye con las caras, los materiales y las texturas de los originales. Dos esferas de 32.000 triángulos se unen en una décima de segundo, más o menos.' },
+    { t: 'El motor robo', d: 'Es un programa aparte, incluido en el plugin (carpeta bin). Recibe los triángulos de los objetos, calcula con manifold-rust y devuelve el resultado, que SketchUp reconstruye con las caras, los materiales y las texturas de los originales. Dos esferas de 32.000 triángulos se unen en una décima de segundo, más o menos.' },
     { t: 'Un ejemplo concreto', d: 'Tienes un bloque de madera con un agujero debajo y quieres vaciar en él un cilindro. Pulsa Resta, haz clic en el bloque y luego en el cilindro: en una décima de segundo el cilindro se convierte en un hueco, con la veta de la madera en su sitio. Con «Cerrar en sólido» desactivado el agujero de abajo queda abierto; activado, se cierra y el bloque se convierte en un sólido.' }
   ],
   pros: ['Funciona también en elementos no sólidos: el punto fuerte', 'Seis operaciones booleanas en una barra', 'Superficies abiertas cortadas con precisión, sin caras perdidas', 'Cálculo fuera de SketchUp, sin riesgo de cierres', 'Materiales y texturas conservados', 'Un solo Ctrl+Z por operación', 'Ayuda y opciones en cinco idiomas'],
@@ -3401,9 +3371,7 @@ I18N_PLUGINS.es.boolean = {
     { p: 'En modelos complejos una operación booleana puede cerrar SketchUp.', s: 'Con el motor robo el cálculo se hace en un proceso separado: si falla, el modelo no cambia.' },
     { p: 'Un modelo descargado está hecho de muchas piezas superpuestas dentro de un grupo.', s: 'La unión de un objeto las funde en un solo sólido con un clic.' }
   ],
-  specs: [['Menú', 'Robo Tool › robo boolean'], ['Barra de herramientas', '6 operaciones y Opciones'], ['Requiere', 'SketchUp 2023 o posterior, Pro; motor robo para Windows y macOS (opcional)'], ['Motor', 'robo_bool_engine (Rust + manifold-rust), incluido en el instalador'], ['Deshacer', 'Un solo Ctrl+Z por operación'], ['Idiomas', 'Italiano, English, Deutsch, Français, Español']],
-  installNote: 'robo boolean no está disponible para descargar.',
-  unavailableNote: 'robo boolean no está disponible para descargar.'
+  specs: [['Menú', 'Robo Tool › robo boolean'], ['Barra de herramientas', '6 operaciones y Opciones'], ['Requiere', 'SketchUp 2023 o posterior, Pro; motor robo para Windows y macOS (incluido en el plugin)'], ['Motor', 'robo_bool_engine (Rust + manifold-rust), incluido en el plugin'], ['Deshacer', 'Un solo Ctrl+Z por operación'], ['Idiomas', 'Italiano, English, Deutsch, Français, Español']],
 };
 I18N_TOOLBARS.es.boolean = { 'union.png': 'Unión', 'subtract.png': 'Resta', 'intersect.png': 'Intersección', 'trim.png': 'Recortar', 'split.png': 'Dividir', 'single.png': 'Unión de un objeto', 'options.png': 'Opciones' };
 
@@ -3631,8 +3599,6 @@ I18N_PLUGINS.en.shapeflex = {
   pros: ["Deforms with a few handles", "Live preview", "No need to open groups", "Locks, symmetry and proportional", "Works with SubD tools", "Windows and macOS"],
   solves: [{"p": "Deforming an object by moving one vertex at a time takes time and ruins the shape.", "s": "A few handles move the whole shape smoothly."}, {"p": "You can’t see the result until it is done.", "s": "The preview shows the new shape while you move the handles."}, {"p": "The textures of a deformed object stretch badly.", "s": "Keep UVs makes the textures follow the surface."}],
   specs: [["Menu", "Robo Tool › robo shapeflex (with the Help)"], ["Toolbar", "1 button"], ["Undo", "One Ctrl+Z"], ["Cage", "2, 3, 4 points per axis or 2 to 8 custom"], ["Interpolation", "Bézier, Linear, Catmull-Rom"], ["Preview", "Lines, Faces, Box and grid"], ["Engine", "External robo program (Windows and macOS), local"], ["Requires", "SketchUp 2023 or later"], ["Languages", "Italiano, English, Deutsch, Français, Español"]],
-  installNote: "robo shapeflex is not available for download.",
-  unavailableNote: "robo shapeflex is not available for download."
 };
 I18N_PLUGINS.de.shapeflex = {
   tagline: "Verformt Gruppen, Komponenten, Flächen und Linien mit einem Kontrollkäfig: du bewegst die Griffe und die Form folgt weich.",
@@ -3644,8 +3610,6 @@ I18N_PLUGINS.de.shapeflex = {
   pros: ["Verformt mit wenigen Griffen", "Live-Vorschau", "Gruppen müssen nicht geöffnet werden", "Sperren, Symmetrie und proportional", "Kompatibel mit SubD-Werkzeugen", "Windows und macOS"],
   solves: [{"p": "Ein Objekt zu verformen, indem man einen Eckpunkt nach dem anderen verschiebt, kostet Zeit und ruiniert die Form.", "s": "Wenige Griffe bewegen die ganze Form weich."}, {"p": "Das Ergebnis sieht man erst, wenn es gemacht ist.", "s": "Die Vorschau zeigt die neue Form, während du die Griffe bewegst."}, {"p": "Die Texturen eines verformten Objekts verzerren schlecht.", "s": "UVs beibehalten lässt die Texturen der Oberfläche folgen."}],
   specs: [["Menü", "Robo Tool › robo shapeflex (mit der Hilfe)"], ["Symbolleiste", "1 Schaltfläche"], ["Rückgängig", "Ein Ctrl+Z"], ["Käfig", "2, 3, 4 Punkte pro Achse oder 2 bis 8 eigene"], ["Interpolation", "Bézier, Linear, Catmull-Rom"], ["Vorschau", "Linien, Flächen, Box und Raster"], ["Engine", "Externes robo-Programm (Windows und macOS), lokal"], ["Voraussetzung", "SketchUp 2023 oder neuer"], ["Sprachen", "Italiano, English, Deutsch, Français, Español"]],
-  installNote: "robo shapeflex steht nicht zum Download bereit.",
-  unavailableNote: "robo shapeflex steht nicht zum Download bereit."
 };
 I18N_PLUGINS.fr.shapeflex = {
   tagline: "Déforme groupes, composants, faces et lignes avec une cage de contrôle : vous déplacez les poignées et la forme suit en douceur.",
@@ -3657,8 +3621,6 @@ I18N_PLUGINS.fr.shapeflex = {
   pros: ["Déforme avec quelques poignées", "Aperçu en direct", "Pas besoin d’ouvrir les groupes", "Verrous, symétrie et proportionnel", "Compatible avec les outils SubD", "Windows et macOS"],
   solves: [{"p": "Déformer un objet en déplaçant un sommet à la fois prend du temps et abîme la forme.", "s": "Quelques poignées déplacent toute la forme en douceur."}, {"p": "On ne voit le résultat qu’une fois fait.", "s": "L’aperçu montre la nouvelle forme pendant que vous déplacez les poignées."}, {"p": "Les textures d’un objet déformé s’étirent mal.", "s": "Garder les UV fait suivre les textures à la surface."}],
   specs: [["Menu", "Robo Tool › robo shapeflex (avec l’aide)"], ["Barre d’outils", "1 bouton"], ["Annulation", "Un seul Ctrl+Z"], ["Cage", "2, 3, 4 points par axe ou de 2 à 8 personnalisés"], ["Interpolation", "Bézier, Linéaire, Catmull-Rom"], ["Aperçu", "Lignes, Faces, Boîte et grille"], ["Moteur", "Programme externe robo (Windows et macOS), en local"], ["Requiert", "SketchUp 2023 ou plus récent"], ["Langues", "Italiano, English, Deutsch, Français, Español"]],
-  installNote: "robo shapeflex n’est pas disponible au téléchargement.",
-  unavailableNote: "robo shapeflex n’est pas disponible au téléchargement."
 };
 I18N_PLUGINS.es.shapeflex = {
   tagline: "Deforma grupos, componentes, caras y líneas con una jaula de control: mueves los tiradores y la forma los sigue con suavidad.",
@@ -3670,8 +3632,6 @@ I18N_PLUGINS.es.shapeflex = {
   pros: ["Deforma con pocos tiradores", "Vista previa en directo", "No hace falta abrir los grupos", "Bloqueos, simetría y proporcional", "Compatible con herramientas SubD", "Windows y macOS"],
   solves: [{"p": "Deformar un objeto moviendo un vértice cada vez lleva tiempo y estropea la forma.", "s": "Pocos tiradores mueven toda la forma con suavidad."}, {"p": "No se ve el resultado hasta que está hecho.", "s": "La vista previa muestra la forma nueva mientras mueves los tiradores."}, {"p": "Las texturas de un objeto deformado se estiran mal.", "s": "Mantener UV hace que las texturas sigan la superficie."}],
   specs: [["Menú", "Robo Tool › robo shapeflex (con la ayuda)"], ["Barra de herramientas", "1 botón"], ["Deshacer", "Un solo Ctrl+Z"], ["Jaula", "2, 3, 4 puntos por eje o de 2 a 8 personalizados"], ["Interpolación", "Bézier, Lineal, Catmull-Rom"], ["Vista previa", "Líneas, Caras, Caja y cuadrícula"], ["Motor", "Programa externo robo (Windows y macOS), en local"], ["Requiere", "SketchUp 2023 o posterior"], ["Idiomas", "Italiano, English, Deutsch, Français, Español"]],
-  installNote: "robo shapeflex no está disponible para descargar.",
-  unavailableNote: "robo shapeflex no está disponible para descargar."
 };
 I18N_TOOLBARS.en.shapeflex = { 'shapeflex.png': "robo shapeflex: deform with a control cage" };
 I18N_TOOLBARS.de.shapeflex = { 'shapeflex.png': "robo shapeflex: mit einem Kontrollkäfig verformen" };
@@ -3743,8 +3703,6 @@ I18N_PLUGINS.en.mold = {
   pros: ["3D, 2D and curved lines", "Projection onto organic surfaces along X, Y or Z", "Objects stay editable, to place them elsewhere", "Bends onto organic shapes with one click", "Bends along lines and curves too", "Live preview under the mouse", "Surface also inside groups", "Quad grid for SubD", "Editable results", "A single Ctrl+Z", "Lock Z axis: lettering always straight", "Materials and textures kept"],
   solves: [{"p": "Putting lettering or a pattern on a curved surface takes grids and work by hand.", "s": "robo mold bends the object onto the shape with one click."}, {"p": "You can't see the result until it is done.", "s": "The preview shows the bent object under the mouse, before the click."}, {"p": "A bent solid opens and is no longer solid.", "s": "Keep it a solid closes it with a more careful computation."}, {"p": "Once placed, the object cannot be moved to another position.", "s": "With Editable the object stays editable: select it and place it again later."}, {"p": "Bending an object along a curve takes another plugin and a reference line to draw.", "s": "robo mold bends it along the clicked line, in the same tool."}, {"p": "On a curved shape lettering tilts and turns at every move.", "s": "Lock Z axis keeps it straight, set by the model’s Z axis."}],
   specs: [["Objects", "3D, 2D and curved lines"], ["Fit to surface", "Surfaces with 4 sides: Width, Length or Whole, margin and repetitions"], ["Menu", "Robo Tool › robo mold (with the Help)"], ["Toolbar", "1 button"], ["Methods", "Wrap (no stretching), Project Z, Project X, Project Y"], ["Shapes", "Organic surfaces, lines and curves"], ["Preview", "Wireframe, Box, Realistic, Light realistic"], ["Detail", "Essential, Medium, High"], ["Engine", "External robo program (Windows and macOS), local"], ["Languages", "Italiano, English, Deutsch, Français, Español"], ["Undo", "A single Ctrl+Z"], ["Editable", "Place again, Update, Restore, Make normal"]],
-  installNote: "robo mold is not available for download.",
-  unavailableNote: "robo mold is not available for download."
 };
 
 I18N_PLUGINS.de.mold = {
@@ -3757,8 +3715,6 @@ I18N_PLUGINS.de.mold = {
   pros: ["3D, 2D und Kurven", "Projektion auf organische Flächen entlang X, Y oder Z", "Objekte bleiben bearbeitbar, auch für andere Stellen", "Biegt mit einem Klick auf organische Formen", "Biegt auch entlang von Linien und Kurven", "Live-Vorschau unter der Maus", "Fläche auch in Gruppen", "Quad-Raster für SubD", "Bearbeitbare Ergebnisse", "Ein einziges Strg+Z", "Z-Achse sperren: Schrift immer gerade", "Materialien und Texturen bleiben erhalten"],
   solves: [{"p": "Schrift oder ein Muster auf eine gekrümmte Fläche zu bringen braucht Raster und Handarbeit.", "s": "robo mold biegt das Objekt mit einem Klick auf die Form."}, {"p": "Man sieht das Ergebnis erst, wenn es fertig ist.", "s": "Die Vorschau zeigt das gebogene Objekt unter der Maus, vor dem Klick."}, {"p": "Ein gebogener Volumenkörper öffnet sich und ist keiner mehr.", "s": "Volumenkörper behalten schließt ihn mit einer genaueren Berechnung."}, {"p": "Einmal platziert, lässt sich das Objekt nicht mehr an eine andere Stelle setzen.", "s": "Mit Bearbeitbar bleibt das Objekt änderbar: auswählen und später neu platzieren."}, {"p": "Ein Objekt entlang einer Kurve zu biegen braucht ein weiteres Plugin und eine Referenzlinie.", "s": "robo mold biegt es entlang der angeklickten Linie, im selben Werkzeug."}, {"p": "Auf einer gekrümmten Form kippt und dreht sich Schrift bei jeder Bewegung.", "s": "Z-Achse sperren hält sie gerade, bestimmt von der Z-Achse des Modells."}],
   specs: [["Objekte", "3D, 2D und Kurven"], ["An Fläche anpassen", "Flächen mit 4 Seiten: Breite, Länge oder Ganz, Rand und Wiederholungen"], ["Menü", "Robo Tool › robo mold (mit der Hilfe)"], ["Symbolleiste", "1 Schaltfläche"], ["Methoden", "Umhüllen (ohne Dehnen), Projizieren Z, Projizieren X, Projizieren Y"], ["Formen", "Organische Flächen, Linien und Kurven"], ["Vorschau", "Drahtmodell, Rahmen, Realistisch, Leicht realistisch"], ["Detail", "Wesentlich, Mittel, Hoch"], ["Engine", "Externes robo-Programm (Windows und macOS), lokal"], ["Sprachen", "Italiano, English, Deutsch, Français, Español"], ["Rückgängig", "Ein einziges Strg+Z"], ["Bearbeitbar", "Neu platzieren, Aktualisieren, Wiederherstellen, Normal machen"]],
-  installNote: "robo mold steht nicht zum Download bereit.",
-  unavailableNote: "robo mold steht nicht zum Download bereit."
 };
 
 I18N_PLUGINS.fr.mold = {
@@ -3771,8 +3727,6 @@ I18N_PLUGINS.fr.mold = {
   pros: ["3D, 2D et lignes courbes", "Projection sur des surfaces organiques selon X, Y ou Z", "Objets modifiables ensuite, pour d’autres positions", "Plie sur des formes organiques en un clic", "Plie aussi le long de lignes et de courbes", "Aperçu en direct sous la souris", "Surface aussi dans les groupes", "Grille quad pour SubD", "Résultats modifiables", "Un seul Ctrl+Z", "Bloquer l’axe Z : un texte toujours droit", "Matériaux et textures conservés"],
   solves: [{"p": "Mettre des lettres ou un motif sur une surface courbe demande des grilles et du travail à la main.", "s": "robo mold plie l’objet sur la forme en un clic."}, {"p": "On ne voit le résultat qu’une fois fait.", "s": "L’aperçu montre l’objet plié sous la souris, avant le clic."}, {"p": "Un solide plié s’ouvre et n’est plus solide.", "s": "Garder un solide le referme avec un calcul plus soigné."}, {"p": "Une fois posé, l’objet ne peut plus être déplacé ailleurs.", "s": "Avec Modifiable l’objet reste modifiable : sélectionnez-le et replacez-le plus tard."}, {"p": "Plier un objet le long d’une courbe demande un autre plugin et une ligne de référence à dessiner.", "s": "robo mold le plie le long de la ligne cliquée, dans le même outil."}, {"p": "Sur une forme courbe, un texte s’incline et tourne à chaque déplacement.", "s": "Bloquer l’axe Z le garde droit, selon l’axe Z du modèle."}],
   specs: [["Objets", "3D, 2D et lignes courbes"], ["Ajuster à la surface", "Surfaces à 4 côtés : Largeur, Longueur ou Entière, marge et répétitions"], ["Menu", "Robo Tool › robo mold (avec l’Aide)"], ["Barre d’outils", "1 bouton"], ["Méthodes", "Envelopper (sans étirer), Projeter Z, Projeter X, Projeter Y"], ["Formes", "Surfaces organiques, lignes et courbes"], ["Aperçu", "Filaire, Cadre, Réaliste, Réaliste légère"], ["Détail", "Essentiel, Moyen, Élevé"], ["Moteur", "Programme externe robo (Windows et macOS), en local"], ["Langues", "Italiano, English, Deutsch, Français, Español"], ["Annulation", "Un seul Ctrl+Z"], ["Modifiable", "Replacer, Mettre à jour, Restaurer, Rendre normal"]],
-  installNote: "robo mold n’est pas disponible au téléchargement.",
-  unavailableNote: "robo mold n’est pas disponible au téléchargement."
 };
 
 I18N_PLUGINS.es.mold = {
@@ -3785,8 +3739,6 @@ I18N_PLUGINS.es.mold = {
   pros: ["3D, 2D y líneas curvas", "Proyección sobre superficies orgánicas según X, Y o Z", "Objetos editables después, para otras posiciones", "Dobla sobre formas orgánicas con un clic", "Dobla también a lo largo de líneas y curvas", "Vista previa en directo bajo el ratón", "Superficie también dentro de grupos", "Cuadrícula quad para SubD", "Resultados editables", "Un solo Ctrl+Z", "Bloquear eje Z: textos siempre rectos", "Materiales y texturas conservados"],
   solves: [{"p": "Poner letras o un motivo sobre una superficie curva requiere cuadrículas y trabajo a mano.", "s": "robo mold dobla el objeto sobre la forma con un clic."}, {"p": "No se ve el resultado hasta que está hecho.", "s": "La vista previa muestra el objeto doblado bajo el ratón, antes del clic."}, {"p": "Un sólido doblado se abre y deja de ser sólido.", "s": "Mantener sólido lo cierra con un cálculo más cuidadoso."}, {"p": "Una vez colocado, el objeto no se puede mover a otra posición.", "s": "Con Editable el objeto sigue siendo editable: selecciónalo y recolócalo más adelante."}, {"p": "Doblar un objeto a lo largo de una curva requiere otro plugin y una línea de referencia que dibujar.", "s": "robo mold lo dobla a lo largo de la línea pulsada, en la misma herramienta."}, {"p": "Sobre una forma curva un texto se inclina y gira a cada movimiento.", "s": "Bloquear eje Z lo mantiene recto, según el eje Z del modelo."}],
   specs: [["Objetos", "3D, 2D y líneas curvas"], ["Ajustar a la superficie", "Superficies de 4 lados: Ancho, Largo o Toda, margen y repeticiones"], ["Menú", "Robo Tool › robo mold (con la Ayuda)"], ["Barra de herramientas", "1 botón"], ["Métodos", "Envolver (sin estirar), Proyectar Z, Proyectar X, Proyectar Y"], ["Formas", "Superficies orgánicas, líneas y curvas"], ["Vista previa", "Alámbrica, Marco, Realista, Realista ligera"], ["Detalle", "Esencial, Medio, Alto"], ["Motor", "Programa externo robo (Windows y macOS), en local"], ["Idiomas", "Italiano, English, Deutsch, Français, Español"], ["Deshacer", "Un solo Ctrl+Z"], ["Editable", "Recolocar, Actualizar, Restaurar, Hacer normal"]],
-  installNote: "robo mold no está disponible para descargar.",
-  unavailableNote: "robo mold no está disponible para descargar."
 };
 
 I18N_TOOLBARS.en.mold = { 'mold2.png': "robo mold: bend an object onto a surface" };
